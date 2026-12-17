@@ -64,7 +64,8 @@ describe("transliteration variants (L-6)", () => {
   });
 
   it("finds a country by the spelling of its capital", () => {
-    expect(find("Teheran")).toContain("iran");
+    // Turin sounds alike ("trn"), so Italy follows; Iran comes first.
+    expect(find("Teheran")).toEqual(["iran", "italy"]);
     expect(find("Tehran")).toContain("iran");
     expect(find("Peking")).toEqual([]); // not a known variant of anything we hold; no false hit
     expect(find("Beijing")).toContain("china");

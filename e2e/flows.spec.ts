@@ -310,7 +310,8 @@ test.describe("spelling variants in search (L-6) @both", () => {
     await page.goto("/en?year=1919&lanes=uk");
     for (const q of ["Ghajar", "Qajar", "Teheran"]) {
       const options = await search(page, "Search countries", q);
-      await expect(options).toHaveCount(1);
+      // Turin, Italy's first capital, sounds like Teheran to the matcher ("trn"); it ranks after Iran.
+      await expect(options).toHaveCount(q === "Teheran" ? 2 : 1);
       await expect(options.first()).toContainText("Iran");
       await page.keyboard.press("Escape");
     }
@@ -579,6 +580,81 @@ test.describe("parallel states and rival governments (D8) @both", () => {
   test("in Persian", async ({ page }) => {
     await page.goto("/fa?year=1970&lanes=germany");
     await expect(badge(page, "germany")).toHaveText(/دولت هم‌زمان$/);
+  });
+});
+
+test.describe("Italy (stage 0) @both", () => {
+  const badge = (page: Page) => lane(page, "italy").locator("button[aria-controls]");
+  const right = (page: Page) => lane(page, "italy").locator("dl").last();
+  const openBeside = async (page: Page) => {
+    await badge(page).click();
+    await expect(page.locator(`[id="${await badge(page).getAttribute("aria-controls")}"]`)).toBeVisible();
+  };
+  const pill = (page: Page, id: string, name: RegExp) => lane(page, id).locator("ol").first().getByRole("button", { name });
+
+  test("Italy can be found, added and compared, and France suggests it", async ({ page }) => {
+    await page.goto("/en?year=1861&lanes=france");
+    await page.getByRole("button", { name: "Add country" }).click();
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.getByText("Often compared with France")).toBeVisible();
+    await expect(dialog.getByRole("button", { name: "Italy", exact: true })).toBeVisible();
+    await dialog.getByRole("combobox").fill("Italia");
+    await expect(dialog.getByRole("option")).toContainText(["Victor Emmanuel II"]);
+    await page.keyboard.press("Enter");
+    await page.keyboard.press("Escape");
+    await expect(lane(page, "italy")).toContainText("Victor Emmanuel II");
+    await expect(lane(page, "italy")).toContainText("Kingdom of Italy");
+    await expect(page).toHaveURL(/lanes=france,italy/);
+  });
+
+  test("1816: three parallel states behind one badge, without overflow", async ({ page }) => {
+    await page.goto("/en?year=1816&lanes=italy,france");
+    await expect(right(page)).toContainText("Kingdom of Sardinia");
+    await expect(badge(page)).toHaveText(/\+3\s*Parallel states$/);
+    await openBeside(page);
+    for (const text of ["Papal States", "Pius VII", "Grand Duchy of Tuscany", "Kingdom of the Two Sicilies", "Ferdinand I of the Two Sicilies"]) await expect(right(page)).toContainText(text);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)).toBe(false);
+    // Tuscany was abolished in 1801 and the Napoleonic kingdom ended in 1814.
+    await page.goto("/en?year=1806&lanes=italy");
+    await openBeside(page);
+    await expect(right(page)).toContainText("Napoleonic Kingdom of Italy");
+    await expect(right(page)).not.toContainText("Tuscany");
+  });
+
+  test("1816 in Persian, right to left", async ({ page }) => {
+    await page.goto("/fa?year=1816&lanes=italy");
+    await expect(badge(page)).toHaveText(/\+۳\s*دولت هم‌زمان$/);
+    await openBeside(page);
+    await expect(right(page)).toContainText("ایالات پاپی");
+    await expect(right(page)).toContainText("دوک‌نشین بزرگ توسکانی");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)).toBe(false);
+  });
+
+  test("1944: the Italian Social Republic is a rival, led by its label", async ({ page }) => {
+    await page.goto("/en?year=1944&lanes=italy");
+    await expect(badge(page)).toHaveText(/\+1\s*Also at this time$/);
+    await openBeside(page);
+    const text = await right(page).innerText();
+    expect(text).toContain("Benito Mussolini");
+    expect(text.indexOf("Italian Social Republic")).toBeGreaterThan(text.indexOf("German puppet state"));
+  });
+
+  test("a past state's card counts the terms of the year it lost the lane", async ({ page }) => {
+    const card = async (url: string, id: string, state: RegExp) => {
+      await page.goto(url);
+      await pill(page, id, state).focus();
+      return page.getByRole("tooltip");
+    };
+    await expect(await card("/en?year=1950&lanes=italy", "italy", /^Kingdom of Italy/)).toContainText("4 — from Victor Emmanuel II to Umberto II");
+    await expect(await card("/en?year=1995&lanes=russia", "russia", /^Soviet Union/)).toContainText("12 — from Vladimir Lenin to Valentin Pavlov");
+    await expect(await card("/en?year=1950&lanes=russia", "russia", /^Russian Empire/)).toContainText("10 — from Sergei Witte to Alexander Kerensky");
+    // Zoomed, so that Nazi Germany's pill is wide enough to press on a phone.
+    await expect(await card("/en?year=1950&lanes=germany&from=1925&to=1955", "germany", /^Nazi Germany/)).toContainText("3 — from Paul von Hindenburg to Karl Dönitz");
+    await expect(await card("/fa?year=1950&lanes=italy", "italy", /^پادشاهی ایتالیا/)).toContainText("۴ نفر — از ویکتور امانوئل دوم تا اومبرتوی دوم");
+    // By year nothing changes: 1946 is the Republic's.
+    await page.goto("/en?year=1946&lanes=italy");
+    await expect(right(page)).toContainText("Enrico De Nicola");
+    await expect(lane(page, "italy")).not.toContainText("Umberto II");
   });
 });
 
