@@ -21,3 +21,9 @@ Captured with Playwright (Chromium) against production builds. Not used by the a
 - `desktop-en-all-time` — Russia and Germany: the strip shows Russia's states on the all-time track.
 - `desktop-en-zoomed` / `desktop-fa-zoomed` — zoomed to 1900–1950: strip, slider with lens, and the detail track (Persian ticks are Solar Hijri).
 - `mobile-fa-zoomed` — phone, 375×812.
+
+## Stage 0: Italy and one-year terms (`stage-0/`)
+
+Italy's lane with its parallel states, in English and Persian, on desktop and phone, and the politics cards of the Soviet
+Union and the Kingdom of Italy before and after one-year terms in the year a state lost the lane were counted. See
+`stage-0/README.md`.
