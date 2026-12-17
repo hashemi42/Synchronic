@@ -7,7 +7,7 @@ import { FlagImage, NoFlagMark } from "@/components/flag-image";
 import { covers, flagFor, noFlagsFor } from "@/lib/data/query";
 import type { LanePeriod } from "@/lib/data/schema";
 import { fold } from "@/lib/search";
-import { governmentAt, headAt, othersAt, overlaps, reignAt, sameTerm, wholeOf, type LaneModel, type Reign } from "./model";
+import { governmentAt, headAt, othersAt, reignAt, sameTerm, termsIn, wholeOf, type LaneModel, type Reign } from "./model";
 
 type Props = {
   id: string;
@@ -52,16 +52,17 @@ export function StateCard({ id, model, period, year, locale, withheld, style, on
 
   const atCursor = covers(period, year);
   const current = atCursor ? reignAt(model, year) : null;
-  const rulers = model.reigns.filter((r) => overlaps(r, period));
+  // A past state counts every holder, those of the year it lost the lane too (Umberto II, 1946).
+  const rulers = termsIn(model, "reigns", period);
   // R4: where a party leader rules, the card names the leader and the formal head of state apart.
   const ledByLeader = atCursor ? current?.office === "leader" : rulers.some((r) => r.office === "leader");
   const head = ledByLeader && atCursor ? headAt(model, year) : null;
-  const heads = ledByLeader ? model.heads.filter((r) => overlaps(r, period)) : [];
+  const heads = ledByLeader ? termsIn(model, "heads", period) : [];
   // R8: other offices, such as Iran's presidents of 1980–1989, under their own title.
-  const otherOffices = atCursor ? othersAt(model, year) : model.others.filter((r) => overlaps(r, period));
+  const otherOffices = atCursor ? othersAt(model, year) : termsIn(model, "others", period);
   const otherTitles = [...new Map(otherOffices.map((r) => [r.title.en, r.title])).values()];
   const government = atCursor ? governmentAt(model, year) : null;
-  const governments = model.governments.filter((g) => overlaps(g, period));
+  const governments = termsIn(model, "governments", period);
   const list = (people: Reign[]) => [...new Set(people.map((p) => nameOf(p.person)))].join(locale === "fa" ? "، " : ", ");
   const summary = (people: Reign[], none: string) =>
     people.length === 0
