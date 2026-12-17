@@ -114,7 +114,7 @@ test.describe("add a country (AC-1 … AC-4)", () => {
     await page.goto("/en?year=1905&lanes=iran");
     await page.getByRole("button", { name: "Add country" }).click();
     await page.getByRole("button", { name: /Great powers, 1900s/ }).click();
-    await expect.poll(() => laneOrder(page)).toEqual(["uk", "france", "germany", "russia", "japan", "us"]);
+    await expect.poll(() => laneOrder(page)).toEqual(["uk", "france", "germany", "russia", "italy", "japan", "us"]);
   });
 });
 

@@ -14,6 +14,7 @@ export const LANE_HUES: Record<string, number> = {
   india: 305,
   japan: 330,
   us: 200,
+  italy: 118,
 };
 
 /** oklch(L C h) → "#rrggbb", clipped to sRGB. */

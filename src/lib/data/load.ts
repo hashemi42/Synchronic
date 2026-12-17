@@ -3,6 +3,7 @@ import france from "../../../data/merged/france.json";
 import germany from "../../../data/merged/germany.json";
 import india from "../../../data/merged/india.json";
 import iran from "../../../data/merged/iran.json";
+import italy from "../../../data/merged/italy.json";
 import japan from "../../../data/merged/japan.json";
 import russia from "../../../data/merged/russia.json";
 import turkey from "../../../data/merged/turkey.json";
@@ -16,7 +17,7 @@ import { validateCountryFile } from "./validate";
 
 // Reads the pipeline's output (PRD §6.3). The browser loads the same files per
 // country from public/data/ (NF-2). The order here is the order of the country picker.
-const files: Record<string, unknown> = { iran, uk, russia, turkey, france, germany, china, india, japan, us };
+const files: Record<string, unknown> = { iran, uk, russia, turkey, france, germany, china, india, japan, us, italy };
 
 /** A country file as it is in data/merged/, with `ruled-by` periods pointing at other files. */
 export function getMergedFile(id: string): CountryFile {
