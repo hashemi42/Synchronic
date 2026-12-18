@@ -15,7 +15,7 @@ export function LanguageSwitch({ legend }: { legend: string }) {
   const href = state === DEFAULTS ? "/" : `/?${toSearch(state)}`;
 
   return (
-    <ul aria-label={legend} className="flex items-center rounded-full border border-edge p-0.5">
+    <ul aria-label={legend} className="flex items-stretch overflow-hidden rounded-[2px] border border-ink">
       {routing.locales.map((l) => (
         <li key={l}>
           <Link
@@ -23,8 +23,9 @@ export function LanguageSwitch({ legend }: { legend: string }) {
             locale={l}
             lang={l}
             aria-current={l === locale ? "true" : undefined}
-            className={`flex h-8 min-w-10 items-center justify-center rounded-full px-3 text-sm font-medium ${
-              l === locale ? "bg-ink text-white" : "text-ink-2 hover:bg-fill"
+            // The Persian label is set a size up: Arabic script at 13 px reads smaller than Latin.
+            className={`flex h-[2.125rem] min-w-9 items-center justify-center px-2.5 font-medium sm:min-w-10 ${l === "fa" ? "text-[0.9375rem]" : "text-[0.8125rem]"} ${
+              l === locale ? "bg-ink text-paper-2" : "text-ink hover:bg-paper-3"
             }`}
           >
             {labels[l]}

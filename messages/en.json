@@ -9,9 +9,10 @@
     "primaryNav": "Primary",
     "search": "Search countries",
     "view": "View",
-    "viewInfographic": "Infographic",
+    "viewInfographic": "Chart",
     "viewMap": "Map",
     "soon": "Coming soon",
+    "soonShort": "soon",
     "github": "Synchronic on GitHub (opens in a new tab)"
   },
   "home": {
