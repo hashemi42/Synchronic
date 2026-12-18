@@ -106,7 +106,9 @@
     "people": "{people, plural, one {# person} other {# people}}",
     "peopleTerms": "{people, plural, one {# person} other {# people}} · {terms, plural, one {# term} other {# terms}}",
     "oneYear": "began and ended within one year.",
-    "onRecordFrom": "Heads of government on record from {year}."
+    "onRecordFrom": "Heads of government on record from {year}.",
+    "holders": "Office holders",
+    "close": "Close"
   },
   "add": {
     "trigger": "Add country",

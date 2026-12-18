@@ -106,7 +106,9 @@
     "people": "{people, number} نفر",
     "peopleTerms": "{people, number} نفر، {terms, number} دوره",
     "oneYear": "در یک سال آغاز شد و پایان یافت.",
-    "onRecordFrom": "رؤسای دولت از {year} ثبت شده‌اند."
+    "onRecordFrom": "رؤسای دولت از {year} ثبت شده‌اند.",
+    "holders": "دارندگان مناصب",
+    "close": "بستن"
   },
   "add": {
     "trigger": "افزودن کشور",

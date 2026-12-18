@@ -245,6 +245,19 @@ html[lang="fa"] body {
     bottom: -7.5px;
     transform: rotate(225deg);
   }
+  /* A card's lists, when they scroll: a faint shade at an edge with more beyond it (scroll shadows). */
+  .card-scroll {
+    background:
+      linear-gradient(var(--color-paper-2) 40%, transparent) top / 100% 1.25rem no-repeat local,
+      linear-gradient(transparent, var(--color-paper-2) 60%) bottom / 100% 1.25rem no-repeat local,
+      radial-gradient(farthest-side at 50% 0, oklch(0.25 0.022 55 / 0.16), transparent) top / 100% 0.5rem no-repeat scroll,
+      radial-gradient(farthest-side at 50% 100%, oklch(0.25 0.022 55 / 0.16), transparent) bottom / 100% 0.5rem no-repeat scroll;
+    background-color: var(--color-paper-2);
+  }
+  /* A card laid over the plate, or kept on screen while its band scrolls away, points at nothing. */
+  .plate-card[data-side="over"] > .plate-card-nub {
+    display: none;
+  }
   .leaders > li {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { displayRange, exactRange, formatNumber, gregorianRange, type CalendarLocale } from "@/lib/calendar";
 import { FlagImage, NoFlagMark } from "@/components/flag-image";
@@ -10,8 +10,11 @@ import { LANE_CODES } from "@/lib/lane-colors";
 import { fold } from "@/lib/search";
 import type { Range } from "@/lib/time";
 import { createScale, governmentAt, overlaps, reignAt, rulersDuring, sameTerm, wholeOf, type LaneModel, type Reign } from "./model";
-import { placeCard, StateCard } from "./state-card";
+import { bandSummary, placeCard, StateCard } from "./state-card";
 import { useElementWidth } from "./use-element-width";
+
+/** Where a pressed card scrolls its band to: this far below the top of the window. */
+const TOP_GAP = 24;
 
 type Props = {
   model: LaneModel;
@@ -47,66 +50,123 @@ export function Lane({
   dropEdge = null,
 }: Props) {
   const t = useTranslations("lane");
+  const tAll = useTranslations();
   const cardId = useId();
   const besideId = useId();
   // IN-6: rival governments and parallel states sit behind a "+N" badge.
   const [showBeside, setShowBeside] = useState(false);
 
-  // PO-1: the politics card opens on hover, focus or tap, and stays while the
-  // pointer is over it. Escape or a press elsewhere dismisses it.
-  const [openCard, setOpenCard] = useState<number | null>(null);
+  // PO-1: the politics card. A press on a band (click, tap, Enter or Space) opens it as a dialog and
+  // moves focus into it; Escape or its close button closes it and returns focus to the band. A mouse
+  // hovering a band previews it, and the preview stays while the pointer is over the card.
+  const [card, setCard] = useState<{ index: number; pinned: boolean } | null>(null);
+  const openCard = card?.index ?? null;
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const focusCard = useRef(false);
   const sectionRef = useRef<HTMLElement>(null);
   const laneRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
+  const bandOf = (index: number) => sectionRef.current?.querySelector<HTMLElement>(`[data-pill="${index}"]`) ?? null;
   const cancelClose = () => {
     if (closeTimer.current) clearTimeout(closeTimer.current);
     closeTimer.current = null;
   };
-  const show = (index: number) => {
+  const preview = (index: number) => {
     cancelClose();
-    setOpenCard(index);
+    setCard((c) => (c?.pinned ? c : { index, pinned: false }));
   };
   const hideSoon = () => {
     cancelClose();
-    closeTimer.current = setTimeout(() => setOpenCard(null), 150);
+    closeTimer.current = setTimeout(() => setCard((c) => (c?.pinned ? c : null)), 150);
+  };
+  const press = (index: number) => {
+    cancelClose();
+    const closing = card?.index === index && card.pinned;
+    focusCard.current = !closing;
+    setCard(closing ? null : { index, pinned: true });
+  };
+  const close = () => {
+    cancelClose();
+    if (openCard !== null) bandOf(openCard)?.focus();
+    setCard(null);
   };
   useEffect(() => {
     if (openCard === null) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpenCard(null);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      // Focus goes back to the band if it was in the card or on the band.
+      const active = document.activeElement;
+      const band = sectionRef.current?.querySelector<HTMLElement>(`[data-pill="${openCard}"]`);
+      const within = !!active && (!!cardRef.current?.contains(active) || active === band);
+      cancelClose();
+      if (within) band?.focus();
+      setCard(null);
+    };
     const onPress = (e: PointerEvent) => {
-      if (!sectionRef.current?.contains(e.target as Node)) setOpenCard(null);
+      if (!sectionRef.current?.contains(e.target as Node)) setCard(null);
+    };
+    // Non-modal: Tab may leave the card, and the card then closes.
+    const onFocus = (e: FocusEvent) => {
+      const band = sectionRef.current?.querySelector<HTMLElement>(`[data-pill="${openCard}"]`);
+      if (!cardRef.current?.contains(e.target as Node) && e.target !== band) setCard(null);
     };
     document.addEventListener("keydown", onKey);
     document.addEventListener("pointerdown", onPress);
+    document.addEventListener("focusin", onFocus);
     return () => {
       document.removeEventListener("keydown", onKey);
       document.removeEventListener("pointerdown", onPress);
+      document.removeEventListener("focusin", onFocus);
     };
   }, [openCard]);
   useEffect(() => cancelClose, []);
 
   const { file, states, persons, mainline, reigns } = model;
   const scale = createScale(range);
+  // What each band says beside its name and years: how many held each office. It does not change
+  // with the year, so it is worked out once per lane.
+  const summaries = useMemo(() => mainline.map((period) => bandSummary(model, period, tAll, locale)), [model, mainline, tAll, locale]);
 
-  // The card opens under its band and stays on screen: inside the plate, clear of the year's line
-  // where it can be, and above the band when there is no room below.
+  // The card opens beside its band and stays on screen: inside the visible plate, above the time
+  // dock, clear of the year's line where it can be. It is placed again as the page scrolls.
   useLayoutEffect(() => {
     if (openCard === null) return;
+    let frame = 0;
     const place = () => {
       const section = sectionRef.current;
-      const card = cardRef.current;
+      const el = cardRef.current;
       const pill = section?.querySelector<HTMLElement>(`[data-pill="${openCard}"]`);
       const track = laneRef.current;
-      if (!section || !card || !pill || !track) return;
+      if (!section || !el || !pill || !track) return;
       const box = track.getBoundingClientRect();
       const cursor = year >= range.from && year <= range.to ? box.left + (scale.pct(year + 0.5) / 100) * box.width : null;
       const period = mainline[openCard];
-      placeCard(card, pill, section, cursor, period.end !== null && period.end <= year ? "past" : period.start > year ? "later" : "now");
+      const when = period.end !== null && period.end <= year ? "past" : period.start > year ? "later" : "now";
+      return placeCard(el, pill, section, cursor, when, !!card?.pinned);
     };
-    place();
-    window.addEventListener("resize", place);
-    return () => window.removeEventListener("resize", place);
+    const soon = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(place);
+    };
+    const fit = place();
+    if (focusCard.current) {
+      focusCard.current = false;
+      // A pressed card with too little of the plate on screen (a phone, under the heading) first
+      // brings its band to the top of the window, so its lists have room to be read.
+      const pill = sectionRef.current?.querySelector<HTMLElement>(`[data-pill="${openCard}"]`);
+      if (fit?.cramped && pill) {
+        window.scrollBy({ top: pill.getBoundingClientRect().top - TOP_GAP, behavior: "instant" });
+        place();
+      }
+      cardRef.current?.focus({ preventScroll: true });
+    }
+    window.addEventListener("resize", soon);
+    window.addEventListener("scroll", soon, { passive: true });
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("resize", soon);
+      window.removeEventListener("scroll", soon);
+    };
   });
 
   // WCAG 2.5.8: a segment narrower than 24 px is drawn, but is not a button.
@@ -251,38 +311,46 @@ export function Lane({
                       </span>
                     </div>
                   ) : (
-                    <button
-                      type="button"
-                      data-pill={i}
-                      aria-describedby={openCard === i ? cardId : undefined}
-                      aria-expanded={openCard === i}
-                      onPointerEnter={(e) => e.pointerType === "mouse" && show(i)}
-                      onPointerLeave={(e) => e.pointerType === "mouse" && hideSoon()}
-                      onFocus={() => show(i)}
-                      onBlur={hideSoon}
-                      onClick={() => show(i)}
-                      className={`@container flex size-full cursor-default items-center gap-1.5 overflow-hidden px-[7px] text-[0.8125rem] leading-none focus-visible:z-10 focus-visible:outline-vermilion aria-expanded:z-10 aria-expanded:outline-[1.5px] aria-expanded:outline-offset-2 aria-expanded:outline-vermilion fa:text-[0.9375rem] ${tone}`}
-                    >
-                      {/* IN-2: the historical flag, in its mount, once the band is wide enough to hold it. */}
-                      {flag && (
-                        <FlagImage
-                          flag={flag}
-                          withheld={!!s && withheld.includes(s.id)}
-                          alt=""
-                          width={48}
-                          onInk={now}
-                          className="hidden h-[15.75px] w-[21.75px] @[6rem]:block"
-                        />
+                    <>
+                      <button
+                        type="button"
+                        data-pill={i}
+                        aria-haspopup="dialog"
+                        aria-expanded={openCard === i}
+                        aria-controls={openCard === i ? cardId : undefined}
+                        aria-describedby={summaries[i] ? `${cardId}-band-${i}` : undefined}
+                        onPointerEnter={(e) => e.pointerType === "mouse" && preview(i)}
+                        onPointerLeave={(e) => e.pointerType === "mouse" && hideSoon()}
+                        onClick={() => press(i)}
+                        className={`@container flex size-full cursor-default items-center gap-1.5 overflow-hidden px-[7px] text-[0.8125rem] leading-none focus-visible:z-10 focus-visible:outline-vermilion aria-expanded:z-10 aria-expanded:outline-[1.5px] aria-expanded:outline-offset-2 aria-expanded:outline-vermilion fa:text-[0.9375rem] ${tone}`}
+                      >
+                        {/* IN-2: the historical flag, in its mount, once the band is wide enough to hold it. */}
+                        {flag && (
+                          <FlagImage
+                            flag={flag}
+                            withheld={!!s && withheld.includes(s.id)}
+                            alt=""
+                            width={48}
+                            onInk={now}
+                            className="hidden h-[15.75px] w-[21.75px] @[6rem]:block"
+                          />
+                        )}
+                        {noFlag && <NoFlagMark className="hidden h-[15px] w-[21px] @[6rem]:block" />}
+                        <span dir="auto" className="truncate pb-px">
+                          {name}
+                        </span>
+                        <span className="sr-only">
+                          , {yearsFull(period)}
+                          {noFlag && `, ${t("noFlag")}`}
+                        </span>
+                      </button>
+                      {/* The band's description is short; the card itself is read when it is opened. */}
+                      {summaries[i] && (
+                        <span id={`${cardId}-band-${i}`} hidden>
+                          {summaries[i]}
+                        </span>
                       )}
-                      {noFlag && <NoFlagMark className="hidden h-[15px] w-[21px] @[6rem]:block" />}
-                      <span dir="auto" className="truncate pb-px">
-                        {name}
-                      </span>
-                      <span className="sr-only">
-                        , {yearsFull(period)}
-                        {noFlag && `, ${t("noFlag")}`}
-                      </span>
-                    </button>
+                    </>
                   )}
                 </li>
               );
@@ -359,6 +427,7 @@ export function Lane({
           withheld={withheld}
           onPointerEnter={cancelClose}
           onPointerLeave={hideSoon}
+          onClose={close}
         />
       )}
 
