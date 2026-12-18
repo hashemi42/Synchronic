@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 // Next.js keeps the previous page in the DOM, hidden (React <Activity>), so
 // every locator here looks at visible elements only.
@@ -352,7 +352,8 @@ test.describe("top bar (SH-1) @both", () => {
   test("Ctrl+K and ⌘K open the same dialog", async ({ page, isMobile }) => {
     test.skip(!!isMobile, "needs a hardware keyboard");
     await page.goto("/en?year=1919&lanes=uk");
-    await page.getByRole("heading", { name: "World history, side by side" }).click();
+    // Somewhere on the page that is not a control.
+    await page.getByRole("heading", { level: 1 }).click();
     await page.keyboard.press("Control+K");
     await expect(page.getByRole("dialog")).toBeVisible();
     await page.keyboard.press("Escape");
@@ -364,7 +365,7 @@ test.describe("top bar (SH-1) @both", () => {
   test("the view switch shows the map as coming soon and does nothing", async ({ page }) => {
     await page.goto("/en?year=1919&lanes=uk");
     const view = page.getByRole("group", { name: "View" });
-    await expect(view.getByText("Infographic")).toHaveAttribute("aria-current", "page");
+    await expect(view.getByText("Chart", { exact: true })).toHaveAttribute("aria-current", "page");
     const map = view.getByRole("button", { name: /^Map/ });
     await expect(map).toHaveAttribute("aria-disabled", "true");
     await expect(map).toHaveAccessibleDescription("Coming soon");
@@ -384,7 +385,7 @@ test.describe("top bar (SH-1) @both", () => {
   test("in Persian everything is translated, reads right to left, and fits", async ({ page }) => {
     await page.goto("/fa?year=1919&lanes=uk");
     await expect(page.getByRole("button", { name: "جست‌وجوی کشور" })).toBeVisible();
-    await expect(page.getByRole("group", { name: "نما" }).getByText("اینفوگرافیک")).toBeVisible();
+    await expect(page.getByRole("group", { name: "نما" }).getByText("نمودار", { exact: true })).toBeVisible();
     await expect(page.getByRole("button", { name: /^نقشه/ })).toHaveAttribute("aria-disabled", "true");
     await expect(page.getByRole("link", { name: /در گیت‌هاب/ })).toBeVisible();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -639,18 +640,49 @@ test.describe("Italy (stage 0) @both", () => {
     expect(text.indexOf("Italian Social Republic")).toBeGreaterThan(text.indexOf("German puppet state"));
   });
 
-  test("a past state's card counts the terms of the year it lost the lane", async ({ page }) => {
+  test("a past state's card lists every holder, those of the year it lost the lane too", async ({ page }) => {
     const card = async (url: string, id: string, state: RegExp) => {
       await page.goto(url);
       await pill(page, id, state).focus();
       return page.getByRole("tooltip");
     };
-    await expect(await card("/en?year=1950&lanes=italy", "italy", /^Kingdom of Italy/)).toContainText("4 — from Victor Emmanuel II to Umberto II");
-    await expect(await card("/en?year=1995&lanes=russia", "russia", /^Soviet Union/)).toContainText("12 — from Vladimir Lenin to Valentin Pavlov");
-    await expect(await card("/en?year=1950&lanes=russia", "russia", /^Russian Empire/)).toContainText("10 — from Sergei Witte to Alexander Kerensky");
+    /** The holders of one office on the card, in order, and its first and last. */
+    const holders = async (card: Locator, office: string, count: number, first: string, last: string) => {
+      const items = card.getByRole("list", { name: office, exact: true }).getByRole("listitem");
+      await expect(items).toHaveCount(count);
+      await expect(items.first()).toContainText(first);
+      await expect(items.last()).toContainText(last);
+      return items;
+    };
+
+    // Umberto II reigned from May to June 1946: listed, and marked as a term within one year.
+    let italy = await card("/en?year=1950&lanes=italy", "italy", /^Kingdom of Italy/);
+    const kings = await holders(italy, "Heads of state", 4, "Victor Emmanuel II", "Umberto II");
+    await expect(kings.last()).toContainText("1946");
+    await expect(italy).toContainText("4 people");
+    await expect(italy).toContainText("began and ended within one year.");
+
+    const soviet = await card("/en?year=1995&lanes=russia", "russia", /^Soviet Union/);
+    await holders(soviet, "Heads of government", 12, "Vladimir Lenin", "Valentin Pavlov");
+    await expect(soviet.getByRole("list", { name: "Leaders", exact: true })).toBeVisible();
+
+    // Ivan Goremykin was Chairman twice: nine people, ten terms.
+    const empire = await card("/en?year=1950&lanes=russia", "russia", /^Russian Empire/);
+    await holders(empire, "Heads of government", 10, "Sergei Witte", "Alexander Kerensky");
+    await holders(empire, "Heads of state", 7, "Catherine II", "Nicholas II");
+    await expect(empire).toContainText("9 people · 10 terms");
+    await expect(empire).toContainText("7 people");
+    await expect(empire).toContainText("Heads of government on record from 1905.");
+    await expect(empire).toContainText("a past state in 1950");
+
     // Zoomed, so that Nazi Germany's pill is wide enough to press on a phone.
-    await expect(await card("/en?year=1950&lanes=germany&from=1925&to=1955", "germany", /^Nazi Germany/)).toContainText("3 — from Paul von Hindenburg to Karl Dönitz");
-    await expect(await card("/fa?year=1950&lanes=italy", "italy", /^پادشاهی ایتالیا/)).toContainText("۴ نفر — از ویکتور امانوئل دوم تا اومبرتوی دوم");
+    const nazi = await card("/en?year=1950&lanes=germany&from=1925&to=1955", "germany", /^Nazi Germany/);
+    await holders(nazi, "Heads of state", 3, "Paul von Hindenburg", "Karl Dönitz");
+
+    italy = await card("/fa?year=1950&lanes=italy", "italy", /^پادشاهی ایتالیا/);
+    await holders(italy, "رؤسای کشور", 4, "ویکتور امانوئل دوم", "اومبرتوی دوم");
+    await expect(italy).toContainText("۴ نفر");
+    await expect(italy).toContainText("در یک سال آغاز شد و پایان یافت.");
     // By year nothing changes: 1946 is the Republic's.
     await page.goto("/en?year=1946&lanes=italy");
     await expect(right(page)).toContainText("Enrico De Nicola");
@@ -694,6 +726,39 @@ test.describe("link previews (NF-6)", () => {
   });
 });
 
+test.describe("Chart of Reigns (A1) @both", () => {
+  test("the heading names the comparison, and the reign it is anchored to", async ({ page }) => {
+    await page.goto("/en?year=1919&lanes=iran,russia,uk,turkey&anchor=ahmad-shah-qajar");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Iran, Russia, United Kingdom, and Turkey in 1919");
+    await expect(page.locator("main")).toContainText("During the reign of Ahmad Shah Qajar");
+    await expect(page).toHaveTitle("Iran, Russia, United Kingdom, and Turkey during the reign of Ahmad Shah Qajar (1909–1925) — Synchronic");
+    await page.getByRole("button", { name: "Remove anchor" }).click();
+    await expect(page).toHaveTitle("Iran, Russia, United Kingdom, and Turkey in 1919 — Synchronic");
+    // Without an anchor, a first visit gets the short way in.
+    await expect(page.locator("main")).toContainText("Who ruled where, at the same moment.");
+    await page.goto("/fa?year=1816&lanes=italy,france");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("ایتالیا و فرانسه در ۱۱۹۵");
+  });
+
+  test("a card counts people and terms in Persian digits", async ({ page }) => {
+    await page.goto("/fa?year=1919&lanes=russia");
+    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^امپراتوری روسیه/ }).focus();
+    const card = page.getByRole("tooltip");
+    await expect(card).toContainText("۹ نفر، ۱۰ دوره");
+    await expect(card).toContainText("۷ نفر");
+    await expect(card.getByRole("list", { name: "رؤسای دولت", exact: true }).getByRole("listitem")).toHaveCount(10);
+  });
+
+  test("a past state's card keeps clear of the year's line", async ({ page, isMobile }) => {
+    test.skip(!!isMobile, "a phone has no room beside the line");
+    await page.goto("/en?year=1919&lanes=iran,russia,uk,turkey&anchor=ahmad-shah-qajar");
+    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^Russian Empire/ }).focus();
+    const card = (await page.getByRole("tooltip").boundingBox())!;
+    const line = (await lane(page, "russia").locator("[data-cursor]").boundingBox())!;
+    expect(card.x + card.width).toBeLessThan(line.x);
+  });
+});
+
 test.describe("self-hosted assets @both", () => {
   test("a page makes no request to another site, and every flag loads", async ({ page }) => {
     const foreign: string[] = [];
@@ -724,7 +789,8 @@ test.describe("self-hosted assets @both", () => {
     await page.goto("/fa?year=1919&lanes=iran");
     await lane(page, "iran").getByRole("button", { name: /^ایران قاجاری/ }).focus();
     const flag = page.getByRole("tooltip").locator("img");
-    await expect(flag).toHaveAttribute("src", /^\/flags\/.+-320\.png$/);
+    // The card's flag is a 42 px mount: the 96 px file covers it on a 2× screen.
+    await expect(flag).toHaveAttribute("src", /^\/flags\/.+-96\.png$/);
     await expect.poll(() => flag.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
   });
 

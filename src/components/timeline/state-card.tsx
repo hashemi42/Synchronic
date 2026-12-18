@@ -266,18 +266,23 @@ export function StateCard({ ref, id, model, period, year, locale, withheld, onPo
 
         {lists.length > 0 ? (
           <div className="mt-3 flex flex-wrap gap-x-5 gap-y-3 border-t-[0.75px] border-rule pt-2.5">
-            {lists.map((list) => {
+            {lists.map((list, i) => {
               const people = new Set(list.terms.map((r) => r.person)).size;
+              const titleId = `${id}-list-${i}`;
               const cols = columnsFor(list.terms.length);
               return (
                 <div key={list.key} style={{ flex: `${cols} 1 ${cols * 11}rem` }} className="min-w-0">
                   <p className="mb-1 flex items-baseline justify-between gap-3">
-                    <span className="type-name text-sm fa:text-[0.9375rem]">{list.title}</span>
+                    <span id={titleId} className="type-name text-sm fa:text-[0.9375rem]">
+                      {list.title}
+                    </span>
+                    {/* Read as "Heads of government, 9 people · 10 terms". */}
+                    <span className="sr-only">{locale === "fa" ? "، " : ", "}</span>
                     <span className="shrink-0 text-2xs text-ink-3">
                       {people === list.terms.length ? t("card.people", { people }) : t("card.peopleTerms", { people, terms: list.terms.length })}
                     </span>
                   </p>
-                  <ol style={{ columns: `${cols} 10.5rem` }} className="leaders gap-x-3.5 text-xs leading-[1.55] fa:text-[0.8125rem]">
+                  <ol aria-labelledby={titleId} style={{ columns: `${cols} 10.5rem` }} className="leaders gap-x-3.5 text-xs leading-[1.55] fa:text-[0.8125rem]">
                     {list.terms.map((r) => {
                       const whole = wholeOf(r);
                       return (

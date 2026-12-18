@@ -338,7 +338,12 @@ export function Lane({
 
           {/* IN-3: the cursor marks the selected year, in vermilion, through the whole row. */}
           {inView && (
-            <div aria-hidden="true" style={{ insetInlineStart: scale.cursor(year) }} className="pointer-events-none absolute inset-y-0 z-10 w-[1.5px] -translate-x-1/2 bg-vermilion" />
+            <div
+              aria-hidden="true"
+              data-cursor
+              style={{ insetInlineStart: scale.cursor(year) }}
+              className="pointer-events-none absolute inset-y-0 z-10 w-[1.5px] -translate-x-1/2 bg-vermilion"
+            />
           )}
         </div>
       </div>
