@@ -119,17 +119,48 @@ test.describe("add a country (AC-1 … AC-4)", () => {
 });
 
 test.describe("politics card (PO-1)", () => {
-  test("opens on focus and closes with Escape", async ({ page }) => {
+  test("a press opens it as a dialog; Escape and its close button return focus to the band", async ({ page }) => {
     await page.goto("/en?year=1920&lanes=france");
     const pill = lane(page, "france").getByRole("button", { name: /^Third Republic/ });
+    // Focus alone opens nothing: the band says how many held each office, and that it opens a dialog.
     await pill.focus();
-    const card = page.getByRole("tooltip");
+    await expect(pill).toHaveAttribute("aria-haspopup", "dialog");
+    await expect(pill).toHaveAttribute("aria-expanded", "false");
+    await expect(pill).toHaveAccessibleDescription(/^Heads of state: \d+ people; Heads of government: \d+ people/);
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+
+    await pill.press("Enter");
+    const card = page.getByRole("dialog", { name: "Third Republic" });
+    await expect(card).toBeFocused();
+    await expect(pill).toHaveAttribute("aria-expanded", "true");
     await expect(card).toContainText("Head of state in 1920");
     await expect(card).toContainText("Alexandre Millerand");
     await expect(card).toContainText("Head of government in 1920");
     await expect(card).toContainText("Parliamentary republic");
     await page.keyboard.press("Escape");
     await expect(card).toBeHidden();
+    await expect(pill).toBeFocused();
+
+    await pill.press("Enter");
+    await card.getByRole("button", { name: "Close" }).click();
+    await expect(card).toBeHidden();
+    await expect(pill).toBeFocused();
+
+    // Non-modal: Tab can leave it, and it closes behind.
+    await pill.press("Enter");
+    await expect(card).toBeFocused();
+    for (let i = 0; i < 3; i++) await page.keyboard.press("Tab");
+    await expect(card).toBeHidden();
+  });
+
+  test("a mouse hovering a band previews its card", async ({ page, isMobile }) => {
+    test.skip(!!isMobile, "no hover on a phone");
+    await page.goto("/en?year=1920&lanes=france");
+    const pill = lane(page, "france").getByRole("button", { name: /^Third Republic/ });
+    await pill.hover();
+    await expect(page.getByRole("dialog", { name: "Third Republic" })).toBeVisible();
+    await page.mouse.move(5, 5);
+    await expect(page.getByRole("dialog")).toBeHidden();
   });
 });
 
@@ -258,8 +289,8 @@ test.describe("Persian dates are Solar Hijri everywhere (L-4) @both", () => {
   test("the politics card and world row use the same format", async ({ page }) => {
     await page.goto("/fa?year=1941&lanes=germany&from=1925&to=1955");
     await expect(page.locator("[data-world-row]:visible")).toContainText("۱۳۱۸–۱۳۲۴"); // 1939–1945
-    await lane(page, "germany").getByRole("button", { name: /^آلمان نازی/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "germany").getByRole("button", { name: /^آلمان نازی/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("۱۳۱۲–۱۳۲۴ · ۱۹۳۳–۱۹۴۵ م");
   });
 });
@@ -411,8 +442,8 @@ test.describe("top bar (SH-1) @both", () => {
 test.describe("party leader and formal head of state (R4) @both", () => {
   test("the Soviet card names the leader and the head of state apart", async ({ page }) => {
     await page.goto("/en?year=1970&lanes=russia");
-    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^Soviet Union/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^Soviet Union/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("Leader in 1970");
     await expect(card).toContainText("Leonid Brezhnev");
     await expect(card).toContainText("Head of state in 1970");
@@ -424,16 +455,16 @@ test.describe("party leader and formal head of state (R4) @both", () => {
 
   test("China in 1965, in Persian", async ({ page }) => {
     await page.goto("/fa?year=1965&lanes=china");
-    await lane(page, "china").locator("ol").first().getByRole("button", { name: /^جمهوری خلق چین/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "china").locator("ol").first().getByRole("button", { name: /^جمهوری خلق چین/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("مائو تسه‌تونگ");
     await expect(card).toContainText("لیو شائوچی");
   });
 
   test("a lane without a party leader keeps a single head-of-state row", async ({ page }) => {
     await page.goto("/en?year=1970&lanes=uk");
-    await lane(page, "uk").locator("ol").first().getByRole("button", { name: /^United Kingdom\s*,/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "uk").locator("ol").first().getByRole("button", { name: /^United Kingdom\s*,/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("Head of state in 1970");
     await expect(card).not.toContainText("Leader in");
   });
@@ -442,8 +473,8 @@ test.describe("party leader and formal head of state (R4) @both", () => {
 test.describe("other offices and de facto heads of state (R8, R2) @both", () => {
   test("Iran in 1985: Supreme Leader, Prime Minister and President on one card", async ({ page }) => {
     await page.goto("/en?year=1985&lanes=iran");
-    await lane(page, "iran").locator("ol").first().getByRole("button", { name: /^Islamic Republic of Iran/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "iran").locator("ol").first().getByRole("button", { name: /^Islamic Republic of Iran/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("Head of state in 1985");
     await expect(card).toContainText("Ruhollah Khomeini");
     await expect(card).toContainText("Mir-Hossein Mousavi");
@@ -455,8 +486,8 @@ test.describe("other offices and de facto heads of state (R8, R2) @both", () => 
 
   test("Iran in 1981 lists all three presidents of that year, in Persian", async ({ page }) => {
     await page.goto("/fa?year=1981&lanes=iran");
-    await lane(page, "iran").locator("ol").first().getByRole("button", { name: /^جمهوری اسلامی ایران/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "iran").locator("ol").first().getByRole("button", { name: /^جمهوری اسلامی ایران/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("رئیس‌جمهور در");
     await expect(card).toContainText("ابوالحسن بنی‌صدر");
     await expect(card).toContainText("محمدعلی رجایی");
@@ -465,8 +496,8 @@ test.describe("other offices and de facto heads of state (R8, R2) @both", () => 
 
   test("China in 1977: the acting NPC chair as de facto head of state", async ({ page }) => {
     await page.goto("/en?year=1977&lanes=china");
-    await lane(page, "china").locator("ol").first().getByRole("button", { name: /^People's Republic of China/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "china").locator("ol").first().getByRole("button", { name: /^People's Republic of China/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("Leader in 1977");
     await expect(card).toContainText("Head of state in 1977");
     await expect(card).toContainText("Soong Ching-ling");
@@ -502,23 +533,23 @@ test.describe("data-phase records on screen (#11) @both", () => {
   test("one term that is both offices gets one row; two terms keep two", async ({ page }) => {
     await page.goto("/en?year=1942&lanes=us,turkey");
     await expect(right(page, "us").getByText("Franklin D. Roosevelt")).toHaveCount(1);
-    await pill(page, "us", /^United States/).focus();
-    const card = page.getByRole("tooltip");
+    await pill(page, "us", /^United States/).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("Head of state and government in 1942");
     await expect(card).not.toContainText("Head of government in");
     // Erdoğan: head of state from 2014, head of government from 2018.
     await page.goto("/fa?year=2020&lanes=turkey");
-    await pill(page, "turkey", /^ترکیه|^جمهوری ترکیه/).focus();
-    await expect(page.getByRole("tooltip")).toContainText("رئیس کشور در");
-    await expect(page.getByRole("tooltip")).toContainText("رئیس دولت در");
+    await pill(page, "turkey", /^ترکیه|^جمهوری ترکیه/).click();
+    await expect(page.getByRole("dialog")).toContainText("رئیس کشور در");
+    await expect(page.getByRole("dialog")).toContainText("رئیس دولت در");
   });
 
   test("years without a documented flag say so, on the lane, the pill and the card", async ({ page }) => {
     await page.goto("/en?year=1850&lanes=iran");
     await expect(right(page, "iran")).toContainText("No documented flag");
     const qajar = pill(page, "iran", /^Qajar Iran.*No documented flag/);
-    await qajar.focus();
-    await expect(page.getByRole("tooltip")).toContainText(/No documented flag · 1789–1907/);
+    await qajar.click();
+    await expect(page.getByRole("dialog")).toContainText(/No documented flag · 1789–1907/);
     // Once a flag is documented, nothing is said.
     await page.goto("/en?year=1919&lanes=iran");
     await expect(right(page, "iran").locator("img")).toHaveCount(1);
@@ -643,8 +674,8 @@ test.describe("Italy (stage 0) @both", () => {
   test("a past state's card lists every holder, those of the year it lost the lane too", async ({ page }) => {
     const card = async (url: string, id: string, state: RegExp) => {
       await page.goto(url);
-      await pill(page, id, state).focus();
-      return page.getByRole("tooltip");
+      await pill(page, id, state).click();
+      return page.getByRole("dialog");
     };
     /** The holders of one office on the card, in order, and its first and last. */
     const holders = async (card: Locator, office: string, count: number, first: string, last: string) => {
@@ -742,8 +773,8 @@ test.describe("Chart of Reigns (A1) @both", () => {
 
   test("a card counts people and terms in Persian digits", async ({ page }) => {
     await page.goto("/fa?year=1919&lanes=russia");
-    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^امپراتوری روسیه/ }).focus();
-    const card = page.getByRole("tooltip");
+    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^امپراتوری روسیه/ }).click();
+    const card = page.getByRole("dialog");
     await expect(card).toContainText("۹ نفر، ۱۰ دوره");
     await expect(card).toContainText("۷ نفر");
     await expect(card.getByRole("list", { name: "رؤسای دولت", exact: true }).getByRole("listitem")).toHaveCount(10);
@@ -752,11 +783,89 @@ test.describe("Chart of Reigns (A1) @both", () => {
   test("a past state's card keeps clear of the year's line", async ({ page, isMobile }) => {
     test.skip(!!isMobile, "a phone has no room beside the line");
     await page.goto("/en?year=1919&lanes=iran,russia,uk,turkey&anchor=ahmad-shah-qajar");
-    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^Russian Empire/ }).focus();
-    const card = (await page.getByRole("tooltip").boundingBox())!;
+    await lane(page, "russia").locator("ol").first().getByRole("button", { name: /^Russian Empire/ }).click();
+    const card = (await page.getByRole("dialog").boundingBox())!;
     const line = (await lane(page, "russia").locator("[data-cursor]").boundingBox())!;
     expect(card.x + card.width).toBeLessThan(line.x);
   });
+});
+
+test.describe("long politics cards @both", () => {
+  const cases = [
+    {
+      url: "/en?year=1930&lanes=iran,russia,uk,turkey",
+      lane: "turkey",
+      state: "Ottoman Empire",
+      summary: "Heads of state: 9 people; Heads of government: 62 people · 92 terms",
+      region: "Office holders",
+      list: "Heads of government",
+      count: 92,
+    },
+    {
+      url: "/fa?year=1930&lanes=iran,russia,uk,turkey",
+      lane: "turkey",
+      state: "امپراتوری عثمانی",
+      summary: "رؤسای کشور: ۹ نفر؛ رؤسای دولت: ۶۲ نفر، ۹۲ دوره",
+      region: "دارندگان مناصب",
+      list: "رؤسای دولت",
+      count: 92,
+    },
+    { url: "/en?year=1950&lanes=iran,uk", lane: "uk", state: "United Kingdom of Great Britain and Ireland", region: "Office holders", list: "Heads of government" },
+    { url: "/fa?year=1950&lanes=iran,uk", lane: "uk", state: "پادشاهی متحد بریتانیای کبیر و ایرلند", region: "دارندگان مناصب", list: "رؤسای دولت" },
+  ];
+
+  for (const c of cases) {
+    test(`${c.state}: on screen, above the dock, every holder reachable`, async ({ page, isMobile }) => {
+      await page.goto(c.url);
+      const band = lane(page, c.lane).locator("ol").first().getByRole("button", { name: new RegExp(`^${c.state}`) });
+      // The band's description is short: how many held each office, not the whole card.
+      if (c.summary) await expect(band).toHaveAccessibleDescription(c.summary);
+      const description = await band.evaluate((b) => document.getElementById(b.getAttribute("aria-describedby") ?? "")?.textContent ?? "");
+      expect(description.length).toBeLessThan(120);
+
+      await band.press("Enter");
+      const card = page.getByRole("dialog", { name: c.state });
+      await expect(card).toBeFocused();
+
+      // Inside the window and the plate, and never under the time dock.
+      const box = (await card.boundingBox())!;
+      const dock = (await page.locator("[data-time-dock]:visible").boundingBox())!;
+      const plate = (await page.locator(".plate:visible").boundingBox())!;
+      const view = page.viewportSize()!;
+      expect(box.y).toBeGreaterThanOrEqual(Math.max(plate.y, 0) - 1);
+      expect(box.y + box.height).toBeLessThanOrEqual(Math.min(dock.y, view.height, plate.y + plate.height) + 1);
+      expect(box.x).toBeGreaterThanOrEqual(0);
+      expect(box.x + box.width).toBeLessThanOrEqual(view.width);
+
+      // The lists scroll in a focusable, labelled region: by keyboard,
+      const region = card.getByRole("region", { name: c.region });
+      await expect(region).toHaveAttribute("tabindex", "0");
+      expect(await region.evaluate((r) => r.scrollHeight > r.clientHeight)).toBe(true);
+      await region.focus();
+      await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+      await page.keyboard.press("End");
+      // At the end, within a pixel or two of fractional layout.
+      await expect.poll(() => region.evaluate((r) => r.scrollTop + r.clientHeight >= r.scrollHeight - 2)).toBe(true);
+      // every holder can be brought into view,
+      const items = card.getByRole("list", { name: c.list, exact: true }).getByRole("listitem");
+      if (c.count) await expect(items).toHaveCount(c.count);
+      for (const item of [items.first(), items.last()]) {
+        await item.scrollIntoViewIfNeeded();
+        await expect(item).toBeInViewport();
+      }
+      // and by mouse wheel.
+      if (!isMobile) {
+        await region.evaluate((r) => (r.scrollTop = 0));
+        await region.hover();
+        await page.mouse.wheel(0, 300);
+        await expect.poll(() => region.evaluate((r) => r.scrollTop)).toBeGreaterThan(0);
+      }
+
+      await page.keyboard.press("Escape");
+      await expect(card).toBeHidden();
+      await expect(band).toBeFocused();
+    });
+  }
 });
 
 test.describe("self-hosted assets @both", () => {
@@ -770,7 +879,7 @@ test.describe("self-hosted assets @both", () => {
       if (r.status() >= 400) failed.push(`${r.status()} ${r.url()}`);
     });
     await page.goto("/en?year=1919&lanes=iran,uk,russia,turkey,china,japan");
-    await page.getByRole("button", { name: /^Nazi Germany|^Qajar Iran/ }).first().focus();
+    await page.getByRole("button", { name: /^Nazi Germany|^Qajar Iran/ }).first().click();
     await page.waitForLoadState("networkidle");
     // Lazy flags load as they scroll in; bring them all in view.
     await page.evaluate(async () => {
@@ -787,8 +896,8 @@ test.describe("self-hosted assets @both", () => {
 
   test("the politics card shows its flag from our own origin", async ({ page }) => {
     await page.goto("/fa?year=1919&lanes=iran");
-    await lane(page, "iran").getByRole("button", { name: /^ایران قاجاری/ }).focus();
-    const flag = page.getByRole("tooltip").locator("img");
+    await lane(page, "iran").getByRole("button", { name: /^ایران قاجاری/ }).click();
+    const flag = page.getByRole("dialog").locator("img");
     // The card's flag is a 42 px mount: the 96 px file covers it on a 2× screen.
     await expect(flag).toHaveAttribute("src", /^\/flags\/.+-96\.png$/);
     await expect.poll(() => flag.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);

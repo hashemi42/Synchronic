@@ -4,7 +4,7 @@ import { expect, test, type Page } from "@playwright/test";
 /**
  * axe checks against WCAG 2.2 A and AA (PRD §9, goal 5) in each state a
  * reader reaches: the default view, an anchored comparison, the Add-country
- * dialog and the politics card, in English and Persian, on desktop and phone.
+ * dialog and the politics card (a long one too), in English and Persian, on desktop and phone.
  */
 const WCAG = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
@@ -41,7 +41,7 @@ for (const locale of ["en", "fa"] as const) {
 
     test("Add-country dialog", async ({ page }) => {
       await page.goto(`/${locale}?year=1919&lanes=iran`);
-      await page.locator("main button[aria-haspopup=dialog]:visible").click();
+      await page.locator("main button[aria-haspopup=dialog]:not([data-pill]):visible").click();
       await expect(page.getByRole("dialog")).toBeVisible();
       await audit(page);
     });
@@ -77,8 +77,8 @@ for (const locale of ["en", "fa"] as const) {
       await audit(page);
       // The card of a state without a documented flag.
       await page.goto(`/${locale}?year=1850&lanes=iran,us`);
-      await page.locator('[data-lane-id="iran"]:visible ol').first().getByRole("button").first().focus();
-      await expect(page.getByRole("tooltip")).toBeVisible();
+      await page.locator('[data-lane-id="iran"]:visible ol').first().getByRole("button").first().click();
+      await expect(page.getByRole("dialog")).toBeVisible();
       await audit(page);
     });
 
@@ -98,8 +98,21 @@ for (const locale of ["en", "fa"] as const) {
         .locator('[data-lane-id="italy"]:visible ol')
         .first()
         .getByRole("button", { name: locale === "en" ? /^Kingdom of Italy/ : /^پادشاهی ایتالیا/ })
-        .focus();
-      await expect(page.getByRole("tooltip")).toBeVisible();
+        .click();
+      await expect(page.getByRole("dialog")).toBeVisible();
+      await audit(page);
+    });
+
+    test("a long politics card, its lists scrolling", async ({ page }) => {
+      await page.goto(`/${locale}?year=1930&lanes=iran,russia,uk,turkey`);
+      await page
+        .locator('[data-lane-id="turkey"]:visible ol')
+        .first()
+        .getByRole("button", { name: locale === "en" ? /^Ottoman Empire/ : /^امپراتوری عثمانی/ })
+        .click();
+      const lists = page.getByRole("dialog").locator("[data-card-lists]");
+      await expect(lists).toBeVisible();
+      expect(await lists.evaluate((r) => r.scrollHeight > r.clientHeight)).toBe(true);
       await audit(page);
     });
 
@@ -110,8 +123,8 @@ for (const locale of ["en", "fa"] as const) {
         .locator('[data-lane-id="germany"]:visible ol')
         .first()
         .getByRole("button", { name: locale === "en" ? /^Nazi Germany/ : /^آلمان نازی/ })
-        .focus();
-      await expect(page.getByRole("tooltip")).toBeVisible();
+        .click();
+      await expect(page.getByRole("dialog")).toBeVisible();
       await audit(page);
     });
   });
