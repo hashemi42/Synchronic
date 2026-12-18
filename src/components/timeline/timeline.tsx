@@ -18,6 +18,7 @@ import type { EraContext } from "./context-strip";
 import { TimeDock } from "./time-dock";
 import { seedCountryFiles, useCountryFiles } from "./use-country-files";
 import { TimeAxis } from "./time-axis";
+import { PlateKey } from "./plate-key";
 import { WorldRow } from "./world-row";
 import { ZoomControls } from "./zoom-controls";
 
@@ -495,6 +496,7 @@ export function Timeline({
                 </section>
               );
             })}
+            {laneOrder.length > 0 && <PlateKey country={laneOrder[0]} />}
           </div>
         </div>
 

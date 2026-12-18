@@ -169,6 +169,8 @@ html[lang="fa"] body {
   .cell-m { grid-area: m; }
   .cell-t { grid-area: t; }
   .cell-k { grid-area: k; }
+  /* The plate's key runs across the track and the key column. */
+  .cell-key { grid-area: t; }
   @media (min-width: 48rem) {
     .plate-row {
       grid-template-areas: "m k" "t k";
@@ -178,6 +180,12 @@ html[lang="fa"] body {
     .plate-row > .cell-k {
       border-inline-start: 0.75px solid var(--color-rule);
     }
+  }
+  @media (min-width: 48rem) {
+    .plate-row > .cell-key { grid-area: 2 / 1 / 3 / -1; }
+  }
+  @media (min-width: 64rem) {
+    .plate-row > .cell-key { grid-area: 1 / 2 / 2 / -1; }
   }
   @media (min-width: 64rem) {
     .plate-row {
