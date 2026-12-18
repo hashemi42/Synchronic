@@ -975,15 +975,18 @@ test.describe("key (A2) @both", () => {
     ]);
     // Drawn in the first lane's ink.
     await expect(key).toHaveAttribute("data-country", "italy");
+    // The hatched swatch says what the column's heading says; the word "rival" is never shown.
+    await expect(page.locator("main")).not.toContainText(/rival/i);
     await page.goto("/fa?year=1816&lanes=france,italy");
     await expect(page.locator("[data-plate-key]:visible").getByRole("listitem")).toHaveText([
       "دولت در سال نمایش‌داده‌شده",
       "دولت‌های دیگر همان سرزمین",
       "دولت هم‌زمان",
-      "هم‌زمان (رقیب)",
+      "هم‌زمان",
       "فرمانروایان؛ فرمانروای این سال شنگرفی",
     ]);
     await expect(page.locator("[data-plate-key]:visible")).toHaveAttribute("data-country", "france");
+    await expect(page.locator("main")).not.toContainText("رقیب");
     await page.goto("/en?year=1816&lanes=italy");
     await lane(page, "italy").getByRole("button", { name: "Remove Italy" }).click();
     await expect(page.locator("[data-plate-key]:visible")).toHaveCount(0);
