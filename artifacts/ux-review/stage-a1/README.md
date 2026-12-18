@@ -12,7 +12,7 @@ the phone shots are 375 px wide at 2×.
 
 | File | What it shows |
 |---|---|
-| `scene-1-en-1919-before.png` → `-after.png` | Scene 1: Iran, Russia, the United Kingdom and Turkey in 1919, anchored to Ahmad Shah Qajar, with the Russian Empire's politics card open (the band is focused) |
+| `scene-1-en-1919-before.png` → `-after.png` | Scene 1: Iran, Russia, the United Kingdom and Turkey in 1919, anchored to Ahmad Shah Qajar, with the Russian Empire's politics card open (the band was pressed) |
 | `scene-1-en-1919-full-before.png` → `-after.png` | The same, the whole page in one shot, so the time dock rests below the plate |
 | `scene-1-mockup.png` | Direction A's mockup of scene 1 (`a-1.png` from the stage A directions) |
 | `scene-1-mockup-vs-app.png` | The mockup above, the app below, at the same size |
@@ -21,8 +21,8 @@ the phone shots are 375 px wide at 2×.
 | `scene-2-fa-1816-phone-before.png` → `-after.png` | Scene 2 on a 375 px phone, the whole page |
 
 At 1440 × 900 the Russian Empire's card is taller than the mockup's (image credits and "simplified drawing" captions
-under the flags) and runs over the time dock, on purpose: the card sits above the dock rather than being clipped by it.
-The full-page shot shows it clear of the dock.
+under the flags), so it stops short of the time dock and its lists scroll inside it: the last heads of government sit
+under the fade at its foot. The card also has a close button (×) that the mockup does not.
 
 What the mockup has that A1 does not (by design, later steps): the ruler row as a scale bar with two-tier labels and
 the parallel states as streams (A2), and the world row's brackets, war washes, legend and its "One year after World

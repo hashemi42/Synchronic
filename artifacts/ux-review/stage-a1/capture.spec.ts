@@ -37,8 +37,8 @@ test.describe("scene 1: English, 1919, anchored to Ahmad Shah Qajar", () => {
     await page.goto(SCENE_1);
     await expect(lane(page, "turkey")).toBeVisible();
     await settle(page);
-    await pill(page, "russia", /^Russian Empire/).focus();
-    await expect(page.getByRole("tooltip")).toBeVisible();
+    await pill(page, "russia", /^Russian Empire/).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
     await page.evaluate(() => window.scrollTo(0, 0));
     await settle(page);
     await page.screenshot({ path: out(`scene-1-en-1919-${phase}`), animations: "disabled" });
