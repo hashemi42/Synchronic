@@ -16,14 +16,19 @@ export type Reign = {
   office?: OfficeTerm["office"];
   notes?: Localized[];
   /**
-   * The true years of a ruler of another lane's state, where this lane shows only part of them:
-   * Mahmud II ruled Ottoman Greece to 1830 but reigned to 1839. Use `wholeOf` to write years.
+   * The true years of a reign of which this segment shows only part. Use `wholeOf` to write years.
+   * - A ruler of another lane's state: Mahmud II ruled Ottoman Greece to 1830 but reigned to 1839.
+   * - A term in several segments, because its state lost the lane for a time: a king of 1935–1947
+   *   whose country was occupied in 1941–1944. Each of its segments has the same years here.
    */
   whole?: { start: number; end: number | null };
 };
 
 /** The years to write for a reign; its own `start` and `end` are the years to draw. */
 export const wholeOf = (r: { start: number; end: number | null; whole?: { start: number; end: number | null } }) => r.whole ?? r;
+
+/** The rows of segments a lane model holds, one per kind of office. */
+export type Row = "reigns" | "governments" | "heads" | "others";
 
 export type LaneModel = {
   file: CountryFile;
@@ -42,6 +47,13 @@ export type LaneModel = {
   heads: Reign[];
   /** Other formal offices (R8), such as Iran's presidents of 1980–1989. */
   others: Reign[];
+  /**
+   * Terms that began and ended in the year their state lost the lane (Umberto II, King of Italy from
+   * May to June 1946; Valentin Pavlov, 1991), per row and by the period they close. Ranges are
+   * half-open, so that year shows the next state: these terms are on no row and never at the cursor.
+   * The card of the state they served counts and names them (`termsIn`).
+   */
+  closing: Record<Row, Map<LanePeriod, Reign[]>>;
   /** Years in which a reign begins: the stops of the "reign" step. */
   boundaries: number[];
 };
@@ -53,10 +65,12 @@ const INF = Number.POSITIVE_INFINITY;
  * the years their state held the lane, so a ruler who began in a parallel
  * government (Atatürk in Ankara, 1920) joins the row when that government
  * becomes the main one. Segments of one person under one title that meet at a
- * change of state (George III in 1801, Nehru in 1950) are joined.
+ * change of state (George III in 1801, Nehru in 1950) are joined. A term that a
+ * break in the lane leaves in separate segments stays so, but is one reign to write.
  */
-function buildSegments(mainline: LanePeriod[], pick: (state: string) => OfficeTerm[]): Reign[] {
-  const pieces: Reign[] = [];
+function buildSegments(mainline: LanePeriod[], pick: (state: string) => OfficeTerm[]): { segments: Reign[]; closing: Map<LanePeriod, Reign[]> } {
+  const pieces: (Reign & { term: OfficeTerm })[] = [];
+  const closing = new Map<LanePeriod, OfficeTerm[]>();
   for (const period of mainline) {
     if (!period.state) continue;
     const periodEnd = period.end ?? INF;
@@ -69,6 +83,7 @@ function buildSegments(mainline: LanePeriod[], pick: (state: string) => OfficeTe
       const withinOneYear = term.start === term.end && term.start >= periodStart && term.start < periodEnd;
       if (start < end || withinOneYear) {
         pieces.push({
+          term,
           person: term.person,
           title: term.title,
           start,
@@ -79,23 +94,66 @@ function buildSegments(mainline: LanePeriod[], pick: (state: string) => OfficeTe
             ? { whole: { start: term.start, end: term.end } }
             : {}),
         });
+      } else if (closes(mainline, period, term)) {
+        closing.set(period, [...(closing.get(period) ?? []), term]);
       }
     }
   }
   pieces.sort((a, b) => a.start - b.start || (a.end ?? INF) - (b.end ?? INF));
 
   const segments: Reign[] = [];
-  for (const piece of pieces) {
+  const segmentsOf = new Map(pieces.map(({ term }) => [term, new Set<Reign>()]));
+  for (const { term, ...piece } of pieces) {
     const prev = segments.findLast((r) => r.person === piece.person);
     if (prev && prev.title.en === piece.title.en && prev.end === piece.start && prev.start !== prev.end) {
       if (prev.whole || piece.whole) prev.whole = { start: wholeOf(prev).start, end: wholeOf(piece).end };
       prev.end = piece.end;
       if (piece.notes) prev.notes = [...(prev.notes ?? []), ...piece.notes];
+      segmentsOf.get(term)!.add(prev);
     } else {
-      segments.push({ ...piece });
+      segments.push(piece);
+      segmentsOf.get(term)!.add(piece);
     }
   }
-  return segments;
+
+  // One term in several segments: its state lost the lane for a time and held it again.
+  for (const [term, split] of segmentsOf) {
+    if (split.size === 1) continue;
+    const [first] = split;
+    const years = [term, ...[...split].map(wholeOf)];
+    const end = Math.max(...years.map((r) => r.end ?? INF));
+    // Changed in place, so that a segment which an earlier term ties to `first` follows.
+    const whole = Object.assign(first.whole ?? {}, { start: Math.min(...years.map((r) => r.start)), end: end === INF ? null : end });
+    for (const segment of split) segment.whole = whole;
+  }
+
+  const byDate = (a: OfficeTerm, b: OfficeTerm) => (a.exactStart && b.exactStart ? a.exactStart.localeCompare(b.exactStart) : 0);
+  const closingSegments = new Map(
+    [...closing].map(([period, terms]) => [
+      period,
+      terms.toSorted(byDate).map((term): Reign => ({
+        person: term.person,
+        title: term.title,
+        start: term.start,
+        end: term.end,
+        office: term.office,
+        ...(term.note ? { notes: [term.note] } : {}),
+      })),
+    ]),
+  );
+  return { segments, closing: closingSegments };
+}
+
+/**
+ * Whether a term began and ended in the year its state lost the lane: `period` ends that year, no
+ * period of the same state holds the lane in it, and the term did not begin after the period ended
+ * where both dates are known (a ruling state outlives the land it ruled).
+ */
+function closes(mainline: LanePeriod[], period: LanePeriod, term: OfficeTerm): boolean {
+  const year = term.start;
+  if (term.end !== year || period.end !== year) return false;
+  if (mainline.some((p) => p.state === period.state && covers(p, year))) return false;
+  return !(term.exactStart && period.exactEnd && term.exactStart > period.exactEnd);
 }
 
 export function buildLaneModel(file: CountryFile): LaneModel {
@@ -117,13 +175,23 @@ export function buildLaneModel(file: CountryFile): LaneModel {
     states: new Map(file.states.map((s) => [s.id, s])),
     persons: new Map(file.persons.map((p) => [p.id, p])),
     mainline,
-    reigns,
-    governments,
-    heads,
-    others,
-    boundaries: [...new Set(reigns.filter((r) => r.start !== r.end).map((r) => r.start))],
+    reigns: reigns.segments,
+    governments: governments.segments,
+    heads: heads.segments,
+    others: others.segments,
+    closing: { reigns: reigns.closing, governments: governments.closing, heads: heads.closing, others: others.closing },
+    boundaries: [...new Set(reigns.segments.filter((r) => r.start !== r.end).map((r) => r.start))],
   };
 }
+
+/**
+ * The terms of one row in a period of the lane, oldest first: those within its years, and those that
+ * began and ended in the year its state lost the lane (Umberto II in the Kingdom of Italy, 1946).
+ */
+export const termsIn = (model: LaneModel, row: Row, period: LanePeriod): Reign[] => [
+  ...model[row].filter((r) => overlaps(r, period)),
+  ...(model.closing[row].get(period) ?? []),
+];
 
 /** The ruler at a year. A reign within a single year never holds the cursor; its successor does. */
 export const reignAt = (model: LaneModel, year: number) => model.reigns.find((r) => covers(r, year)) ?? null;
@@ -166,7 +234,7 @@ export function governmentAt(model: LaneModel, year: number): { current: Reign |
  * United States). Erdoğan, President from 2014 and head of government from 2018, is two terms.
  */
 export const sameTerm = (a: Reign | null, b: Reign | null) =>
-  !!a && !!b && a.person === b.person && a.title.en === b.title.en && a.start === b.start && a.end === b.end;
+  !!a && !!b && a.person === b.person && a.title.en === b.title.en && wholeOf(a).start === wholeOf(b).start && wholeOf(a).end === wholeOf(b).end;
 
 type Span = { start: number; end: number | null };
 const endOf = (r: Span) => (r.end === null ? INF : r.end === r.start ? r.start + 1 : r.end);
@@ -175,13 +243,11 @@ const endOf = (r: Span) => (r.end === null ? INF : r.end === r.start ? r.start +
 export const overlaps = (a: Span, b: Span) => a.start < endOf(b) && b.start < endOf(a);
 
 /**
- * The rulers during a reign, for a list: one who ruled the land in two separate `ruled-by` periods
- * is written with the same whole years both times, so they are named once.
+ * The rulers during a reign, for a list: one whose reign is in separate segments of the lane is
+ * written with the same whole years each time, so they are named once.
  */
 export function rulersDuring(model: LaneModel, span: Span): Reign[] {
-  const same = (a: Reign, b: Reign) =>
-    a.person === b.person && a.title.en === b.title.en && wholeOf(a).start === wholeOf(b).start && wholeOf(a).end === wholeOf(b).end;
-  return model.reigns.filter((r) => overlaps(r, span)).filter((r, i, all) => all.findIndex((o) => same(o, r)) === i);
+  return model.reigns.filter((r) => overlaps(r, span)).filter((r, i, all) => all.findIndex((o) => sameTerm(o, r)) === i);
 }
 
 /**

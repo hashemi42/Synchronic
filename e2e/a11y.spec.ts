@@ -82,6 +82,27 @@ for (const locale of ["en", "fa"] as const) {
       await audit(page);
     });
 
+    test("Italy: three parallel states, a rival and a past state's card", async ({ page }) => {
+      const open = async (year: number) => {
+        await page.goto(`/${locale}?year=${year}&lanes=italy,france`);
+        const badge = page.locator('[data-lane-id="italy"]:visible button[aria-controls]');
+        await badge.click();
+        await expect(page.locator(`[id="${await badge.getAttribute("aria-controls")}"]`)).toBeVisible();
+      };
+      await open(1816);
+      await audit(page);
+      await open(1944);
+      await audit(page);
+      await page.goto(`/${locale}?year=1950&lanes=italy`);
+      await page
+        .locator('[data-lane-id="italy"]:visible ol')
+        .first()
+        .getByRole("button", { name: locale === "en" ? /^Kingdom of Italy/ : /^پادشاهی ایتالیا/ })
+        .focus();
+      await expect(page.getByRole("tooltip")).toBeVisible();
+      await audit(page);
+    });
+
     test("politics card", async ({ page }) => {
       await page.goto(`/${locale}?year=1941&lanes=germany,france&from=1925&to=1955`);
       // Nazi Germany: its flag is withheld, so this also checks the placeholder (PO-4).

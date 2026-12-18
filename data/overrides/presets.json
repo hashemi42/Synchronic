@@ -1,6 +1,6 @@
 {
   "presets": [
-    { "id": "great-powers-1900s", "name": { "en": "Great powers, 1900s", "fa": "قدرت‌های بزرگ، دههٔ ۱۹۰۰" }, "countries": ["uk", "france", "germany", "russia", "japan", "us"] },
+    { "id": "great-powers-1900s", "name": { "en": "Great powers, 1900s", "fa": "قدرت‌های بزرگ، دههٔ ۱۹۰۰" }, "countries": ["uk", "france", "germany", "russia", "italy", "japan", "us"] },
     { "id": "middle-east", "name": { "en": "Middle East", "fa": "خاورمیانه" }, "countries": ["iran", "turkey"] },
     { "id": "silk-road", "name": { "en": "Silk Road", "fa": "جادهٔ ابریشم" }, "countries": ["china", "india", "iran", "turkey"] },
     { "id": "east-asia", "name": { "en": "East Asia", "fa": "شرق آسیا" }, "countries": ["china", "japan", "russia"] }
@@ -10,11 +10,12 @@
     "uk": ["france", "germany", "russia", "us"],
     "russia": ["germany", "turkey", "uk", "us"],
     "turkey": ["iran", "russia", "uk"],
-    "france": ["uk", "germany", "russia"],
-    "germany": ["france", "uk", "russia"],
+    "france": ["uk", "germany", "italy", "russia"],
+    "germany": ["france", "uk", "italy", "russia"],
     "china": ["japan", "russia", "india", "us"],
     "india": ["uk", "china", "iran"],
     "japan": ["china", "russia", "uk", "us"],
-    "us": ["uk", "russia", "china", "japan"]
+    "us": ["uk", "russia", "china", "japan"],
+    "italy": ["france", "germany", "uk", "russia"]
   }
 }

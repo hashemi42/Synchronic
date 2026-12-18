@@ -13,7 +13,8 @@ describe("searchCountries", () => {
   });
 
   it("matches partial English and Persian names", () => {
-    expect(find("tur")).toEqual(["turkey"]);
+    // Turin, Italy's capital until 1865, matches too, below the name.
+    expect(find("tur")).toEqual(["turkey", "italy"]);
     expect(find("ترک")).toEqual(["turkey"]);
     expect(find("JAP")).toEqual(["japan"]);
   });
@@ -23,6 +24,13 @@ describe("searchCountries", () => {
     expect(find("ottoman")).toEqual(["turkey"]);
     expect(find("قاجار")).toEqual(["iran"]);
     expect(find("soviet")).toEqual(["russia"]);
+  });
+
+  it("finds Italy by its names, its states and their capitals", () => {
+    for (const q of ["ital", "Italia", "ایتالیا", "Kingdom of Sardinia", "Papal States", "ایالات پاپی", "Tuscany", "Two Sicilies", "Rome", "رم", "Naples", "Milan"])
+      expect(find(q), q).toContain("italy");
+    expect(find("ital")).toEqual(["italy"]);
+    expect(find("ایتالیا")).toEqual(["italy"]);
   });
 
   it("ranks a name match above a state match", () => {
@@ -56,7 +64,8 @@ describe("transliteration variants (L-6)", () => {
   });
 
   it("finds a country by the spelling of its capital", () => {
-    expect(find("Teheran")).toContain("iran");
+    // Turin sounds alike ("trn"), so Italy follows; Iran comes first.
+    expect(find("Teheran")).toEqual(["iran", "italy"]);
     expect(find("Tehran")).toContain("iran");
     expect(find("Peking")).toEqual([]); // not a known variant of anything we hold; no false hit
     expect(find("Beijing")).toContain("china");
@@ -70,7 +79,7 @@ describe("transliteration variants (L-6)", () => {
   it("ranks real matches above sounds-alike ones and keeps short queries exact", () => {
     // "iran" matches Iran by name; Qajar-like sounds never outrank it.
     expect(find("iran")[0]).toBe("iran");
-    expect(find("tur")).toEqual(["turkey"]);
+    expect(find("tur")).toEqual(["turkey", "italy"]);
     expect(find("zz")).toEqual([]);
   });
 

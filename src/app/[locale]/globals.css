@@ -64,6 +64,7 @@
 [data-country="india"] { --hue: 305; }
 [data-country="japan"] { --hue: 330; }
 [data-country="us"] { --hue: 200; }
+[data-country="italy"] { --hue: 118; }
 
 html {
   background: var(--color-canvas);
