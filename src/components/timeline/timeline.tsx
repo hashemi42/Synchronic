@@ -348,11 +348,15 @@ export function Timeline({
               t("home.tagline")
             )}
           </h1>
-          <p className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-ink-2">
+          {/* The intro keeps two lines' room: Vazirmatn wraps it where the fallback face does not, which moved the plate (CLS). */}
+          <p
+            className={`mt-2 max-w-[46rem] text-sm leading-relaxed text-pretty text-ink-2 ${anchor && anchorName ? "" : "min-h-[2lh]"}`}
+          >
             {anchor && anchorName && anchorCountry && anchorYears ? (
               <>
-                <span>{t("title.during")}</span>
-                <span className="type-name text-[0.9375rem] text-ink fa:text-[1.0625rem]">{anchorName}</span>
+                {/* One sentence in running text, so it reads as one, not only looks like one. */}
+                {t("title.during")}{" "}
+                <span className="type-name px-0.5 text-[0.9375rem] text-ink fa:text-[1.0625rem]">{anchorName}</span>{" "}
                 <span>
                   {t("title.office", {
                     title: anchor.title[locale],
@@ -368,7 +372,7 @@ export function Timeline({
                   onClick={() => setTimelineState({ anchor: null })}
                   aria-label={t("dock.removeAnchor")}
                   title={t("dock.removeAnchor")}
-                  className="flex size-6 items-center justify-center rounded-full border border-edge text-ink-2 hover:border-ink hover:text-ink"
+                  className="ms-2 inline-flex size-6 items-center justify-center rounded-full border border-edge align-middle text-ink-2 hover:border-ink hover:text-ink"
                 >
                   <svg viewBox="0 0 16 16" className="size-3" aria-hidden="true">
                     <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
@@ -377,7 +381,7 @@ export function Timeline({
               </>
             ) : (
               // The way in for a first visit, where the hero text used to be.
-              <span className="max-w-[46rem] text-pretty">{t("home.intro")}</span>
+              t("home.intro")
             )}
           </p>
         </div>

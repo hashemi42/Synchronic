@@ -38,8 +38,9 @@ export function ViewSwitch() {
   const soonId = useId();
 
   return (
-    <div role="group" aria-label={t("view")} className="flex items-baseline gap-3.5 text-xs sm:gap-5 sm:text-[0.8125rem]">
-      <span aria-current="page" className="border-b-[1.5px] border-ink pb-0.5 font-semibold text-ink sm:pb-[3px]">
+    // Both views are 24 px tall, so the disabled Map button is still a full-size target (WCAG 2.5.8).
+    <div role="group" aria-label={t("view")} className="flex items-stretch gap-3.5 text-xs sm:gap-5 sm:text-[0.8125rem]">
+      <span aria-current="page" className="flex h-6 items-center font-semibold text-ink shadow-[inset_0_-1.5px_0_var(--color-ink)]">
         {t("viewInfographic")}
       </span>
       <button
@@ -47,7 +48,7 @@ export function ViewSwitch() {
         aria-disabled="true"
         aria-describedby={soonId}
         title={t("soon")}
-        className="flex cursor-not-allowed items-baseline gap-1 pb-0.5 text-ink-3 sm:pb-[3px]"
+        className="flex h-6 cursor-not-allowed items-baseline gap-1 pt-[0.3125rem] text-ink-3 sm:pt-1"
       >
         {t("viewMap")}
         <span aria-hidden="true" className="text-2xs">
