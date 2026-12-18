@@ -1,21 +1,45 @@
 /**
- * Lane hues, the same values as `--hue` per `[data-country]` in globals.css (a unit test keeps
- * them in step), and the lane's main colour as sRGB hex for places CSS does not reach: the link
- * preview image (NF-6).
+ * Lane inks (stage A, "Chart of Reigns"): eleven plate inks in three lightness tiers (deep, mid,
+ * light), so neighbouring hues never share a tier. The same numbers are written per
+ * `[data-country]` in globals.css, where the wash, mid and hatch tints are derived from them; a unit
+ * test keeps the two in step and checks that text on every ink fill meets WCAG AA.
+ *
+ * Each lane also has a two-letter code (ISO 3166), a second cue beside colour for readers who
+ * cannot tell two inks apart.
  */
-export const LANE_HUES: Record<string, number> = {
-  iran: 150,
-  uk: 265,
-  russia: 25,
-  turkey: 350,
-  france: 240,
-  germany: 85,
-  china: 50,
-  india: 305,
-  japan: 330,
-  us: 200,
-  italy: 118,
+export type LaneInk = { l: number; c: number; h: number };
+
+export const LANE_INKS: Record<string, LaneInk> = {
+  uk: { l: 0.38, c: 0.08, h: 252 },
+  india: { l: 0.42, c: 0.11, h: 302 },
+  japan: { l: 0.4, c: 0.1, h: 345 },
+  germany: { l: 0.42, c: 0.06, h: 68 },
+  iran: { l: 0.52, c: 0.085, h: 178 },
+  russia: { l: 0.48, c: 0.135, h: 28 },
+  italy: { l: 0.53, c: 0.1, h: 128 },
+  // 0.55 in the mockup gave paper text 4.48:1; a step darker clears AA.
+  us: { l: 0.535, c: 0.07, h: 218 },
+  turkey: { l: 0.68, c: 0.11, h: 4 },
+  france: { l: 0.7, c: 0.085, h: 276 },
+  china: { l: 0.77, c: 0.125, h: 76 },
 };
+
+export const LANE_CODES: Record<string, string> = {
+  uk: "GB",
+  india: "IN",
+  japan: "JP",
+  germany: "DE",
+  iran: "IR",
+  russia: "RU",
+  italy: "IT",
+  us: "US",
+  turkey: "TR",
+  france: "FR",
+  china: "CN",
+};
+
+/** Light inks carry ink-coloured text; the deep and mid tiers carry paper. */
+export const isLightInk = (ink: LaneInk) => ink.l > 0.6;
 
 /** oklch(L C h) → "#rrggbb", clipped to sRGB. */
 export function oklchToHex(l: number, c: number, h: number): string {
@@ -38,5 +62,8 @@ export function oklchToHex(l: number, c: number, h: number): string {
     .join("")}`;
 }
 
-/** The lane's first shade, `--color-lane-1: oklch(0.5 0.12 var(--hue))`. */
-export const laneColor = (country: string) => oklchToHex(0.5, 0.12, LANE_HUES[country] ?? 260);
+/** The lane's ink as sRGB hex, for places CSS does not reach: the link preview image (NF-6). */
+export const laneColor = (country: string) => {
+  const ink = LANE_INKS[country];
+  return ink ? oklchToHex(ink.l, ink.c, ink.h) : oklchToHex(0.45, 0.02, 60);
+};
