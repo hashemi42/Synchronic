@@ -59,7 +59,10 @@
     "retry": "تلاش دوباره",
     "anchorHint": "مقایسه بر مبنای دورهٔ این فرمانروا",
     "ceShort": "م",
-    "noFlag": "پرچم مستندی در دست نیست"
+    "noFlag": "پرچم مستندی در دست نیست",
+    "streams": "در کنار {country}: دولت‌های هم‌زمان و رقیب",
+    "parallelCount": "{count, plural, other {# دولت هم‌زمان}}",
+    "besideNotes": "{count, plural, one {یادداشت دربارهٔ این دولت} other {یادداشت دربارهٔ این دولت‌ها}}"
   },
   "dock": {
     "label": "کنترل‌های زمان",

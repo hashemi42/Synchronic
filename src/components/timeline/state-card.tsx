@@ -209,10 +209,16 @@ export function StateCard({ ref, id, model, period, year, locale, withheld, onPo
     period.kind === "occupation" ? t("card.occupation")
     : period.kind === "no-state" ? t("card.noState")
     : ruled && state ? t("lane.ruledBy", { state: state.name[locale] })
+    // Stage A2: a stream's card says what stood beside the lane.
+    : period.kind === "rival" ? t("lane.rival")
+    : period.kind === "parallel" ? t("lane.parallel", { count: 1 })
     : null;
 
   const atCursor = covers(period, year);
-  const when: CardWhen = atCursor ? "now" : period.start > year ? "later" : "past";
+  // A government of a few months in the year (the Hundred Days in 1815) is of the year, though no
+  // whole year is within it: its card lists its holders, without calling it past or later.
+  const within = period.start === period.end && period.start === year;
+  const when: CardWhen = atCursor || within ? "now" : period.start > year ? "later" : "past";
   const facts = !ruled && (state?.capital || state?.system) && (
     <dl className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] gap-x-2.5 gap-y-px text-[0.78125rem] leading-snug">
       {state?.capital && (
@@ -316,10 +322,12 @@ export function StateCard({ ref, id, model, period, year, locale, withheld, onPo
           <p id={subId} className="mt-1.5 text-[0.78125rem] text-ink-2">
             {kind && <>{kind} · </>}
             {yearsOf(own)}
-            <span>
-              {" · "}
-              {t(when === "past" ? "card.pastIn" : "card.laterIn", { year: yr(year) })}
-            </span>
+            {!within && (
+              <span>
+                {" · "}
+                {t(when === "past" ? "card.pastIn" : "card.laterIn", { year: yr(year) })}
+              </span>
+            )}
           </p>
           {facts}
         </div>

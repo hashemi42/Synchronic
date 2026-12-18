@@ -59,7 +59,10 @@
     "retry": "Try again",
     "anchorHint": "Anchor the comparison to this reign",
     "ceShort": "CE",
-    "noFlag": "No documented flag"
+    "noFlag": "No documented flag",
+    "streams": "Beside {country}: parallel states and rival governments",
+    "parallelCount": "{count, plural, one {# parallel state} other {# parallel states}}",
+    "besideNotes": "{count, plural, one {Notes on this state} other {Notes on these states}}"
   },
   "dock": {
     "label": "Time controls",

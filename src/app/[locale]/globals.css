@@ -220,6 +220,69 @@ html[lang="fa"] body {
     background-image: repeating-linear-gradient(135deg, var(--color-rule) 0 1px, transparent 1px 5px);
   }
 
+  /*
+   * Stage A2: streams, the parallel states and rival governments beside a lane, each in its own row
+   * under the state band. The year's streams are full height in the lane's ink and carry their names;
+   * the others are thin, in its mid tone. Rivals are hatched. The time track runs left to right in both
+   * languages, so a stream's end (where it is rounded) is on the right.
+   */
+  .stream-now {
+    height: 17px;
+    background-color: var(--lane-ink);
+    color: var(--lane-on);
+  }
+  .stream-thin {
+    height: 7px;
+    background-color: var(--lane-mid);
+  }
+  .stream-rival {
+    background-color: var(--lane-wash);
+    background-image: repeating-linear-gradient(135deg, var(--lane-ink) 0 2.5px, transparent 2.5px 5px);
+    color: var(--color-ink);
+  }
+  .stream-thin.stream-rival {
+    background-image: repeating-linear-gradient(135deg, var(--lane-ink) 0 2px, transparent 2px 4px);
+  }
+  .stream-now.stream-end { border-radius: 0 8.5px 8.5px 0; }
+  .stream-thin.stream-end { border-radius: 0 3.5px 3.5px 0; }
+  .stream-button:focus-visible { outline: none; }
+  .stream-button:focus-visible .stream-bar,
+  .stream-button[aria-expanded="true"] .stream-bar {
+    outline: 1.5px solid var(--color-vermilion);
+    outline-offset: 2px;
+  }
+  /* A stream's name: Caslon italic in English, Markazi Text in Persian; its head stands upright. */
+  .stream-name {
+    font: italic 400 11.5px/1 var(--font-serif);
+  }
+  html[lang="fa"] .stream-name {
+    font: normal 500 13.5px/1 var(--font-fa-display);
+  }
+  .stream-head,
+  html[lang="fa"] .stream-head {
+    font-style: normal;
+    font-weight: 400;
+  }
+  /* On a rival's hatching, its words are knocked out on a chip of the lane's wash. */
+  .stream-chip {
+    padding: 2px 3px;
+    background-color: var(--lane-wash);
+    color: var(--color-ink);
+  }
+  /* A name printed beside its stream: the year's in ink, a rival of another time quieter. */
+  .stream-out { color: var(--color-ink); }
+  .stream-out-quiet { color: var(--color-ink-2); }
+  /* A swatch where a stream has no flag on record: plain for a parallel state, hatched for a rival. */
+  .stream-swatch {
+    display: inline-block;
+    flex: none;
+    border: 0.75px solid var(--lane-ink);
+    background-color: var(--lane-ink);
+  }
+  .stream-swatch.stream-rival {
+    background-image: repeating-linear-gradient(135deg, var(--lane-ink) 0 2px, transparent 2px 4px);
+  }
+
   /* The anchored reign: a hatched column with dashed edges, through every row. */
   .anchor-band {
     border-inline: 1px dashed var(--color-ink-2);
