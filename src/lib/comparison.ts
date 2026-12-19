@@ -39,9 +39,14 @@ export const COMPARISON_WORDS: Record<CalendarLocale, ComparisonWords> = {
 
 const englishList = new Intl.ListFormat("en", { type: "conjunction" });
 
-/** "Iran, United Kingdom, and Russia"; Persian lists take no comma before "و": "ایران، بریتانیا و روسیه". */
+/**
+ * "Iran, United Kingdom, and Russia"; Persian lists take no comma before "و": "ایران، بریتانیا و روسیه".
+ * Persian never goes through the English formatter, not even for one name: Safari's wraps a
+ * right-to-left name in bidi isolates, so its heading would differ from the server's.
+ */
 export function countryList(names: string[], locale: CalendarLocale): string {
-  return locale === "fa" && names.length > 1 ? `${names.slice(0, -1).join("، ")} و ${names.at(-1)}` : englishList.format(names);
+  if (locale !== "fa") return englishList.format(names);
+  return names.length > 1 ? `${names.slice(0, -1).join("، ")} و ${names.at(-1)}` : (names[0] ?? "");
 }
 
 /** The year a title writes: "1919"; in Persian the Solar Hijri year with the Gregorian one after it. */

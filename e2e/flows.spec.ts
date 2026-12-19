@@ -1014,6 +1014,27 @@ test.describe("first paint without JavaScript (A2) @both", () => {
   });
 });
 
+test.describe("server and browser agree (A2) @both", () => {
+  // The page is rendered on the server for its URL, then hydrated: any text that differs makes React
+  // throw the server's HTML away (error #418). Exact dates and one-lane Persian headings once did.
+  for (const url of [
+    "/en?lanes=france&year=1815",
+    "/fa?lanes=france&year=1815",
+    "/en?lanes=italy,france&year=1815",
+    "/fa?lanes=italy&year=1944",
+    "/fa?lanes=russia,uk&year=1991&anchor=mikhail-gorbachev",
+  ]) {
+    test(`${url} hydrates without an error`, async ({ page }) => {
+      const errors: string[] = [];
+      page.on("pageerror", (e) => errors.push(e.message));
+      await page.goto(url);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await page.waitForLoadState("networkidle");
+      expect(errors).toEqual([]);
+    });
+  }
+});
+
 test.describe("long politics cards @both", () => {
   const cases = [
     {
