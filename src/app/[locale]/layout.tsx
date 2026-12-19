@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Libre_Caslon_Display, Libre_Caslon_Text, Libre_Franklin, Markazi_Text, Vazirmatn } from "next/font/google";
+import { Inter, JetBrains_Mono, Vazirmatn } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
@@ -7,24 +7,9 @@ import { TopBar } from "@/components/top-bar";
 import { directions, routing } from "@/i18n/routing";
 import "./globals.css";
 
-/*
- * Five families, kept lean (NF-1: 800 KB in all, LCP under 2.5 s). Only the faces the plate uses are
- * loaded, and only the Latin display and interface faces are preloaded: a browser fetches the
- * others when text needs them, so English pages never download the Persian faces and Persian pages
- * only fetch the Latin ones they show (the wordmark, "EN").
- */
-const caslonDisplay = Libre_Caslon_Display({ variable: "--font-caslon-display", weight: "400", subsets: ["latin"], display: "swap" });
-const caslonText = Libre_Caslon_Text({
-  variable: "--font-caslon-text",
-  weight: ["400", "700"],
-  style: ["normal", "italic"],
-  subsets: ["latin"],
-  display: "swap",
-  preload: false,
-});
-const franklin = Libre_Franklin({ variable: "--font-franklin", subsets: ["latin"], display: "swap" });
-const markazi = Markazi_Text({ variable: "--font-markazi", subsets: ["arabic"], display: "swap", preload: false });
-const vazirmatn = Vazirmatn({ variable: "--font-vazirmatn", subsets: ["arabic"], display: "swap", preload: false });
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
+const vazirmatn = Vazirmatn({ variable: "--font-vazirmatn", subsets: ["arabic"], display: "swap" });
+const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin"], display: "swap" });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -63,12 +48,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
     <html
       lang={locale}
       dir={directions[locale]}
-      className={`${caslonDisplay.variable} ${caslonText.variable} ${franklin.variable} ${markazi.variable} ${vazirmatn.variable} h-full antialiased`}
+      className={`${inter.variable} ${vazirmatn.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col font-sans text-ink">
+      <body className="flex min-h-full flex-col bg-canvas font-sans text-ink">
         <a
           href={`#timeline-${locale}`}
-          className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-50 focus:rounded-[2px] focus:bg-ink focus:px-4 focus:py-2 focus:text-paper-2"
+          className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
         >
           {t("skipToTimeline")}
         </a>

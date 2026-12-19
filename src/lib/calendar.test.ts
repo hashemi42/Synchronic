@@ -80,14 +80,6 @@ describe("exact dates (#11)", () => {
     expect(fa.secondary).toContain("۱۸۱۵");
   });
 
-  it("prints the same spaces whatever the ICU version, so server and browser agree", () => {
-    for (const locale of ["en", "fa"] as const) {
-      const range = exactRange("1815-03-20", "1815-07-08", locale)!;
-      for (const text of [range.primary, range.secondary ?? ""]) expect(text).not.toMatch(/[\u2009\u202F\u00A0]/);
-    }
-    expect(exactRange("1815-03-20", "1815-07-08", "en")?.primary).toBe("20 March – 8 July 1815");
-  });
-
   it("needs both ends to the day", () => {
     expect(exactRange("1815-03", "1815-07-08", "en")).toBeNull();
     expect(exactRange(undefined, "1815-07-08", "en")).toBeNull();

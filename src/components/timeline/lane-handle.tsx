@@ -26,7 +26,7 @@ export function LaneHandle({ id, country, position, total, pinned, onMove, onDra
     return (
       <span
         title={t("pinned")}
-        className="flex size-6 shrink-0 items-center justify-center text-ink-2"
+        className="flex size-6 shrink-0 items-center justify-center text-anchor"
         aria-hidden="true"
       >
         <svg viewBox="0 0 16 16" className="size-3.5">
@@ -52,7 +52,7 @@ export function LaneHandle({ id, country, position, total, pinned, onMove, onDra
         else return;
         e.preventDefault();
       }}
-      className="flex size-6 shrink-0 cursor-grab touch-none items-center justify-center rounded-full text-ink-3 hover:bg-paper-3 hover:text-ink active:cursor-grabbing"
+      className="-my-1 -ms-1 flex size-6 shrink-0 cursor-grab touch-none items-center justify-center rounded text-ink-3 hover:bg-fill hover:text-ink active:cursor-grabbing"
     >
       <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true" fill="currentColor">
         <circle cx="6" cy="4" r="1.25" />

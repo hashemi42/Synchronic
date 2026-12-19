@@ -11,6 +11,8 @@ export type Era = { key: string; name: string; start: number; end: number | null
 
 export type EraContext = { id: string; country: string; eras: Era[] };
 
+const SHADES = ["bg-lane-1", "bg-lane-2", "bg-lane-3"] as const;
+
 type Props = {
   context: EraContext;
   range: Range;
@@ -41,19 +43,14 @@ export function ContextStrip({ context, range, year, locale, onJump }: Props) {
       data-era-strip
       aria-label={t("eras", { country: context.country })}
       // Short screens keep the dock compact: the lanes and the slider still do everything the strip does.
-      className="relative mb-0.5 h-6 overflow-x-clip [@media(max-height:44rem)]:hidden"
+      className="relative mb-1 h-6 overflow-x-clip [@media(max-height:44rem)]:hidden"
     >
       {context.eras.map((era, i) => {
         const current = year >= era.start && (era.end === null || year < era.end);
         const label = `${era.name}${locale === "fa" ? "،" : ","} ${displayRange(era, locale, present)}`;
-        // The dynasties of one country in its ink, as on its lane: the one of the year solid.
-        const tone = era.hatched
-          ? "hatched border-y border-ink-3 text-ink-2"
-          : current
-            ? "border-y border-lane bg-lane text-lane-on font-semibold"
-            : `border-y border-lane bg-lane-wash text-ink ${i % 2 ? "hatch-lane" : ""}`;
+        const tone = era.hatched ? "hatched text-ink-2" : `${SHADES[i % SHADES.length]} text-white`;
         return (
-          <li key={era.key} style={scale.box(era)} className="absolute inset-y-0 px-px">
+          <li key={era.key} style={scale.box(era)} className="absolute inset-y-0">
             {wideEnough(era) ? (
               <button
                 type="button"
@@ -61,14 +58,16 @@ export function ContextStrip({ context, range, year, locale, onJump }: Props) {
                 aria-label={t("jumpTo", { era: label })}
                 title={label}
                 onClick={() => onJump(from(era))}
-                className={`type-name flex size-full items-center overflow-hidden px-[5px] text-xs leading-none focus-visible:z-10 fa:text-[0.8125rem] ${tone}`}
+                className={`flex size-full items-center overflow-hidden rounded border-2 px-1.5 text-2xs font-medium focus-visible:z-10 ${tone} ${
+                  current ? "border-ink" : "border-surface"
+                }`}
               >
                 <span dir="auto" className="truncate">
                   {era.name}
                 </span>
               </button>
             ) : (
-              <div title={label} className={`size-full ${tone}`}>
+              <div title={label} className={`size-full rounded border-2 ${tone} ${current ? "border-ink" : "border-surface"}`}>
                 <span className="sr-only">{label}</span>
               </div>
             )}

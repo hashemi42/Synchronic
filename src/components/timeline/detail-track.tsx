@@ -46,17 +46,17 @@ export function DetailTrack({ view, range, year, locale, anchor, onYear }: Props
         if (e.currentTarget.hasPointerCapture(e.pointerId)) onYear(yearAt(e.clientX, e.currentTarget));
       }}
     >
-      <div className="relative h-full border-y-[0.75px] border-rule">
+      <div className="relative h-full rounded-md bg-fill/70">
         {anchor && (
-          <div className="absolute inset-0 overflow-hidden">
-            <div style={scale.box(anchor)} className="anchor-band absolute inset-y-0" />
+          <div className="absolute inset-0 overflow-hidden rounded-md">
+            <div style={scale.box(anchor)} className="absolute inset-y-0 border-x-2 border-anchor bg-anchor-soft" />
           </div>
         )}
         {ticks.map(({ pos, value }) => {
           const labelled = value % labelEvery === 0;
           return (
             <div key={pos} style={{ insetInlineStart: `${scale.pct(pos)}%` }} className="absolute top-0">
-              <div className={`w-[0.75px] ${labelled ? "h-3 bg-ink" : "h-1.5 bg-ink-3"}`} />
+              <div className={`w-px ${labelled ? "h-3 bg-edge" : "h-1.5 bg-hairline"}`} />
               {labelled && (
                 <span className="year absolute top-3.5 -translate-x-1/2 text-2xs whitespace-nowrap text-ink-3">
                   {formatNumber(Math.abs(value), locale)}
@@ -68,9 +68,9 @@ export function DetailTrack({ view, range, year, locale, anchor, onYear }: Props
         {inView && (
           <div
             style={{ insetInlineStart: scale.cursor(year) }}
-            className="absolute inset-y-0 w-[1.5px] -translate-x-1/2 bg-vermilion"
+            className="absolute inset-y-0 w-0.5 -translate-x-1/2 bg-ink"
           >
-            <div className="absolute -top-px left-1/2 -translate-x-1/2 border-x-[5px] border-t-[6px] border-x-transparent border-t-vermilion" />
+            <div className="absolute -top-0.5 left-1/2 size-2.5 -translate-x-1/2 rounded-full bg-ink" />
           </div>
         )}
       </div>

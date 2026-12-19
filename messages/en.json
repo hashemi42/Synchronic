@@ -9,20 +9,15 @@
     "primaryNav": "Primary",
     "search": "Search countries",
     "view": "View",
-    "viewInfographic": "Chart",
+    "viewInfographic": "Infographic",
     "viewMap": "Map",
     "soon": "Coming soon",
-    "soonShort": "soon",
     "github": "Synchronic on GitHub (opens in a new tab)"
   },
   "home": {
     "tagline": "World history, side by side",
-    "intro": "Who ruled where, at the same moment. Move the year, add a country, or select a ruler to compare by the years of their reign.",
+    "intro": "Who ruled where, at the same moment. Add countries, drag the slider or type a year, and select a ruler to anchor the comparison to their reign.",
     "timeline": "Timeline"
-  },
-  "title": {
-    "during": "During the reign of",
-    "office": "{title} of {article, select, the {the } other {}}{country}"
   },
   "calendar": {
     "ce": "CE",
@@ -59,10 +54,7 @@
     "retry": "Try again",
     "anchorHint": "Anchor the comparison to this reign",
     "ceShort": "CE",
-    "noFlag": "No documented flag",
-    "streams": "States beside {country} at the same time",
-    "parallelCount": "{count, plural, one {# parallel state} other {# parallel states}}",
-    "besideNotes": "{count, plural, one {Notes on this state} other {Notes on these states}}"
+    "noFlag": "No documented flag"
   },
   "dock": {
     "label": "Time controls",
@@ -84,6 +76,7 @@
   "card": {
     "headOfStateIn": "Head of state in {year}",
     "headsOfState": "Heads of state",
+    "rulersSummary": "{count, number} — from {first} to {last}",
     "system": "System of government",
     "capital": "Capital",
     "occupation": "Occupation",
@@ -103,15 +96,7 @@
     "noHeadOfState": "No formal head of state",
     "otherIn": "{title} in {year}",
     "both": "Heads of state and government",
-    "bothIn": "Head of state and government in {year}",
-    "pastIn": "a past state in {year}",
-    "laterIn": "a later state, after {year}",
-    "people": "{people, plural, one {# person} other {# people}}",
-    "peopleTerms": "{people, plural, one {# person} other {# people}} · {terms, plural, one {# term} other {# terms}}",
-    "oneYear": "began and ended within one year.",
-    "onRecordFrom": "Heads of government on record from {year}.",
-    "holders": "Office holders",
-    "close": "Close"
+    "bothIn": "Head of state and government in {year}"
   },
   "add": {
     "trigger": "Add country",
@@ -129,7 +114,7 @@
     "presets": "Preset sets"
   },
   "world": {
-    "label": "The world",
+    "label": "World",
     "periods": "World periods",
     "none": "No world war or era marked",
     "war": "war",
@@ -152,14 +137,5 @@
     "moved": "{country} moved to lane {position, number} of {total, number}",
     "pinned": "The anchored ruler's lane stays first",
     "cancelled": "Move cancelled"
-  },
-  "key": {
-    "title": "Key",
-    "label": "Key to the chart",
-    "now": "State in the year shown",
-    "other": "Its other states",
-    "parallel": "Parallel state",
-    "rival": "Also at this time",
-    "reigns": "Reigns; the year's ruler in vermilion"
   }
 }

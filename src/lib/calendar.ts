@@ -150,14 +150,9 @@ export function exactRange(
 ): { primary: string; secondary: string | null } | null {
   if (!start || !end || !DAY.test(start) || !DAY.test(end)) return null;
   const [from, to] = [new Date(`${start}T00:00:00Z`), new Date(`${end}T00:00:00Z`)];
-  const range = (tag: string) => sameSpaces(dateFormat(tag).formatRange(from, to));
-  if (locale === "en") return { primary: range("en-GB"), secondary: null };
-  return { primary: range("fa-IR-u-ca-persian"), secondary: range("fa-IR-u-ca-gregory") };
+  if (locale === "en") return { primary: dateFormat("en-GB").formatRange(from, to), secondary: null };
+  return {
+    primary: dateFormat("fa-IR-u-ca-persian").formatRange(from, to),
+    secondary: dateFormat("fa-IR-u-ca-gregory").formatRange(from, to),
+  };
 }
-
-/**
- * ICU versions disagree on the spaces around a range's dash: Node 25 (ICU 77) writes thin spaces,
- * "20 March\u2009–\u20098 July 1815", where browsers write ordinary ones. The page is rendered on the
- * server and again in the browser, so both must print the same text or React discards the server's.
- */
-const sameSpaces = (text: string) => text.replace(/[\u2009\u202F\u00A0]/g, " ");

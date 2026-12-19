@@ -1,33 +1,31 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
+import { Suspense } from "react";
 import { hasLocale } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Timeline } from "@/components/timeline/timeline";
 import { routing } from "@/i18n/routing";
 import { getAllCountryFiles, getPresets, getWorldPeriods } from "@/lib/data/load";
-import { summarize, type CountrySummary } from "@/lib/data/summary";
+import { summarize } from "@/lib/data/summary";
+import { DEFAULT_LANES } from "@/lib/defaults";
 import { describeComparison } from "@/lib/share";
 import { RANGE } from "@/lib/time";
 import { parseTimelineParams, previewQuery } from "@/lib/url-params";
 import manifest from "@/generated/data-manifest.json";
 import withheld from "../../../data/policy/withheld.json";
 
-type Query = Awaited<PageProps<"/[locale]">["searchParams"]>;
-
-const toParams = (query: Query) => {
-  const params = new URLSearchParams();
-  for (const [key, value] of Object.entries(query)) if (typeof value === "string") params.set(key, value);
-  return params;
-};
-
 /**
  * NF-6: a shared comparison link previews as itself, "Iran, United Kingdom and Russia in 1919",
- * with an image of who ruled each. It is computed in memory, and it is ready before the HTML for
- * the bots that read link previews.
+ * with an image of who ruled each. The page stays prerendered; only this metadata is computed
+ * per request, and it is ready before the HTML for the bots that read link previews.
  */
 export async function generateMetadata({ params, searchParams }: PageProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) return {};
-  const state = parseTimelineParams(toParams(await searchParams));
+  const query = new URLSearchParams();
+  for (const [key, value] of Object.entries(await searchParams)) if (typeof value === "string") query.set(key, value);
+  const state = parseTimelineParams(query);
   const share = describeComparison(state, locale);
   if (!share) return {};
   const image = `/${locale}/og?${previewQuery(state)}`;
@@ -46,57 +44,42 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/[lo
   };
 }
 
-/** The data every comparison starts from. The files do not change while the server runs, so it is read once. */
-let shared: {
-  files: ReturnType<typeof getAllCountryFiles>;
-  summaries: CountrySummary[];
-  world: ReturnType<typeof getWorldPeriods>;
-  presets: ReturnType<typeof getPresets>;
-} | null = null;
-function sharedData() {
-  if (!shared) {
-    const files = getAllCountryFiles();
-    shared = { files, summaries: files.map((file) => summarize(file, RANGE.to)), world: getWorldPeriods(), presets: getPresets() };
-  }
-  return shared;
+/** Marks the page as reading the request, so its metadata can; the content itself stays static. */
+async function RequestMarker() {
+  await connection();
+  return null;
 }
 
-/**
- * The first paint of a shared link is the comparison it names: heading, lanes, year and anchor. So
- * the page is rendered for each request, on the server, from the query, and sent whole.
- *
- * Why it blocks rather than streaming the comparison into a static shell: a comparison in a
- * Suspense boundary arrives after the shell, hidden, and a script moves it into place, so a reader
- * without JavaScript (and a crawler) would see the fallback. It costs nothing here: the metadata
- * already waits for the same query (`htmlLimitedBots` in next.config.ts makes it blocking for every
- * reader, and Next.js then skips the prerendered shell), and the comparison is computed in memory.
- * `instant = false` says so to Cache Components: this segment blocks on the URL by design.
- */
-export const instant = false;
-
-export default async function Home({ params, searchParams }: PageProps<"/[locale]">) {
+export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
-  const state = parseTimelineParams(toParams(await searchParams));
-  const { files, summaries, world, presets } = sharedData();
-  // NF-2: every page carries a summary of each country and the full data of the lanes it shows
-  // only; the rest is fetched when a lane is added.
-  const initialFiles = files.filter((file) => state.lanes.includes(file.country.id));
+
+  const t = await getTranslations("home");
+  const files = getAllCountryFiles();
+  // NF-2: every page carries a summary of each country and the full data of the
+  // default lanes only; the rest is fetched when a lane is added.
+  const summaries = files.map((file) => summarize(file, RANGE.to));
+  const initialFiles = files.filter((file) => DEFAULT_LANES.includes(file.country.id));
 
   return (
-    // The heading, the plate and the time dock come from the timeline: the heading names the
-    // comparison on screen ("Iran, Russia, United Kingdom, and Turkey in 1919").
-    <main className="mx-auto w-full max-w-[110rem] flex-1 px-2.5 sm:px-6 lg:px-10">
-      <Timeline
-        initialState={state}
-        initialFiles={initialFiles}
-        summaries={summaries}
-        world={world}
-        urls={manifest.countries}
-        locale={locale}
-        withheld={withheld.states}
-        presets={presets}
-      />
+    <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-10 pb-8">
+      <h1 className="text-3xl font-semibold tracking-tight text-balance">{t("tagline")}</h1>
+      <p className="mt-3 max-w-2xl text-ink-2">{t("intro")}</p>
+
+      <section id={`timeline-${locale}`} aria-labelledby={`timeline-heading-${locale}`} className="mt-8 scroll-mt-4">
+        <h2 id={`timeline-heading-${locale}`} className="sr-only">
+          {t("timeline")}
+        </h2>
+        <Timeline
+          initialFiles={initialFiles}
+          summaries={summaries}
+          world={getWorldPeriods()}
+          urls={manifest.countries}
+          locale={locale} withheld={withheld.states} presets={getPresets()} />
+      </section>
+      <Suspense>
+        <RequestMarker />
+      </Suspense>
     </main>
   );
 }
