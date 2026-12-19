@@ -2,15 +2,17 @@
 
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { displayRange, exactRange, formatNumber, gregorianRange, type CalendarLocale } from "@/lib/calendar";
+import { displayRange, exactRange, gregorianRange, type CalendarLocale } from "@/lib/calendar";
 import { FlagImage, NoFlagMark } from "@/components/flag-image";
 import { covers, flagFor, noFlagsFor, periodsAt, termAt } from "@/lib/data/query";
 import type { Localized } from "@/lib/data/schema";
 import { LANE_CODES } from "@/lib/lane-colors";
 import { fold } from "@/lib/search";
 import type { Range } from "@/lib/time";
-import { createScale, governmentAt, overlaps, reignAt, rulersDuring, sameTerm, wholeOf, type LaneModel, type Reign } from "./model";
+import { besideModel, createScale, governmentAt, overlaps, reignAt, rulersDuring, sameTerm, wholeOf, type LaneModel, type Reign } from "./model";
+import { besideHead, LaneStreams, streamKey, streamName, StreamSwatch } from "./lane-streams";
 import { bandSummary, placeCard, StateCard } from "./state-card";
+import { isCurrent, layoutStreams } from "./streams";
 import { useElementWidth } from "./use-element-width";
 
 /** Where a pressed card scrolls its band to: this far below the top of the window. */
@@ -52,38 +54,39 @@ export function Lane({
   const t = useTranslations("lane");
   const tAll = useTranslations();
   const cardId = useId();
-  const besideId = useId();
-  // IN-6: rival governments and parallel states sit behind a "+N" badge.
-  const [showBeside, setShowBeside] = useState(false);
+  const notesId = useId();
+  // IN-6, stage A2: the states beside the lane are listed one line each; their notes open below.
+  const [showNotes, setShowNotes] = useState(false);
 
-  // PO-1: the politics card. A press on a band (click, tap, Enter or Space) opens it as a dialog and
-  // moves focus into it; Escape or its close button closes it and returns focus to the band. A mouse
-  // hovering a band previews it, and the preview stays while the pointer is over the card.
-  const [card, setCard] = useState<{ index: number; pinned: boolean } | null>(null);
-  const openCard = card?.index ?? null;
+  // PO-1: the politics card. A press on a band or a stream (click, tap, Enter or Space) opens it as a
+  // dialog and moves focus into it; Escape or its close button closes it and returns focus to what
+  // opened it. A mouse hovering a band previews it, and the preview stays while the pointer is over
+  // the card. Bands are keyed by their index on the lane, streams by "s" and theirs.
+  const [card, setCard] = useState<{ key: string; pinned: boolean } | null>(null);
+  const openCard = card?.key ?? null;
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const focusCard = useRef(false);
   const sectionRef = useRef<HTMLElement>(null);
   const laneRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
-  const bandOf = (index: number) => sectionRef.current?.querySelector<HTMLElement>(`[data-pill="${index}"]`) ?? null;
+  const bandOf = (key: string) => sectionRef.current?.querySelector<HTMLElement>(`[data-pill="${key}"]`) ?? null;
   const cancelClose = () => {
     if (closeTimer.current) clearTimeout(closeTimer.current);
     closeTimer.current = null;
   };
-  const preview = (index: number) => {
+  const preview = (key: string) => {
     cancelClose();
-    setCard((c) => (c?.pinned ? c : { index, pinned: false }));
+    setCard((c) => (c?.pinned ? c : { key, pinned: false }));
   };
   const hideSoon = () => {
     cancelClose();
     closeTimer.current = setTimeout(() => setCard((c) => (c?.pinned ? c : null)), 150);
   };
-  const press = (index: number) => {
+  const press = (key: string) => {
     cancelClose();
-    const closing = card?.index === index && card.pinned;
+    const closing = card?.key === key && card.pinned;
     focusCard.current = !closing;
-    setCard(closing ? null : { index, pinned: true });
+    setCard(closing ? null : { key, pinned: true });
   };
   const close = () => {
     cancelClose();
@@ -123,6 +126,19 @@ export function Lane({
 
   const { file, states, persons, mainline, reigns } = model;
   const scale = createScale(range);
+  // Stage A2: the lane's parallel states and rival governments, one row each under the band.
+  const streams = useMemo(() => layoutStreams(file.lane), [file]);
+  // The card that is open: a band's, of the lane's own state, or a stream's, of a state beside it.
+  const opened = (() => {
+    if (openCard === null) return null;
+    const stream = openCard.startsWith("s") ? streams.streams.find((s) => streamKey(s) === openCard) : undefined;
+    if (stream) {
+      const period = stream.period;
+      return { period, model: period.state ? besideModel(model, period.state) : model, now: isCurrent(period, year) };
+    }
+    const period = openCard.startsWith("s") ? undefined : mainline[Number(openCard)];
+    return period ? { period, model, now: covers(period, year) } : null;
+  })();
   // What each band says beside its name and years: how many held each office. It does not change
   // with the year, so it is worked out once per lane.
   const summaries = useMemo(() => mainline.map((period) => bandSummary(model, period, tAll, locale)), [model, mainline, tAll, locale]);
@@ -140,8 +156,9 @@ export function Lane({
       if (!section || !el || !pill || !track) return;
       const box = track.getBoundingClientRect();
       const cursor = year >= range.from && year <= range.to ? box.left + (scale.pct(year + 0.5) / 100) * box.width : null;
-      const period = mainline[openCard];
-      const when = period.end !== null && period.end <= year ? "past" : period.start > year ? "later" : "now";
+      if (!opened) return;
+      const { period, now } = opened;
+      const when = now ? "now" : period.start > year ? "later" : "past";
       return placeCard(el, pill, section, cursor, when, !!card?.pinned);
     };
     const soon = () => {
@@ -204,8 +221,8 @@ export function Lane({
     const official = main?.officialName?.[locale] ?? state?.officialName?.[locale];
     return official && fold(official) !== fold(stateLabel ?? "") ? official : null;
   })();
-  // The badge says "parallel state" only when that is all it holds.
-  const besideLabel = beside.every((p) => p.kind === "parallel") ? t("parallel", { count: beside.length }) : t("rival");
+  // The list is headed "3 parallel states" only when that is all it holds.
+  const besideLabel = beside.every((p) => p.kind === "parallel") ? t("parallelCount", { count: beside.length }) : t("rival");
   const country = file.country.name[locale];
   const code = LANE_CODES[file.country.id];
   const sep = locale === "fa" ? "،" : ",";
@@ -316,12 +333,12 @@ export function Lane({
                         type="button"
                         data-pill={i}
                         aria-haspopup="dialog"
-                        aria-expanded={openCard === i}
-                        aria-controls={openCard === i ? cardId : undefined}
+                        aria-expanded={openCard === `${i}`}
+                        aria-controls={openCard === `${i}` ? cardId : undefined}
                         aria-describedby={summaries[i] ? `${cardId}-band-${i}` : undefined}
-                        onPointerEnter={(e) => e.pointerType === "mouse" && preview(i)}
+                        onPointerEnter={(e) => e.pointerType === "mouse" && preview(`${i}`)}
                         onPointerLeave={(e) => e.pointerType === "mouse" && hideSoon()}
-                        onClick={() => press(i)}
+                        onClick={() => press(`${i}`)}
                         className={`@container flex size-full cursor-default items-center gap-1.5 overflow-hidden px-[7px] text-[0.8125rem] leading-none focus-visible:z-10 focus-visible:outline-vermilion aria-expanded:z-10 aria-expanded:outline-[1.5px] aria-expanded:outline-offset-2 aria-expanded:outline-vermilion fa:text-[0.9375rem] ${tone}`}
                       >
                         {/* IN-2: the historical flag, in its mount, once the band is wide enough to hold it. */}
@@ -356,6 +373,22 @@ export function Lane({
               );
             })}
           </ol>
+
+          {/* Stage A2: parallel states and rival governments, each a stream in its own row under the band. */}
+          <LaneStreams
+            model={model}
+            layout={streams}
+            year={year}
+            range={range}
+            locale={locale}
+            withheld={withheld}
+            trackWidth={trackWidth}
+            openKey={openCard}
+            cardId={cardId}
+            onPreview={preview}
+            onLeave={hideSoon}
+            onPress={press}
+          />
 
           {/* The rulers: the year's in vermilion, the anchored one framed with a dashed rule. */}
           <ol aria-label={t("rulers", { country })} className="relative mt-1.5 h-6 overflow-x-clip">
@@ -416,12 +449,12 @@ export function Lane({
         </div>
       </div>
 
-      {openCard !== null && mainline[openCard] && (
+      {opened && (
         <StateCard
           ref={cardRef}
           id={cardId}
-          model={model}
-          period={mainline[openCard]}
+          model={opened.model}
+          period={opened.period}
           year={year}
           locale={locale}
           withheld={withheld}
@@ -505,83 +538,105 @@ export function Lane({
             </dd>
             {beside.length > 0 && (
               <div className="mt-2.5 border-t border-rule pt-2">
-                <dt className="sr-only">{besideLabel}</dt>
+                <dt className="type-name text-[0.8125rem] text-ink fa:font-fa fa:text-[0.8125rem] fa:font-semibold">{besideLabel}</dt>
                 <dd>
+                  {/* One line each, as on the chart: its flag, who headed it, and its name. */}
+                  <ul className="mt-1 space-y-1">
+                    {beside.map((rival) => {
+                      const rivalFlag = flagFor(file, rival, year);
+                      const rivalNoFlag = !rivalFlag && noFlagsFor(file, rival, year).length > 0;
+                      const head = besideHead(model, rival, year, locale);
+                      return (
+                        <li key={`${rival.state}-${rival.start}`} data-beside={rival.state} className="flex items-start gap-2 text-ink-2">
+                          {rivalFlag ? (
+                            <FlagImage
+                              flag={rivalFlag}
+                              withheld={!!rival.state && withheld.includes(rival.state)}
+                              alt=""
+                              width={48}
+                              className="mt-[3px] h-[13px] w-[19px]"
+                            />
+                          ) : rivalNoFlag ? (
+                            <NoFlagMark className="mt-[3px] h-[13px] w-[19px]" />
+                          ) : (
+                            <StreamSwatch rival={rival.kind === "rival"} className="mt-[5px] h-[9px] w-[19px]" />
+                          )}
+                          <span className="min-w-0 text-pretty">
+                            {head && (
+                              <>
+                                <span className="font-semibold text-ink">{head}</span>
+                                <span aria-hidden="true"> · </span>
+                                <span className="sr-only">{sep} </span>
+                              </>
+                            )}
+                            <span dir="auto">{streamName(model, rival, locale)}</span>
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
                   <button
                     type="button"
-                    aria-expanded={showBeside}
-                    aria-controls={besideId}
-                    onClick={() => setShowBeside((v) => !v)}
-                    className="-mx-1 flex min-h-6 items-center gap-1.5 rounded-[2px] px-1 text-[0.8125rem] text-ink hover:bg-paper-3"
+                    aria-expanded={showNotes}
+                    aria-controls={notesId}
+                    onClick={() => setShowNotes((v) => !v)}
+                    className="-mx-1 mt-1 flex min-h-6 items-center gap-1 rounded-[2px] px-1 text-xs text-ink-3 hover:bg-paper-3 hover:text-ink"
                   >
-                    <span className="year font-semibold">+{formatNumber(beside.length, locale)}</span>
-                    <span className="type-name fa:font-fa fa:text-[0.8125rem] fa:font-semibold">{besideLabel}</span>
-                    <svg viewBox="0 0 16 16" aria-hidden="true" className={`size-3 text-ink-3 transition-transform ${showBeside ? "rotate-180" : ""}`}>
-                      <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                    <svg viewBox="0 0 16 16" aria-hidden="true" className={`size-3 transition-transform duration-200 ${showNotes ? "rotate-45" : ""}`}>
+                      <path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
                     </svg>
+                    {t("besideNotes", { count: beside.length })}
                   </button>
-                  <ul id={besideId} hidden={!showBeside} className="mt-1.5 space-y-2">
+                  <ul id={notesId} hidden={!showNotes} className="mt-1 space-y-2 border-t border-rule-2 pt-1.5">
                     {beside.map((rival) => {
                       const rivalState = rival.state ? states.get(rival.state) : undefined;
                       const head = rivalState ? termAt(file, rivalState.id, year) : null;
                       const premier = rivalState ? termAt(file, rivalState.id, year, "head-of-government") : null;
-                      const rivalFlag = flagFor(file, rival, year);
-                      const rivalNoFlag = !rivalFlag && noFlagsFor(file, rival, year).length > 0;
+                      const rivalNoFlag = !flagFor(file, rival, year) && noFlagsFor(file, rival, year).length > 0;
                       // A government of a few months has its dates, not one bare year (the Hundred Days).
                       const exact = rival.start === rival.end ? exactRange(rival.exactStart, rival.exactEnd, locale) : null;
                       // Content policy §7.3: the consensus label leads, the name it used sits beneath.
-                      const label = rival.label?.[locale] ?? rivalState?.name[locale] ?? "";
+                      const label = streamName(model, rival, locale);
                       const beneath = rival.label
                         ? (rival.officialName?.[locale] ?? rivalState?.name[locale])
                         : (rival.officialName?.[locale] ?? rivalState?.officialName?.[locale]);
                       return (
-                        <li key={`${rival.state}-${rival.start}`} className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-2 text-[0.78125rem] leading-snug text-ink-2">
-                          {rivalFlag ? (
-                            <FlagImage flag={rivalFlag} withheld={!!rival.state && withheld.includes(rival.state)} alt="" width={48} className="mt-0.5 h-[15.75px] w-[21.75px]" />
-                          ) : rivalNoFlag ? (
-                            <NoFlagMark className="mt-0.5 h-[15px] w-[21px]" />
-                          ) : (
-                            // Rivals are hatched, parallel states plain, as on the plate's key.
-                            <span aria-hidden="true" className={`mt-1 h-[9px] w-[21px] border-[0.75px] border-lane ${rival.kind === "rival" ? "hatch-lane bg-lane-wash" : "bg-lane-mid"}`} />
-                          )}
-                          <div className="min-w-0">
-                            {head && (
-                              <p>
-                                <span className="font-semibold text-ink">{nameOf(head.person)}</span>
-                                {renderNotes([head.note])}
-                              </p>
+                        <li key={`${rival.state}-${rival.start}`} className="text-[0.78125rem] leading-snug text-ink-2">
+                          <p>
+                            <span className="text-ink">{label}</span>
+                            <span aria-hidden="true"> · </span>
+                            <span className="sr-only">{sep} </span>
+                            {rival.kind === "parallel" ? t("parallel", { count: 1 }) : t("rival")}
+                          </p>
+                          <p>
+                            {exact ? (
+                              <>
+                                <span className="year">{exact.primary}</span>
+                                {exact.secondary && (
+                                  <span className="year text-ink-3">
+                                    {" "}
+                                    ·&nbsp;{exact.secondary} {t("ceShort")}
+                                  </span>
+                                )}
+                              </>
+                            ) : (
+                              renderYears(rival)
                             )}
-                            {premier && !(head && premier.person === head.person) && (
-                              <p className="text-xs">
-                                {premier.title[locale]} <span className="font-semibold text-ink">{nameOf(premier.person)}</span>
-                                {renderNotes([premier.note])}
-                              </p>
-                            )}
-                            <p className="text-ink">{label}</p>
-                            <p>
-                              {exact ? (
-                                <>
-                                  <span className="year">{exact.primary}</span>
-                                  {exact.secondary && (
-                                    <span className="year text-ink-3">
-                                      {" "}
-                                      ·&nbsp;{exact.secondary} {t("ceShort")}
-                                    </span>
-                                  )}
-                                </>
-                              ) : (
-                                renderYears(rival)
-                              )}
+                          </p>
+                          {head && renderNotes([head.note])}
+                          {premier && !(head && premier.person === head.person) && (
+                            <p className="text-xs">
+                              {premier.title[locale]} <span className="font-semibold text-ink">{nameOf(premier.person)}</span>
+                              {renderNotes([premier.note])}
                             </p>
-                            {rival.kind === "parallel" && <p className="text-xs text-ink-3">{t("parallel", { count: 1 })}</p>}
-                            {beneath && fold(beneath) !== fold(label) && (
-                              <p className="type-name text-xs text-ink-3" dir="auto">
-                                {beneath}
-                              </p>
-                            )}
-                            {rivalNoFlag && <p className="text-xs text-ink-3">{t("noFlag")}</p>}
-                            {rival.note && <p className="mt-0.5 text-xs text-ink-3">{rival.note[locale]}</p>}
-                          </div>
+                          )}
+                          {beneath && fold(beneath) !== fold(label) && (
+                            <p className="type-name text-xs text-ink-3" dir="auto">
+                              {beneath}
+                            </p>
+                          )}
+                          {rivalNoFlag && <p className="text-xs text-ink-3">{t("noFlag")}</p>}
+                          {rival.note && <p className="mt-0.5 text-xs text-ink-3">{rival.note[locale]}</p>}
                         </li>
                       );
                     })}

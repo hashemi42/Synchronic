@@ -59,7 +59,10 @@
     "retry": "Try again",
     "anchorHint": "Anchor the comparison to this reign",
     "ceShort": "CE",
-    "noFlag": "No documented flag"
+    "noFlag": "No documented flag",
+    "streams": "States beside {country} at the same time",
+    "parallelCount": "{count, plural, one {# parallel state} other {# parallel states}}",
+    "besideNotes": "{count, plural, one {Notes on this state} other {Notes on these states}}"
   },
   "dock": {
     "label": "Time controls",
@@ -149,5 +152,14 @@
     "moved": "{country} moved to lane {position, number} of {total, number}",
     "pinned": "The anchored ruler's lane stays first",
     "cancelled": "Move cancelled"
+  },
+  "key": {
+    "title": "Key",
+    "label": "Key to the chart",
+    "now": "State in the year shown",
+    "other": "Its other states",
+    "parallel": "Parallel state",
+    "rival": "Also at this time",
+    "reigns": "Reigns; the year's ruler in vermilion"
   }
 }

@@ -8,7 +8,7 @@ import { COMPARISON_WORDS, comparisonTitle, countryList, titleYear } from "@/lib
 import type { CountryFile, Presets, WorldPeriod } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { followYear, panWindow, RANGE, stepYear, zoomWindow, type Range, type Step } from "@/lib/time";
-import { setTimelineState, useTimelineState } from "@/lib/url-state";
+import { setTimelineState, useTimelineState, type TimelineState } from "@/lib/url-state";
 import { AddCountry } from "./add-country";
 import { Lane } from "./lane";
 import { LaneHandle } from "./lane-handle";
@@ -18,6 +18,7 @@ import type { EraContext } from "./context-strip";
 import { TimeDock } from "./time-dock";
 import { seedCountryFiles, useCountryFiles } from "./use-country-files";
 import { TimeAxis } from "./time-axis";
+import { PlateKey } from "./plate-key";
 import { WorldRow } from "./world-row";
 import { ZoomControls } from "./zoom-controls";
 
@@ -42,6 +43,7 @@ const useMaxLanes = () =>
   useSyncExternalStore(subscribePhone, () => (window.matchMedia(PHONE).matches ? 4 : 10), () => 10);
 
 export function Timeline({
+  initialState,
   initialFiles,
   summaries,
   world,
@@ -50,7 +52,9 @@ export function Timeline({
   withheld,
   presets,
 }: {
-  /** Full data for the default lanes, so the first paint needs no request. */
+  /** The comparison the server read from the URL; the first paint shows it. */
+  initialState: TimelineState;
+  /** Full data for the URL's lanes, so the first paint needs no request. */
   initialFiles: CountryFile[];
   summaries: CountrySummary[];
   world: WorldPeriod[];
@@ -61,7 +65,7 @@ export function Timeline({
   presets: Presets;
 }) {
   const t = useTranslations();
-  const { year, lanes: laneIds, anchor: anchorId, view: zoom } = useTimelineState();
+  const { year, lanes: laneIds, anchor: anchorId, view: zoom } = useTimelineState(initialState);
   const view = zoom ?? RANGE;
   const [step, setStep] = useState<Step>("year");
   const [mode, setMode] = useState<Mode>("year");
@@ -492,6 +496,7 @@ export function Timeline({
                 </section>
               );
             })}
+            {laneOrder.length > 0 && <PlateKey country={laneOrder[0]} />}
           </div>
         </div>
 
