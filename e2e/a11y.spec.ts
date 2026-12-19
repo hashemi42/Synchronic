@@ -4,17 +4,9 @@ import { expect, test, type Page } from "@playwright/test";
 /**
  * axe checks against WCAG 2.2 A and AA (PRD §9, goal 5) in each state a
  * reader reaches: the default view, an anchored comparison, the Add-country
- * dialog and the politics card (a long one too), in English and Persian, on desktop and phone.
+ * dialog and the politics card, in English and Persian, on desktop and phone.
  */
 const WCAG = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
-
-/** Opens the notes on the states beside a lane (stage A2), and waits until they show. */
-async function openNotes(page: Page, id: string) {
-  const button = page.locator(`[data-lane-id="${id}"]:visible`).getByRole("button", { name: /^(Notes on th|یادداشت دربارهٔ)/ });
-  await button.click();
-  await expect(button).toHaveAttribute("aria-expanded", "true");
-  await expect(page.locator(`[id="${await button.getAttribute("aria-controls")}"]`)).toBeVisible();
-}
 
 async function audit(page: Page) {
   // The time dock floats over whatever is behind it until the end of the page, where it rests below
@@ -49,7 +41,7 @@ for (const locale of ["en", "fa"] as const) {
 
     test("Add-country dialog", async ({ page }) => {
       await page.goto(`/${locale}?year=1919&lanes=iran`);
-      await page.locator("main button[aria-haspopup=dialog]:not([data-pill]):visible").click();
+      await page.locator("main button[aria-haspopup=dialog]:visible").click();
       await expect(page.getByRole("dialog")).toBeVisible();
       await audit(page);
     });
@@ -61,24 +53,11 @@ for (const locale of ["en", "fa"] as const) {
       await audit(page);
     });
 
-    test("alternative governments, their notes opened", async ({ page }) => {
+    test("alternative governments, opened", async ({ page }) => {
       await page.goto(`/${locale}?year=1920&lanes=china`);
-      await openNotes(page, "china");
-      await audit(page);
-    });
-
-    test("streams, and a stream's card", async ({ page }) => {
-      // Rivals hatched, parallel states, a joiner and names printed beside short streams.
-      await page.goto(`/${locale}?year=1921&lanes=turkey,china,germany,italy`);
-      await expect(page.locator("[data-streams]:visible")).toHaveCount(4);
-      await audit(page);
-      await page.goto(`/${locale}?year=1816&lanes=italy,france&from=1789&to=1860`);
-      await page
-        .locator('[data-lane-id="italy"]:visible [data-streams]')
-        .getByRole("button", { name: locale === "en" ? /^Papal States/ : /^ایالات پاپی/ })
-        .first()
-        .click();
-      await expect(page.getByRole("dialog")).toBeVisible();
+      const badge = page.locator('[data-lane-id="china"]:visible button[aria-controls]');
+      await badge.click();
+      await expect(badge).toHaveAttribute("aria-expanded", "true");
       await audit(page);
     });
 
@@ -91,22 +70,24 @@ for (const locale of ["en", "fa"] as const) {
 
     test("no documented flag, term notes and exact dates", async ({ page }) => {
       await page.goto(`/${locale}?year=1800&lanes=india,us`);
-      await openNotes(page, "india");
+      await page.locator('[data-lane-id="india"]:visible button[aria-controls]').click();
       await audit(page);
       await page.goto(`/${locale}?year=1815&lanes=france,iran`);
-      await openNotes(page, "france");
+      await page.locator('[data-lane-id="france"]:visible button[aria-controls]').click();
       await audit(page);
       // The card of a state without a documented flag.
       await page.goto(`/${locale}?year=1850&lanes=iran,us`);
-      await page.locator('[data-lane-id="iran"]:visible ol').first().getByRole("button").first().click();
-      await expect(page.getByRole("dialog")).toBeVisible();
+      await page.locator('[data-lane-id="iran"]:visible ol').first().getByRole("button").first().focus();
+      await expect(page.getByRole("tooltip")).toBeVisible();
       await audit(page);
     });
 
     test("Italy: three parallel states, a rival and a past state's card", async ({ page }) => {
       const open = async (year: number) => {
         await page.goto(`/${locale}?year=${year}&lanes=italy,france`);
-        await openNotes(page, "italy");
+        const badge = page.locator('[data-lane-id="italy"]:visible button[aria-controls]');
+        await badge.click();
+        await expect(page.locator(`[id="${await badge.getAttribute("aria-controls")}"]`)).toBeVisible();
       };
       await open(1816);
       await audit(page);
@@ -117,21 +98,8 @@ for (const locale of ["en", "fa"] as const) {
         .locator('[data-lane-id="italy"]:visible ol')
         .first()
         .getByRole("button", { name: locale === "en" ? /^Kingdom of Italy/ : /^پادشاهی ایتالیا/ })
-        .click();
-      await expect(page.getByRole("dialog")).toBeVisible();
-      await audit(page);
-    });
-
-    test("a long politics card, its lists scrolling", async ({ page }) => {
-      await page.goto(`/${locale}?year=1930&lanes=iran,russia,uk,turkey`);
-      await page
-        .locator('[data-lane-id="turkey"]:visible ol')
-        .first()
-        .getByRole("button", { name: locale === "en" ? /^Ottoman Empire/ : /^امپراتوری عثمانی/ })
-        .click();
-      const lists = page.getByRole("dialog").locator("[data-card-lists]");
-      await expect(lists).toBeVisible();
-      expect(await lists.evaluate((r) => r.scrollHeight > r.clientHeight)).toBe(true);
+        .focus();
+      await expect(page.getByRole("tooltip")).toBeVisible();
       await audit(page);
     });
 
@@ -142,8 +110,8 @@ for (const locale of ["en", "fa"] as const) {
         .locator('[data-lane-id="germany"]:visible ol')
         .first()
         .getByRole("button", { name: locale === "en" ? /^Nazi Germany/ : /^آلمان نازی/ })
-        .click();
-      await expect(page.getByRole("dialog")).toBeVisible();
+        .focus();
+      await expect(page.getByRole("tooltip")).toBeVisible();
       await audit(page);
     });
   });

@@ -24,11 +24,11 @@ export function ZoomControls({ view, zoomed, year, locale, anchor, onView }: Pro
   const span = view.to - view.from + 1;
   const canZoomIn = span > 10;
   const button =
-    "flex size-10 items-center justify-center rounded-full border border-ink text-ink hover:bg-paper-3 aria-disabled:cursor-not-allowed aria-disabled:border-edge aria-disabled:text-edge aria-disabled:hover:bg-transparent sm:size-8";
+    "flex size-10 items-center justify-center rounded-full border border-edge text-ink hover:bg-fill aria-disabled:cursor-not-allowed aria-disabled:text-edge aria-disabled:hover:bg-transparent";
 
   return (
     <div role="group" aria-label={t("label")} className="flex items-center gap-1.5">
-      <span className="year me-1 text-[0.8125rem] text-ink-2" aria-live="polite">
+      <span className="year me-1 text-sm text-ink-2" aria-live="polite">
         <span className="sr-only">{t("showing")} </span>
         {displayYear(view.from, locale)}–{displayYear(view.to, locale)}
       </span>
@@ -61,7 +61,7 @@ export function ZoomControls({ view, zoomed, year, locale, anchor, onView }: Pro
         <button
           type="button"
           onClick={() => onView(frame(anchor, RANGE))}
-          className="anchor-band flex h-10 items-center px-3 text-[0.8125rem] font-medium hover:bg-paper-3 sm:h-8"
+          className="flex h-10 items-center rounded-full border border-anchor bg-anchor-soft px-3 text-sm font-medium hover:bg-surface"
         >
           {t("fitReign")}
         </button>
@@ -74,7 +74,7 @@ export function ZoomControls({ view, zoomed, year, locale, anchor, onView }: Pro
             // This button disappears once the whole range shows; keep focus nearby.
             zoomIn.current?.focus();
           }}
-          className="flex h-10 items-center px-2 text-[0.8125rem] font-medium text-ink-2 underline-offset-2 hover:text-ink hover:underline sm:h-8"
+          className="flex h-10 items-center rounded-full px-3 text-sm font-medium text-ink-2 underline-offset-2 hover:text-ink hover:underline"
         >
           {t("reset")}
         </button>

@@ -68,19 +68,15 @@ const INF = Number.POSITIVE_INFINITY;
  * change of state (George III in 1801, Nehru in 1950) are joined. A term that a
  * break in the lane leaves in separate segments stays so, but is one reign to write.
  */
-function buildSegments(
-  mainline: LanePeriod[],
-  pick: (state: string) => OfficeTerm[],
-  dataStart: number,
-): { segments: Reign[]; closing: Map<LanePeriod, Reign[]> } {
+function buildSegments(mainline: LanePeriod[], pick: (state: string) => OfficeTerm[]): { segments: Reign[]; closing: Map<LanePeriod, Reign[]> } {
   const pieces: (Reign & { term: OfficeTerm })[] = [];
   const closing = new Map<LanePeriod, OfficeTerm[]>();
   for (const period of mainline) {
     if (!period.state) continue;
     const periodEnd = period.end ?? INF;
-    // The lane's first year only marks where its data begins, so a reign
+    // The first period only marks where the lane's data begins, so a reign
     // already under way then keeps its true first year.
-    const periodStart = period.start <= dataStart ? -INF : period.start;
+    const periodStart = period === mainline[0] ? -INF : period.start;
     for (const term of pick(period.state)) {
       const start = Math.max(term.start, periodStart);
       const end = Math.min(term.end ?? INF, periodEnd);
@@ -162,24 +158,17 @@ function closes(mainline: LanePeriod[], period: LanePeriod, term: OfficeTerm): b
 
 export function buildLaneModel(file: CountryFile): LaneModel {
   const mainline = file.lane.filter((p) => !isBeside(p.kind)).sort((a, b) => a.start - b.start);
-  return buildModel(file, mainline, mainline[0]?.start ?? INF);
-}
-
-/** A model of the periods in `mainline`: the lane's main sequence, or the periods of one state beside it. */
-function buildModel(file: CountryFile, mainline: LanePeriod[], dataStart: number): LaneModel {
   const ofState = (state: string) => file.terms.filter((term) => term.state === state);
 
-  const reigns = buildSegments(
-    mainline,
-    (state) => {
-      const leaders = ofState(state).filter((term) => term.office === "leader");
-      return leaders.length > 0 ? leaders : ofState(state).filter((term) => term.office === "head-of-state");
-    },
-    dataStart,
+  const reigns = buildSegments(mainline, (state) => {
+    const leaders = ofState(state).filter((term) => term.office === "leader");
+    return leaders.length > 0 ? leaders : ofState(state).filter((term) => term.office === "head-of-state");
+  });
+  const governments = buildSegments(mainline, (state) =>
+    ofState(state).filter((term) => term.office === "head-of-government"),
   );
-  const governments = buildSegments(mainline, (state) => ofState(state).filter((term) => term.office === "head-of-government"), dataStart);
-  const heads = buildSegments(mainline, (state) => ofState(state).filter((term) => term.office === "head-of-state"), dataStart);
-  const others = buildSegments(mainline, (state) => ofState(state).filter((term) => term.office === "other"), dataStart);
+  const heads = buildSegments(mainline, (state) => ofState(state).filter((term) => term.office === "head-of-state"));
+  const others = buildSegments(mainline, (state) => ofState(state).filter((term) => term.office === "other"));
 
   return {
     file,
@@ -193,24 +182,6 @@ function buildModel(file: CountryFile, mainline: LanePeriod[], dataStart: number
     closing: { reigns: reigns.closing, governments: governments.closing, heads: heads.closing, others: others.closing },
     boundaries: [...new Set(reigns.segments.filter((r) => r.start !== r.end).map((r) => r.start))],
   };
-}
-
-const besideModels = new WeakMap<LaneModel, Map<string, LaneModel>>();
-
-/**
- * The model of a parallel state or rival government beside the lane (stage A2): its own periods take
- * the place of the main sequence, so a stream's card names its own holders (the popes of the Papal
- * States, not the kings of Sardinia) with the same functions as a band's card.
- */
-export function besideModel(model: LaneModel, state: string): LaneModel {
-  let byState = besideModels.get(model);
-  if (!byState) besideModels.set(model, (byState = new Map()));
-  let beside = byState.get(state);
-  if (!beside) {
-    const periods = model.file.lane.filter((p) => isBeside(p.kind) && p.state === state).sort((a, b) => a.start - b.start);
-    byState.set(state, (beside = buildModel(model.file, periods, model.mainline[0]?.start ?? INF)));
-  }
-  return beside;
 }
 
 /**

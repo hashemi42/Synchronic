@@ -9,20 +9,15 @@
     "primaryNav": "اصلی",
     "search": "جست‌وجوی کشور",
     "view": "نما",
-    "viewInfographic": "نمودار",
+    "viewInfographic": "اینفوگرافیک",
     "viewMap": "نقشه",
     "soon": "به‌زودی",
-    "soonShort": "به‌زودی",
     "github": "Synchronic در گیت‌هاب (در زبانهٔ تازه باز می‌شود)"
   },
   "home": {
     "tagline": "تاریخ جهان، کنار هم",
-    "intro": "چه کسی، کجا و هم‌زمان حکومت می‌کرد. سال را جابه‌جا کنید، کشوری بیفزایید یا فرمانروایی را برگزینید تا مقایسه بر مبنای سال‌های فرمانروایی او باشد.",
+    "intro": "چه کسی، کجا و هم‌زمان حکومت می‌کرد. کشورها را اضافه کنید، لغزنده را بکشید یا سالی را بنویسید و برای مقایسه بر مبنای دورهٔ یک فرمانروا، او را انتخاب کنید.",
     "timeline": "خط زمان"
-  },
-  "title": {
-    "during": "در دوران",
-    "office": "{title} {country}"
   },
   "calendar": {
     "ce": "م",
@@ -59,10 +54,7 @@
     "retry": "تلاش دوباره",
     "anchorHint": "مقایسه بر مبنای دورهٔ این فرمانروا",
     "ceShort": "م",
-    "noFlag": "پرچم مستندی در دست نیست",
-    "streams": "دولت‌های هم‌زمان در کنار {country}",
-    "parallelCount": "{count, plural, other {# دولت هم‌زمان}}",
-    "besideNotes": "{count, plural, one {یادداشت دربارهٔ این دولت} other {یادداشت دربارهٔ این دولت‌ها}}"
+    "noFlag": "پرچم مستندی در دست نیست"
   },
   "dock": {
     "label": "کنترل‌های زمان",
@@ -84,6 +76,7 @@
   "card": {
     "headOfStateIn": "رئیس کشور در {year}",
     "headsOfState": "رؤسای کشور",
+    "rulersSummary": "{count, number} نفر — از {first} تا {last}",
     "system": "نظام حکومتی",
     "capital": "پایتخت",
     "occupation": "اشغال",
@@ -103,15 +96,7 @@
     "noHeadOfState": "بدون رئیس کشور رسمی",
     "otherIn": "{title} در {year}",
     "both": "رؤسای کشور و دولت",
-    "bothIn": "رئیس کشور و دولت در {year}",
-    "pastIn": "دولتی پیش از {year}",
-    "laterIn": "دولتی پس از {year}",
-    "people": "{people, number} نفر",
-    "peopleTerms": "{people, number} نفر، {terms, number} دوره",
-    "oneYear": "در یک سال آغاز شد و پایان یافت.",
-    "onRecordFrom": "رؤسای دولت از {year} ثبت شده‌اند.",
-    "holders": "دارندگان مناصب",
-    "close": "بستن"
+    "bothIn": "رئیس کشور و دولت در {year}"
   },
   "add": {
     "trigger": "افزودن کشور",
@@ -152,14 +137,5 @@
     "moved": "{country} به ردیف {position, number} از {total, number} رفت",
     "pinned": "ردیف فرمانروای مبنا همیشه اول است",
     "cancelled": "جابه‌جایی لغو شد"
-  },
-  "key": {
-    "title": "راهنما",
-    "label": "راهنمای نمودار",
-    "now": "دولت در سال نمایش‌داده‌شده",
-    "other": "دولت‌های دیگر همان سرزمین",
-    "parallel": "دولت هم‌زمان",
-    "rival": "هم‌زمان",
-    "reigns": "فرمانروایان؛ فرمانروای این سال شنگرفی"
   }
 }

@@ -3,8 +3,7 @@
  * comparison URL such as /en?year=1919&lanes=iran,uk,russia. Server only.
  */
 import { buildLaneModel, reignAt, wholeOf } from "@/components/timeline/model";
-import { displayYear, type CalendarLocale } from "./calendar";
-import { COMPARISON_WORDS, comparisonTitle, titleYear } from "./comparison";
+import { displayRange, displayYear, formatYear, solarHijriYear, type CalendarLocale } from "./calendar";
 import { getAllCountryFiles } from "./data/load";
 import { periodsAt } from "./data/query";
 import { laneColor } from "./lane-colors";
@@ -29,10 +28,38 @@ export type Share = {
   anchor: string | null;
 };
 
+type Words = {
+  inYear: (countries: string, year: string) => string;
+  duringReign: (countries: string, name: string, years: string) => string;
+  noRuler: string;
+  present: string;
+  ce: string;
+  more: (n: number) => string;
+};
+
+const WORDS: Record<CalendarLocale, Words> = {
+  en: {
+    inYear: (c, y) => `${c} in ${y}`,
+    duringReign: (c, n, y) => `${c} during the reign of ${n} (${y})`,
+    noRuler: "no single head of state",
+    present: "today",
+    ce: "CE",
+    more: (n) => `+${n} more`,
+  },
+  fa: {
+    inYear: (c, y) => `${c} در ${y}`,
+    duringReign: (c, n, y) => `${c} در دوران ${n} (${y})`,
+    noRuler: "بدون فرمانروای واحد",
+    present: "اکنون",
+    ce: "م",
+    more: (n) => `+${n.toLocaleString("fa-IR")} کشور دیگر`,
+  },
+};
+
 export const MAX_IMAGE_LANES = 4;
 
 export function describeComparison(state: TimelineState, locale: CalendarLocale): Share | null {
-  const words = COMPARISON_WORDS[locale];
+  const words = WORDS[locale];
   const files = new Map(getAllCountryFiles().map((f) => [f.country.id, f]));
   const models = state.lanes.filter((id) => files.has(id)).map((id) => buildLaneModel(files.get(id)!));
   if (models.length === 0) return null;
@@ -58,15 +85,21 @@ export function describeComparison(state: TimelineState, locale: CalendarLocale)
   });
 
   const names = lanes.map((l) => l.country);
+  // Persian lists take no comma before "و": "ایران، بریتانیا و روسیه".
+  const list =
+    locale === "fa" && names.length > 1
+      ? `${names.slice(0, -1).join("، ")} و ${names.at(-1)}`
+      : new Intl.ListFormat("en", { type: "conjunction" }).format(names);
+  const sh = locale === "fa" ? solarHijriYear(state.year) : null;
+  const year = sh !== null ? `${displayYear(state.year, locale)} (${formatYear(state.year, locale)} ${words.ce})` : formatYear(state.year, locale);
+
+  let title = words.inYear(list, year);
   let anchor: string | null = null;
-  let reign: { start: number; end: number | null } | null = null;
   if (anchored && state.anchor) {
-    const found = anchored.reigns.find((r) => r.person === state.anchor && r.start !== r.end)!;
-    anchor = anchored.persons.get(found.person)?.name[locale] ?? found.person;
-    reign = wholeOf(found);
+    const reign = anchored.reigns.find((r) => r.person === state.anchor && r.start !== r.end)!;
+    anchor = anchored.persons.get(reign.person)?.name[locale] ?? reign.person;
+    title = words.duringReign(list, anchor, displayRange(wholeOf(reign), locale, words.present));
   }
-  const title = comparisonTitle(names, state.year, locale, anchor && reign ? { name: anchor, ...reign } : null);
-  const year = titleYear(state.year, locale);
 
   const description = lanes
     .map((l) => `${l.country}: ${[l.state, l.ruler ? `${l.ruler}${l.title ? ` (${l.title})` : ""}` : words.noRuler].filter(Boolean).join(locale === "fa" ? "، " : ", ")}`)
@@ -76,7 +109,7 @@ export function describeComparison(state: TimelineState, locale: CalendarLocale)
     title,
     description,
     year: displayYear(state.year, locale),
-    yearSecondary: year.secondary,
+    yearSecondary: sh !== null ? `${formatYear(state.year, locale)} ${words.ce}` : null,
     moreText: lanes.length > MAX_IMAGE_LANES ? words.more(lanes.length - MAX_IMAGE_LANES) : null,
     lanes: lanes.slice(0, MAX_IMAGE_LANES),
     more: Math.max(lanes.length - MAX_IMAGE_LANES, 0),

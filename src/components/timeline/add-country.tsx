@@ -101,26 +101,28 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
 
   return (
     <>
-      {/* The lane counter lives in the dialog, where it decides anything. */}
-      <button
-        type="button"
-        onClick={open}
-        aria-haspopup="dialog"
-        className="flex h-10 items-center gap-2 rounded-[2px] bg-ink ps-3 pe-4 text-[0.8125rem] font-semibold text-paper-2 hover:bg-ink-2"
-      >
-        <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
-          <path d="M8 3v10M3 8h10" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
-        </svg>
-        {t("trigger")}
-      </button>
+      <div className="flex items-center gap-3">
+        <button
+          type="button"
+          onClick={open}
+          aria-haspopup="dialog"
+          className="flex h-10 items-center gap-2 rounded-full bg-ink ps-3 pe-4 text-sm font-medium text-white hover:bg-ink-2"
+        >
+          <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
+            <path d="M8 3v10M3 8h10" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
+          </svg>
+          {t("trigger")}
+        </button>
+        <span className="text-sm text-ink-3">{counter}</span>
+      </div>
 
       <dialog
         ref={dialog}
         aria-labelledby={titleId}
         onClick={(e) => e.target === e.currentTarget && close()}
-        className="m-auto mt-[8vh] w-[min(34rem,calc(100vw-2rem))] max-w-none border border-ink bg-paper-2 p-1 text-ink shadow-float backdrop:bg-ink/40"
+        className="m-auto mt-[8vh] w-[min(34rem,calc(100vw-2rem))] max-w-none rounded-float-lg bg-surface p-0 text-ink shadow-float backdrop:bg-ink/40"
       >
-        <div className="flex max-h-[80vh] flex-col border-[0.75px] border-ink-3">
+        <div className="flex max-h-[80vh] flex-col">
           <header className="flex items-center justify-between gap-3 px-4 pt-4">
             <h2 id={titleId} className="text-base font-semibold">
               {t("title")}
@@ -134,7 +136,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                 onClick={close}
                 aria-label={t("close")}
                 title={t("close")}
-                className="flex size-8 items-center justify-center rounded-full text-ink-2 hover:bg-paper-3 hover:text-ink"
+                className="flex size-8 items-center justify-center rounded-full text-ink-2 hover:bg-fill hover:text-ink"
               >
                 <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
                   <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
@@ -174,7 +176,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                 else return;
                 e.preventDefault();
               }}
-              className="h-11 w-full rounded-[2px] border border-edge bg-paper px-3 text-base placeholder:text-ink-3"
+              className="h-11 w-full rounded-lg border border-edge bg-surface px-3 text-base placeholder:text-ink-3"
             />
             <p className="mt-1.5 text-2xs text-ink-3">{t("hint")}</p>
           </div>
@@ -205,24 +207,24 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                       input.current?.focus();
                     }}
                     onPointerMove={() => setActive(i)}
-                    className={`flex min-h-12 cursor-pointer items-center gap-3 px-2 py-1.5 ${
-                      i === current ? "bg-paper-3 outline-[1.5px] -outline-offset-[1.5px] outline-ink" : ""
+                    className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 ${
+                      i === current ? "bg-fill outline-2 -outline-offset-2 outline-ink" : ""
                     } ${blocked ? "cursor-not-allowed" : ""}`}
                   >
                     {flag ? (
-                      <FlagImage flag={flag} withheld={false} alt="" width={64} className="h-[21px] w-[31px]" />
+                      <FlagImage flag={flag} withheld={false} alt="" width={64} className="h-5 w-7" />
                     ) : (
-                      <span aria-hidden="true" className="h-[21px] w-[31px] shrink-0 border-[0.75px] border-ink bg-lane-wash" />
+                      <span aria-hidden="true" className="h-5 w-7 shrink-0 rounded-[2px] bg-lane-soft" />
                     )}
                     <span className="min-w-0 flex-1">
-                      <span className="type-display block truncate text-[1.0625rem] leading-tight fa:text-lg">{nameOf(id)}</span>
+                      <span className="block truncate text-sm font-semibold">{nameOf(id)}</span>
                       <span className="block truncate text-xs text-ink-2">
                         <span aria-hidden="true" className="inline-block rtl:-scale-x-100">→</span> {preview(country)}
                       </span>
                     </span>
                     <span
-                      className={`flex h-7 shrink-0 items-center gap-1 rounded-[2px] px-2.5 text-xs font-medium ${
-                        added ? "bg-ink text-paper-2" : blocked ? "text-ink-3" : "border border-edge text-ink"
+                      className={`flex h-7 shrink-0 items-center gap-1 rounded-full px-2.5 text-xs font-medium ${
+                        added ? "bg-ink text-white" : blocked ? "text-ink-3" : "border border-edge text-ink"
                       }`}
                     >
                       {added ? t("added") : blocked ? t("limit") : t("add")}
@@ -234,7 +236,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
             {results.length === 0 && <p className="px-2 py-6 text-center text-sm text-ink-2">{t("none", { query })}</p>}
 
             {query.trim() === "" && (
-              <div className="mt-2 space-y-3 border-t border-rule px-2 pt-3">
+              <div className="mt-2 space-y-3 border-t border-hairline px-2 pt-3">
                 {suggestions.length > 0 && compareWith && (
                   <section>
                     <h3 className="text-2xs font-medium tracking-wide text-ink-3 uppercase">
@@ -247,7 +249,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                           type="button"
                           aria-disabled={full}
                           onClick={() => toggle(id)}
-                          className="flex h-8 items-center gap-1 rounded-[2px] border border-edge px-3 text-sm font-medium hover:bg-paper-3 aria-disabled:cursor-not-allowed aria-disabled:text-ink-3"
+                          className="flex h-8 items-center gap-1 rounded-full border border-edge px-3 text-sm font-medium hover:bg-fill aria-disabled:cursor-not-allowed aria-disabled:text-ink-3"
                         >
                           <span aria-hidden="true">+</span> {nameOf(id)}
                         </button>
@@ -268,7 +270,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                             onPreset(ids);
                             close();
                           }}
-                          className="rounded-[2px] border border-edge px-3 py-2 text-start hover:bg-paper-3"
+                          className="rounded-lg border border-edge px-3 py-2 text-start hover:bg-fill"
                         >
                           <span className="block text-sm font-semibold">{preset.name[locale]}</span>
                           <span className="block truncate text-xs text-ink-2">{ids.map(nameOf).join(locale === "fa" ? "، " : ", ")}</span>
