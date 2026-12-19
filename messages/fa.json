@@ -9,15 +9,20 @@
     "primaryNav": "اصلی",
     "search": "جست‌وجوی کشور",
     "view": "نما",
-    "viewInfographic": "اینفوگرافیک",
+    "viewInfographic": "نمودار",
     "viewMap": "نقشه",
     "soon": "به‌زودی",
+    "soonShort": "به‌زودی",
     "github": "Synchronic در گیت‌هاب (در زبانهٔ تازه باز می‌شود)"
   },
   "home": {
     "tagline": "تاریخ جهان، کنار هم",
-    "intro": "چه کسی، کجا و هم‌زمان حکومت می‌کرد. کشورها را اضافه کنید، لغزنده را بکشید یا سالی را بنویسید و برای مقایسه بر مبنای دورهٔ یک فرمانروا، او را انتخاب کنید.",
+    "intro": "چه کسی، کجا و هم‌زمان حکومت می‌کرد. سال را جابه‌جا کنید، کشوری بیفزایید یا فرمانروایی را برگزینید تا مقایسه بر مبنای سال‌های فرمانروایی او باشد.",
     "timeline": "خط زمان"
+  },
+  "title": {
+    "during": "در دوران",
+    "office": "{title} {country}"
   },
   "calendar": {
     "ce": "م",
@@ -76,7 +81,6 @@
   "card": {
     "headOfStateIn": "رئیس کشور در {year}",
     "headsOfState": "رؤسای کشور",
-    "rulersSummary": "{count, number} نفر — از {first} تا {last}",
     "system": "نظام حکومتی",
     "capital": "پایتخت",
     "occupation": "اشغال",
@@ -96,7 +100,15 @@
     "noHeadOfState": "بدون رئیس کشور رسمی",
     "otherIn": "{title} در {year}",
     "both": "رؤسای کشور و دولت",
-    "bothIn": "رئیس کشور و دولت در {year}"
+    "bothIn": "رئیس کشور و دولت در {year}",
+    "pastIn": "دولتی پیش از {year}",
+    "laterIn": "دولتی پس از {year}",
+    "people": "{people, number} نفر",
+    "peopleTerms": "{people, number} نفر، {terms, number} دوره",
+    "oneYear": "در یک سال آغاز شد و پایان یافت.",
+    "onRecordFrom": "رؤسای دولت از {year} ثبت شده‌اند.",
+    "holders": "دارندگان مناصب",
+    "close": "بستن"
   },
   "add": {
     "trigger": "افزودن کشور",

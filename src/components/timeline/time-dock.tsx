@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useTranslations } from "next-intl";
 import { Segmented } from "@/components/segmented";
 import { displayYear, formatNumber, formatYear, formatYearRange, headlineYear, hijriEquivalents, tickPositions, type CalendarLocale } from "@/lib/calendar";
@@ -23,10 +23,13 @@ type Props = {
   /** Move by the current step: direction ±1, `times` steps. */
   onMove: (direction: 1 | -1, times?: number) => void;
   onStep: (step: Step) => void;
-  onClearAnchor: () => void;
 };
 
-export function TimeDock({ year, range, step, locale, anchor, view, context, onYear, onMove, onStep, onClearAnchor }: Props) {
+/**
+ * The time dock, printed like a map's scale bar under the plate: the year large, its other
+ * calendars beside it, the steps, and the all-time track. It floats over the foot of the page.
+ */
+export function TimeDock({ year, range, step, locale, anchor, view, context, onYear, onMove, onStep }: Props) {
   const t = useTranslations();
   const dock = useRef<HTMLElement>(null);
   // While the dock floats over the page, keyboard focus and in-page jumps scroll clear of it (WCAG 2.4.11).
@@ -80,65 +83,38 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
   return (
     <section
       ref={dock}
+      data-time-dock
       aria-label={t("dock.label")}
-      className="sticky bottom-4 z-20 mt-6 [@media(max-height:32rem)]:static rounded-float-lg border border-hairline bg-surface p-3 shadow-float sm:p-4"
+      className="sticky bottom-0 z-40 mt-4 border-t border-ink bg-paper [background-image:var(--grain)] pt-2.5 pb-3 before:pointer-events-none before:absolute before:inset-x-0 before:top-[2px] before:border-t-[0.75px] before:border-ink-3 sm:pt-3 sm:pb-3.5 lg:grid lg:grid-cols-[19.5rem_minmax(0,1fr)] lg:items-start lg:gap-x-7 [@media(max-height:32rem)]:static"
     >
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-        <div className="flex items-center gap-x-4 max-sm:w-full max-sm:justify-between">
-          <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <span className="flex items-baseline gap-2">
-              <YearField
-                range={range}
-                locale={locale}
-                headline={headline}
-                label={t(solar ? "dock.yearFieldSh" : "dock.yearField")}
-                onYear={onYear}
-              />
-              <span className="year text-lg font-semibold">{t(solar ? "calendar.sh" : `calendar.${era}`)}</span>
-            </span>
-            {hijri && (
-              <span className="year flex gap-x-3 text-sm text-ink-3">
-                <span>
-                  {solar ? `${formatYear(year, locale)} ${t("calendar.ce")}` : `${formatYearRange(hijri.sh, locale)} ${t("calendar.sh")}`}
-                </span>
-                <span aria-hidden="true">·</span>
-                <span>
-                  {formatYearRange(hijri.ah, locale)} {t("calendar.ah")}
-                </span>
+      <div className="flex items-center gap-3.5">
+        <YearField range={range} locale={locale} headline={headline} label={t(solar ? "dock.yearFieldSh" : "dock.yearField")} onYear={onYear} />
+        {/* The year in its other calendars, the one shown large first. */}
+        <div className="year text-[0.78125rem] leading-[1.45] whitespace-nowrap text-ink-2">
+          <span className="block font-semibold text-ink">{t(solar ? "calendar.sh" : `calendar.${era}`)}</span>
+          {hijri && (
+            <>
+              <span className="block">
+                {solar ? `${formatYear(year, locale)} ${t("calendar.ce")}` : `${formatYearRange(hijri.sh, locale)} ${t("calendar.sh")}`}
               </span>
-            )}
-          </div>
-
-          {/* Time runs left → right in both languages, so back is always on the left. */}
-          <span dir="ltr" className="flex shrink-0 gap-1">
-            <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= range.from} />
-            <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= range.to} />
-          </span>
+              <span className="block">
+                {formatYearRange(hijri.ah, locale)} {t("calendar.ah")}
+              </span>
+            </>
+          )}
         </div>
 
-        {anchor && (
-          <span className="flex h-8 items-center gap-1 rounded-full border border-anchor bg-anchor-soft ps-3 pe-1 text-sm">
-            <span className="size-2 shrink-0 rounded-full bg-anchor" aria-hidden="true" />
-            <span className="font-medium">{t("dock.anchored", { name: anchor.name })}</span>
-            <span className="year text-ink-2">
-              · {yr(anchor.term.start)}–{yr(anchor.term.end)}
-            </span>
-            <button
-              type="button"
-              onClick={onClearAnchor}
-              aria-label={t("dock.removeAnchor")}
-              title={t("dock.removeAnchor")}
-              className="flex size-6 items-center justify-center rounded-full text-ink-2 hover:bg-surface hover:text-ink"
-            >
-              <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
-                <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
-              </svg>
-            </button>
-          </span>
-        )}
+        {/* Time runs left → right in both languages, so back is always on the left. */}
+        <span dir="ltr" className="ms-auto flex shrink-0 gap-1.5">
+          <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= range.from} />
+          <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= range.to} />
+        </span>
+      </div>
 
-        <div className="ms-auto flex flex-wrap items-center gap-2">
+      <div className="mt-2 min-w-0 lg:mt-0">
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
           <Segmented
+            variant="tabs"
             legend={t("dock.step")}
             value={step}
             onChange={onStep}
@@ -147,21 +123,29 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
               label: t(`dock.step${s[0].toUpperCase()}${s.slice(1)}` as "dock.stepYear"),
             }))}
           />
+          {anchor && (
+            <p className="text-[0.78125rem] text-ink-2 max-sm:hidden">
+              <span>{t("dock.anchored", { name: anchor.name })}</span>{" "}
+              <span className="year whitespace-nowrap">
+                {yr(anchor.term.start)}–{yr(anchor.term.end)}
+              </span>
+            </p>
+          )}
         </div>
-      </div>
 
-      <YearSlider
-        year={year}
-        range={range}
-        locale={locale}
-        anchor={anchor?.term ?? null}
-        view={view}
-        context={context}
-        label={t("dock.slider")}
-        valueText={valueText}
-        onYear={onYear}
-        onMove={onMove}
-      />
+        <YearSlider
+          year={year}
+          range={range}
+          locale={locale}
+          anchor={anchor?.term ?? null}
+          view={view}
+          context={context}
+          label={t("dock.slider")}
+          valueText={valueText}
+          onYear={onYear}
+          onMove={onMove}
+        />
+      </div>
     </section>
   );
 }
@@ -185,9 +169,9 @@ function StepButton({
       // aria-disabled keeps focus on the button when the range end is reached.
       aria-disabled={disabled}
       onClick={() => !disabled && onMove(direction)}
-      className="flex size-10 items-center justify-center rounded-full border border-edge text-ink hover:bg-fill aria-disabled:cursor-not-allowed aria-disabled:text-edge aria-disabled:hover:bg-transparent"
+      className="flex size-10 items-center justify-center rounded-full border border-ink text-ink hover:bg-paper-3 aria-disabled:cursor-not-allowed aria-disabled:border-edge aria-disabled:text-edge aria-disabled:hover:bg-transparent sm:size-9"
     >
-      <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
+      <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
         <path
           d={direction === 1 ? "M6 3l5 5-5 5" : "M10 3L5 8l5 5"}
           fill="none"
@@ -238,7 +222,8 @@ function YearField({
         if (e.key === "Enter") commit();
         if (e.key === "Escape") setDraft(null);
       }}
-      className="year h-10 w-[5.5ch] box-content rounded-lg border border-edge bg-surface px-2 text-center text-2xl font-semibold"
+      // The year printed large; it reads as type, and a rule under it shows it can be typed into.
+      className="type-display h-[3.25rem] w-[4.1ch] box-content border-b border-dotted border-transparent bg-transparent px-0.5 text-[2.625rem] leading-none tracking-[-0.01em] [font-variant-numeric:oldstyle-nums_tabular-nums] hover:border-edge focus:border-ink focus:outline-offset-4 sm:text-[3.125rem] fa:w-[3.2ch] fa:font-fa fa:text-[2.5rem] fa:font-semibold fa:tracking-normal fa:[font-variant-numeric:proportional-nums] fa:sm:text-5xl"
     />
   );
 }
@@ -277,10 +262,11 @@ function YearSlider({
   };
 
   const decades = tickPositions({ from: range.from, to: range.to - 1 }, 10, locale);
+  const firstDecade = Math.ceil(range.from / 10) * 10;
 
   return (
     // The track is physical left → right in both languages (L-7).
-    <div dir="ltr" className="mt-3 px-3">
+    <div dir="ltr" className="mt-1.5">
       {context && context.eras.length > 0 && (
         <ContextStrip context={context} range={range} year={year} locale={locale} onJump={onYear} />
       )}
@@ -298,27 +284,31 @@ function YearSlider({
           if (e.currentTarget.hasPointerCapture(e.pointerId)) onYear(yearAt(e.clientX));
         }}
       >
-        <div className="absolute inset-x-0 top-3 h-1 rounded-full bg-hairline" />
-        {anchor && (
+        {anchor && <div style={scale.box(anchor)} className="anchor-band absolute top-1 h-[1.125rem]" />}
+        {/* The rail: a scale bar of alternating decades. */}
+        <div className="absolute inset-x-0 top-[0.5625rem] h-[7px] overflow-hidden border-[0.75px] border-ink bg-paper-2">
           <div
-            style={scale.box(anchor)}
-            className="absolute top-1.5 h-4 rounded-sm border-x-2 border-anchor bg-anchor-soft"
+            style={{ insetInlineStart: `${scale.pct(firstDecade)}%`, "--cell": `${(10 / (range.to + 1 - firstDecade)) * 100}%` } as CSSProperties}
+            className="absolute inset-y-0 right-0 bg-[repeating-linear-gradient(90deg,var(--color-ink)_0_var(--cell),transparent_var(--cell)_calc(var(--cell)*2))]"
           />
-        )}
+        </div>
         {view && (
           <div
             style={scale.box({ start: view.from, end: view.to + 1 })}
-            className="pointer-events-none absolute top-0.5 h-6 rounded-md border-2 border-ink"
+            className="pointer-events-none absolute top-0.5 h-[1.375rem] border-[1.5px] border-ink"
           />
         )}
-        {decades.map(({ pos, value }) => (
-          <div key={pos} style={{ insetInlineStart: `${scale.pct(pos)}%` }} className="absolute top-2">
-            <div className={`w-px bg-edge ${value % 50 === 0 ? "h-3" : "h-2"}`} />
-            {value % 50 === 0 && (
-              <span className="year absolute top-4 -translate-x-1/2 text-2xs text-ink-3">{formatNumber(Math.abs(value), locale)}</span>
-            )}
-          </div>
-        ))}
+        {decades.map(({ pos, value }) =>
+          value % 50 === 0 ? (
+            <span
+              key={pos}
+              style={{ insetInlineStart: `${scale.pct(pos)}%` }}
+              className="year absolute top-[1.375rem] -translate-x-1/2 text-[0.71875rem] text-ink-3 fa:text-xs"
+            >
+              {formatNumber(Math.abs(value), locale)}
+            </span>
+          ) : null,
+        )}
         <div
           ref={handle}
           role="slider"
@@ -342,8 +332,15 @@ function YearSlider({
             else return;
             e.preventDefault();
           }}
-          className="absolute top-0.5 size-6 -translate-x-1/2 rounded-full border-2 border-surface bg-ink shadow-float"
-        />
+          // A vermilion pointer: a 24 px target around a 2 px line and its head.
+          className="group absolute top-0 h-7 w-6 -translate-x-1/2 focus-visible:outline-offset-1"
+        >
+          <span aria-hidden="true" className="absolute top-[3px] left-1/2 h-6 w-0.5 -translate-x-1/2 bg-vermilion" />
+          <span
+            aria-hidden="true"
+            className="absolute top-0 left-1/2 -translate-x-1/2 border-x-[6px] border-t-[7px] border-x-transparent border-t-vermilion"
+          />
+        </div>
       </div>
       {view && <DetailTrack view={view} range={range} year={year} locale={locale} anchor={anchor} onYear={onYear} />}
     </div>

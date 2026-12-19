@@ -3,7 +3,8 @@
 import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent as ReactPointerEvent } from "react";
 import { useTranslations } from "next-intl";
 import { Segmented } from "@/components/segmented";
-import type { CalendarLocale } from "@/lib/calendar";
+import { displayRange, gregorianRange, type CalendarLocale } from "@/lib/calendar";
+import { COMPARISON_WORDS, comparisonTitle, countryList, titleYear } from "@/lib/comparison";
 import type { CountryFile, Presets, WorldPeriod } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { followYear, panWindow, RANGE, stepYear, zoomWindow, type Range, type Step } from "@/lib/time";
@@ -117,6 +118,19 @@ export function Timeline({
       }
     : null;
   const anchorName = anchor && anchorLane ? (anchorLane.persons.get(anchor.person)?.name[locale] ?? anchor.person) : null;
+
+  // The comparison names itself, as a shared link does (NF-6): "Iran, Russia, United Kingdom, and Turkey in 1919".
+  const titleNames = laneOrder.map((id) => countries.get(id)?.name[locale] ?? id);
+  const shownYear = titleYear(year, locale);
+  const documentTitle =
+    titleNames.length > 0 ? comparisonTitle(titleNames, year, locale, anchor && anchorName ? { name: anchorName, start: anchor.start, end: anchor.end } : null) : null;
+  useEffect(() => {
+    document.title = documentTitle ? `${documentTitle} — Synchronic` : t("meta.title");
+  }, [documentTitle, t]);
+  const anchorCountry = anchorLane?.file.country;
+  const anchorYears = anchor
+    ? [displayRange(anchor, locale, t("lane.present")), gregorianRange(anchor, locale, t("lane.present"))]
+    : null;
 
   // A year outside the zoomed window pulls the window along with it.
   const setYear = (next: number) => setTimelineState({ year: next, ...(zoom ? { view: followYear(zoom, next) } : {}) });
@@ -312,114 +326,179 @@ export function Timeline({
     return () => clearTimeout(timer);
   }, [message]);
 
+  // Long lists of countries step the heading down, so it stays a title rather than a paragraph.
+  const titleSize =
+    titleNames.length <= 4
+      ? "text-[1.875rem] sm:text-[2.5rem] fa:text-[2rem] fa:sm:text-[2.875rem]"
+      : titleNames.length <= 6
+        ? "text-[1.625rem] sm:text-[2.125rem] fa:text-[1.75rem] fa:sm:text-[2.375rem]"
+        : "text-[1.375rem] sm:text-[1.75rem] fa:text-[1.5rem] fa:sm:text-[2rem]";
+
   return (
     <div>
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-        <AddCountry
-          countries={countries}
-          urls={urls}
-          lanes={validIds}
-          max={maxLanes}
-          year={year}
-          locale={locale}
-          presets={presets}
-          compareWith={laneOrder[0] ?? null}
-          onToggle={toggleLane}
-          onPreset={applyPreset}
-        />
+      <div className="grid gap-x-8 gap-y-3.5 pt-[1.125rem] pb-3.5 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+        <div className="min-w-0">
+          <h1 className={`type-display leading-[1.04] tracking-[-0.012em] text-balance fa:leading-[1.2] fa:tracking-normal ${titleSize}`}>
+            {titleNames.length > 0 ? (
+              <>
+                {countryList(titleNames, locale)} {COMPARISON_WORDS[locale].in}{" "}
+                <span className="whitespace-nowrap [font-variant-numeric:oldstyle-nums] fa:font-fa fa:font-semibold">{shownYear.primary}</span>
+              </>
+            ) : (
+              t("home.tagline")
+            )}
+          </h1>
+          {/* The intro keeps two lines' room: Vazirmatn wraps it where the fallback face does not, which moved the plate (CLS). */}
+          <p
+            className={`mt-2 max-w-[46rem] text-sm leading-relaxed text-pretty text-ink-2 ${anchor && anchorName ? "" : "min-h-[2lh]"}`}
+          >
+            {anchor && anchorName && anchorCountry && anchorYears ? (
+              <>
+                {/* One sentence in running text, so it reads as one, not only looks like one. */}
+                {t("title.during")}{" "}
+                <span className="type-name px-0.5 text-[0.9375rem] text-ink fa:text-[1.0625rem]">{anchorName}</span>{" "}
+                <span>
+                  {t("title.office", {
+                    title: anchor.title[locale],
+                    country: anchorCountry.name[locale],
+                    article: anchorCountry.id === "uk" || anchorCountry.id === "us" ? "the" : "none",
+                  })}
+                  {locale === "fa" ? "، " : ", "}
+                  <span className="year whitespace-nowrap">{anchorYears[0]}</span>
+                  {anchorYears[1] && <span className="year whitespace-nowrap text-ink-3"> · {anchorYears[1]} {t("lane.ceShort")}</span>}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setTimelineState({ anchor: null })}
+                  aria-label={t("dock.removeAnchor")}
+                  title={t("dock.removeAnchor")}
+                  className="ms-2 inline-flex size-6 items-center justify-center rounded-full border border-edge align-middle text-ink-2 hover:border-ink hover:text-ink"
+                >
+                  <svg viewBox="0 0 16 16" className="size-3" aria-hidden="true">
+                    <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                  </svg>
+                </button>
+              </>
+            ) : (
+              // The way in for a first visit, where the hero text used to be.
+              t("home.intro")
+            )}
+          </p>
+        </div>
 
-        <div className="flex flex-wrap items-center gap-3">
-        <ZoomControls view={view} zoomed={zoom !== null} year={year} locale={locale} anchor={anchor} onView={setView} />
-        {/* Always rendered, so anchoring a ruler does not shift the lanes. */}
-        <Segmented<Mode>
-          legend={t("lane.compare")}
-          value={anchor ? mode : "year"}
-          onChange={setMode}
-          options={[
-            { value: "year", label: t("lane.singleYear") },
-            { value: "reign", label: t("lane.wholeReign"), disabled: !anchor },
-          ]}
-        />
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5 lg:justify-end">
+          <AddCountry
+            countries={countries}
+            urls={urls}
+            lanes={validIds}
+            max={maxLanes}
+            year={year}
+            locale={locale}
+            presets={presets}
+            compareWith={laneOrder[0] ?? null}
+            onToggle={toggleLane}
+            onPreset={applyPreset}
+          />
+          <ZoomControls view={view} zoomed={zoom !== null} year={year} locale={locale} anchor={anchor} onView={setView} />
+          {/* Always rendered, so anchoring a ruler does not shift the lanes. */}
+          <Segmented<Mode>
+            legend={t("lane.compare")}
+            value={anchor ? mode : "year"}
+            onChange={setMode}
+            options={[
+              { value: "year", label: t("lane.singleYear") },
+              { value: "reign", label: t("lane.wholeReign"), disabled: !anchor },
+            ]}
+          />
         </div>
       </div>
 
-      <div
-        ref={lanesRef}
-        aria-describedby={zoomHintId}
-        className="divide-y divide-hairline rounded-float-lg bg-surface shadow-float"
-      >
-        <WorldRow periods={world} year={year} range={view} locale={locale} anchor={anchor} />
-        {laneOrder.length === 0 && <p className="p-6 text-center text-ink-2">{t("lane.empty")}</p>}
-        {laneOrder.map((id, index) => {
-          const model = models.get(id);
-          if (model)
-            return (
-              <Lane
-                key={id}
-                handle={
-                  <LaneHandle
-                    id={id}
-                    country={model.file.country.name[locale]}
-                    position={index + 1}
-                    total={laneOrder.length}
-                    pinned={index < pinned}
-                    onMove={(stepBy) => commitOrder(id, moveBy(laneOrder, id, stepBy, pinned))}
-                    onDragStart={(e) => startDrag(id, e)}
-                    hintId={reorderHintId}
+      <section id={`timeline-${locale}`} aria-labelledby={`timeline-heading-${locale}`} className="scroll-mt-4">
+        <h2 id={`timeline-heading-${locale}`} className="sr-only">
+          {t("home.timeline")}
+        </h2>
+        {/* The plate: a double rule around the axis, the world and the lanes. */}
+        <div className="plate">
+          <div ref={lanesRef} aria-describedby={zoomHintId} className="plate-in overflow-x-clip">
+            {laneOrder.length > 0 && <TimeAxis view={view} year={year} locale={locale} />}
+            <WorldRow periods={world} year={year} range={view} locale={locale} anchor={anchor} />
+            {laneOrder.length === 0 && <p className="border-t border-rule p-6 text-center text-ink-2">{t("lane.empty")}</p>}
+            {laneOrder.map((id, index) => {
+              const model = models.get(id);
+              if (model)
+                return (
+                  <Lane
+                    key={id}
+                    handle={
+                      <LaneHandle
+                        id={id}
+                        country={model.file.country.name[locale]}
+                        position={index + 1}
+                        total={laneOrder.length}
+                        pinned={index < pinned}
+                        onMove={(stepBy) => commitOrder(id, moveBy(laneOrder, id, stepBy, pinned))}
+                        onDragStart={(e) => startDrag(id, e)}
+                        hintId={reorderHintId}
+                      />
+                    }
+                    dragging={drag?.id === id}
+                    dropEdge={dropEdgeFor(index)}
+                    model={model}
+                    year={year}
+                    range={view}
+                    locale={locale}
+                    anchor={anchor}
+                    mode={anchor ? mode : "year"}
+                    withheld={withheld}
+                    onAnchor={(person) => setTimelineState({ anchor: person })}
+                    onRemove={() => toggleLane(id)}
                   />
-                }
-                dragging={drag?.id === id}
-                dropEdge={dropEdgeFor(index)}
-                model={model}
-                year={year}
-                range={view}
-                locale={locale}
-                anchor={anchor}
-                mode={anchor ? mode : "year"}
-                withheld={withheld}
-                onAnchor={(person) => setTimelineState({ anchor: person })}
-                onRemove={() => toggleLane(id)}
-              />
-            );
-          const country = countries.get(id)!.name[locale];
-          return (
-            <section
-              key={id}
-              data-lane-id={id}
-              aria-labelledby={`${uid}-lane-${id}`}
-              aria-busy={!failed.includes(id)}
-              className="p-4"
-            >
-              <h3 id={`${uid}-lane-${id}`} className="text-sm font-semibold">
-                {country}
-              </h3>
-              {failed.includes(id) ? (
-                <p className="mt-2 flex items-center gap-3 text-sm text-ink-2">
-                  {t("lane.loadFailed")}
-                  <button
-                    type="button"
-                    onClick={() => retry(id)}
-                    className="h-8 rounded-full border border-edge px-3 text-sm font-medium text-ink hover:bg-fill"
-                  >
-                    {t("lane.retry")}
-                  </button>
-                </p>
-              ) : (
-                <>
-                  <span className="sr-only">{t("lane.loading")}</span>
-                  <div aria-hidden="true" className="mt-2 h-8 rounded-md bg-fill" />
-                  <div aria-hidden="true" className="mt-1 h-7 rounded bg-fill" />
-                </>
-              )}
-            </section>
-          );
-        })}
-        {laneOrder.length > 0 && <TimeAxis view={view} locale={locale} />}
-      </div>
+                );
+              const country = countries.get(id)!.name[locale];
+              return (
+                <section
+                  key={id}
+                  data-lane-id={id}
+                  data-country={id}
+                  aria-labelledby={`${uid}-lane-${id}`}
+                  aria-busy={!failed.includes(id)}
+                  className="plate-row"
+                >
+                  <div className="cell-m px-[1.125rem] pt-3 pb-1 lg:pe-0 lg:pb-3">
+                    <h3 id={`${uid}-lane-${id}`} className="type-display text-[1.3125rem] leading-[1.05]">
+                      {country}
+                    </h3>
+                  </div>
+                  <div className="cell-t px-[1.125rem] pt-3 pb-3 lg:px-0">
+                    {failed.includes(id) ? (
+                      <p className="flex items-center gap-3 text-sm text-ink-2">
+                        {t("lane.loadFailed")}
+                        <button
+                          type="button"
+                          onClick={() => retry(id)}
+                          className="h-8 rounded-[2px] border border-edge px-3 text-sm font-medium text-ink hover:border-ink"
+                        >
+                          {t("lane.retry")}
+                        </button>
+                      </p>
+                    ) : (
+                      <>
+                        <span className="sr-only">{t("lane.loading")}</span>
+                        <div aria-hidden="true" className="h-[1.625rem] border-y border-rule bg-paper-3" />
+                        <div aria-hidden="true" className="mt-1.5 h-6 bg-paper-3" />
+                      </>
+                    )}
+                  </div>
+                </section>
+              );
+            })}
+          </div>
+        </div>
 
-      <p id={zoomHintId} className="mt-2 hidden text-2xs text-ink-3 sm:block">
-        {t("zoom.hint")}
-      </p>
+        <p id={zoomHintId} className="mt-2 hidden text-2xs text-ink-3 sm:block">
+          {t("zoom.hint")}
+        </p>
+      </section>
 
       <TimeDock
         view={zoom}
@@ -432,7 +511,6 @@ export function Timeline({
         onYear={setYear}
         onMove={move}
         onStep={setStep}
-        onClearAnchor={() => setTimelineState({ anchor: null })}
       />
 
       <p aria-live="polite" className="sr-only">

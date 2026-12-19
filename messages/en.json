@@ -9,15 +9,20 @@
     "primaryNav": "Primary",
     "search": "Search countries",
     "view": "View",
-    "viewInfographic": "Infographic",
+    "viewInfographic": "Chart",
     "viewMap": "Map",
     "soon": "Coming soon",
+    "soonShort": "soon",
     "github": "Synchronic on GitHub (opens in a new tab)"
   },
   "home": {
     "tagline": "World history, side by side",
-    "intro": "Who ruled where, at the same moment. Add countries, drag the slider or type a year, and select a ruler to anchor the comparison to their reign.",
+    "intro": "Who ruled where, at the same moment. Move the year, add a country, or select a ruler to compare by the years of their reign.",
     "timeline": "Timeline"
+  },
+  "title": {
+    "during": "During the reign of",
+    "office": "{title} of {article, select, the {the } other {}}{country}"
   },
   "calendar": {
     "ce": "CE",
@@ -76,7 +81,6 @@
   "card": {
     "headOfStateIn": "Head of state in {year}",
     "headsOfState": "Heads of state",
-    "rulersSummary": "{count, number} — from {first} to {last}",
     "system": "System of government",
     "capital": "Capital",
     "occupation": "Occupation",
@@ -96,7 +100,15 @@
     "noHeadOfState": "No formal head of state",
     "otherIn": "{title} in {year}",
     "both": "Heads of state and government",
-    "bothIn": "Head of state and government in {year}"
+    "bothIn": "Head of state and government in {year}",
+    "pastIn": "a past state in {year}",
+    "laterIn": "a later state, after {year}",
+    "people": "{people, plural, one {# person} other {# people}}",
+    "peopleTerms": "{people, plural, one {# person} other {# people}} · {terms, plural, one {# term} other {# terms}}",
+    "oneYear": "began and ended within one year.",
+    "onRecordFrom": "Heads of government on record from {year}.",
+    "holders": "Office holders",
+    "close": "Close"
   },
   "add": {
     "trigger": "Add country",
@@ -114,7 +126,7 @@
     "presets": "Preset sets"
   },
   "world": {
-    "label": "World",
+    "label": "The world",
     "periods": "World periods",
     "none": "No world war or era marked",
     "war": "war",

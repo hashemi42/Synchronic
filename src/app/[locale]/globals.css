@@ -1,101 +1,283 @@
 @import "tailwindcss";
 
+/* fa:… applies a utility on Persian pages only (sizes differ between Caslon and Markazi). */
+@custom-variant fa (&:where(:lang(fa)));
+
 /*
- * Design tokens (PRD §9). The interface is neutral; colour appears only in data.
- * Neutrals, type and radii are the values written in the PRD. The per-country
- * hue angles and the OKLCH lightness/chroma steps are derived from the PRD's
- * contrast targets — replace them with the v4 "Colour & accessibility tokens"
- * artboard values when those are exported.
+ * Design tokens, stage A "Chart of Reigns": the app as a printed chronology plate. Paper, ink,
+ * engraved rules and flat ink washes; vermilion marks the year. Colour in the plate comes from the
+ * lanes' inks; the interface itself stays paper and ink.
  */
 @theme {
-  /* Neutrals */
-  --color-ink: #0a0a0a;
-  --color-ink-2: #3f3f3f;
-  --color-ink-3: #5e5e5e; /* minimum for text */
-  --color-edge: #8a8a8a; /* control boundaries, ≥ 3:1 */
-  --color-hairline: #ececec;
-  --color-fill: #f5f5f5;
-  --color-canvas: #f5f5f4;
-  --color-surface: #ffffff;
+  /* Paper and ink */
+  --color-paper: oklch(0.963 0.014 84); /* #f7f2e8 */
+  --color-paper-2: oklch(0.982 0.009 86); /* #fcf9f2, the plate */
+  --color-paper-3: oklch(0.935 0.018 80); /* #f0e8dc */
+  --color-ink: oklch(0.25 0.022 55); /* #2a1f18 */
+  --color-ink-2: oklch(0.38 0.02 58); /* #4b4038 */
+  --color-ink-3: oklch(0.49 0.02 62); /* #695e55, the minimum for text: 5.2:1 on paper-3 */
+  --color-edge: oklch(0.6 0.02 65); /* control boundaries, 3.5:1 on paper */
+  --color-rule: oklch(0.78 0.025 72); /* engraved rules, never a control's only edge */
+  --color-rule-2: oklch(0.87 0.02 76);
+  --color-vermilion: oklch(0.55 0.175 34); /* the year and the cursor; paper text on it is 5:1 */
+  --color-vermilion-ink: oklch(0.46 0.16 32);
 
-  /* The one accent: anchor teal, always paired with a text label */
-  --color-anchor: #0f766e;
-  --color-anchor-soft: #e6f4f2;
+  /* The names earlier components use, mapped onto the plate. */
+  --color-canvas: oklch(0.963 0.014 84);
+  --color-surface: oklch(0.982 0.009 86);
+  --color-fill: oklch(0.935 0.018 80);
+  --color-hairline: oklch(0.87 0.02 76);
+  --color-anchor: oklch(0.38 0.02 58);
+  --color-anchor-soft: oklch(0.935 0.018 80);
 
-  /* Type */
-  --font-sans: var(--font-inter), var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif;
-  --font-fa: var(--font-vazirmatn), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), var(--font-vazirmatn), ui-monospace, monospace;
+  /* Type. Latin: Caslon for display, names and years, Franklin for the interface. Persian: Markazi
+     Text for display and names, Vazirmatn for the interface and every digit. */
+  --font-sans: var(--font-franklin), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-caslon-text), Georgia, serif;
+  --font-display: var(--font-caslon-display), var(--font-caslon-text), Georgia, serif;
+  --font-fa: var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif;
+  --font-fa-display: var(--font-markazi), var(--font-vazirmatn), serif;
   --text-2xs: 0.6875rem; /* 11 px — the minimum text size */
   --text-2xs--line-height: 1rem;
 
-  /* Floating surfaces */
-  --radius-float: 0.875rem; /* 14 px */
-  --radius-float-lg: 1rem; /* 16 px */
-  --shadow-float: 0 1px 2px rgb(10 10 10 / 0.04), 0 4px 12px rgb(10 10 10 / 0.06), 0 16px 32px rgb(10 10 10 / 0.06);
+  /* Floating surfaces: printed notes, square, with a soft drop under the paper. */
+  --radius-float: 2px;
+  --radius-float-lg: 2px;
+  --shadow-float: 0 1px 0 oklch(0.78 0.025 72), 0 22px 44px -14px oklch(0.25 0.02 55 / 0.38);
 }
 
 /*
- * Lane colours resolve from --hue at the element that uses them, so they are
- * declared `inline`: a :root-level variable would freeze --hue at its default.
- * Deep shades carry white text (about 5:1, 8:1 and 12:1); soft and hover tints
- * carry dark text.
+ * Lane inks. Each country sets its ink as three numbers (src/lib/lane-colors.ts keeps the same
+ * values); the wash, the mid tone and the hatch are derived here. Deep and mid inks carry paper
+ * text, light inks carry ink text: 4.5:1 or more everywhere (a unit test checks it).
  */
+[data-country] {
+  --lane-ink: oklch(var(--lane-l) var(--lane-c) var(--lane-h));
+  --lane-mid: oklch(min(calc(var(--lane-l) + 0.14), 0.8) calc(var(--lane-c) * 0.8) var(--lane-h));
+  --lane-wash: oklch(0.915 min(calc(var(--lane-c) * 0.38), 0.04) var(--lane-h));
+  --lane-hatch: oklch(var(--lane-l) var(--lane-c) var(--lane-h) / 0.32);
+  --lane-on: var(--color-paper-2);
+}
+
+[data-country="uk"] { --lane-l: 0.38; --lane-c: 0.08; --lane-h: 252; }
+[data-country="india"] { --lane-l: 0.42; --lane-c: 0.11; --lane-h: 302; }
+[data-country="japan"] { --lane-l: 0.4; --lane-c: 0.1; --lane-h: 345; }
+[data-country="germany"] { --lane-l: 0.42; --lane-c: 0.06; --lane-h: 68; }
+[data-country="iran"] { --lane-l: 0.52; --lane-c: 0.085; --lane-h: 178; }
+[data-country="russia"] { --lane-l: 0.48; --lane-c: 0.135; --lane-h: 28; }
+[data-country="italy"] { --lane-l: 0.53; --lane-c: 0.1; --lane-h: 128; }
+[data-country="us"] { --lane-l: 0.535; --lane-c: 0.07; --lane-h: 218; }
+[data-country="turkey"] { --lane-l: 0.68; --lane-c: 0.11; --lane-h: 4; --lane-on: var(--color-ink); }
+[data-country="france"] { --lane-l: 0.7; --lane-c: 0.085; --lane-h: 276; --lane-on: var(--color-ink); }
+[data-country="china"] { --lane-l: 0.77; --lane-c: 0.125; --lane-h: 76; --lane-on: var(--color-ink); }
+
+/* Lane inks as colour utilities: bg-lane, text-lane-on, border-lane, bg-lane-wash … */
 @theme inline {
-  --color-lane-1: oklch(0.5 0.12 var(--hue));
-  --color-lane-2: oklch(0.4 0.11 var(--hue));
-  --color-lane-3: oklch(0.3 0.09 var(--hue));
-  --color-lane-soft: oklch(0.93 0.04 var(--hue));
-  --color-lane-hover: oklch(0.88 0.06 var(--hue));
+  --color-lane: var(--lane-ink, var(--color-ink-2));
+  --color-lane-mid: var(--lane-mid, var(--color-ink-3));
+  --color-lane-wash: var(--lane-wash, var(--color-paper-3));
+  --color-lane-on: var(--lane-on, var(--color-paper-2));
 }
-
-:root {
-  --hue: 0;
-}
-
-/* One hue per country, equal lightness so no lane dominates. */
-[data-country="iran"] { --hue: 150; }
-[data-country="uk"] { --hue: 265; }
-[data-country="russia"] { --hue: 25; }
-[data-country="turkey"] { --hue: 350; }
-[data-country="france"] { --hue: 240; }
-[data-country="germany"] { --hue: 85; }
-[data-country="china"] { --hue: 50; }
-[data-country="india"] { --hue: 305; }
-[data-country="japan"] { --hue: 330; }
-[data-country="us"] { --hue: 200; }
-[data-country="italy"] { --hue: 118; }
 
 html {
-  background: var(--color-canvas);
+  background: var(--color-paper);
   color: var(--color-ink);
   /* Set by the time dock while it floats over the page, so focus never lands underneath it. */
   scroll-padding-bottom: calc(var(--dock-inset, 0px) + 1.5rem);
+}
+
+/* Paper tooth: a faint fibre texture under everything, never strong enough to fight the data.
+   The time dock floats over the page and prints on the same paper. */
+:root {
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .48  0 0 0 0 .36  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+body {
+  background-color: var(--color-paper);
+  background-image: var(--grain);
+  -webkit-font-smoothing: antialiased;
 }
 
 html[lang="fa"] body {
   font-family: var(--font-fa);
 }
 
-/* Years and dates: mono with tabular figures in both languages (L-3). */
-.year {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
+@layer base {
+  /* A-4: visible focus on every interactive element. */
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
 }
 
-/* A-4: visible focus on every interactive element. */
-:focus-visible {
-  outline: 2px solid var(--color-ink);
-  outline-offset: 2px;
-}
+@layer components {
+  /* Years: Caslon's old-style figures in English, Vazirmatn's Persian digits in Persian (L-3, L-4). */
+  .year {
+    font-family: var(--font-serif);
+    font-variant-numeric: oldstyle-nums tabular-nums;
+  }
+  html[lang="fa"] .year {
+    font-family: var(--font-fa);
+    font-variant-numeric: normal;
+  }
 
-/* IN-7: "No state" periods are hatched, never blank. */
-.hatched {
-  background-image: repeating-linear-gradient(
-    135deg,
-    var(--color-hairline) 0 4px,
-    var(--color-fill) 4px 8px
-  );
+  /* Names and display: Caslon in English, Markazi Text in Persian. */
+  .type-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+  html[lang="fa"] .type-display {
+    font-family: var(--font-fa-display);
+    font-weight: 700;
+  }
+  .type-name {
+    font-family: var(--font-serif);
+    font-style: italic;
+  }
+  html[lang="fa"] .type-name {
+    font-family: var(--font-fa-display);
+    font-style: normal;
+  }
+  .type-serif {
+    font-family: var(--font-serif);
+  }
+  html[lang="fa"] .type-serif {
+    font-family: var(--font-fa-display);
+  }
+
+  /* The plate: a double rule, the inner one a shade lighter, on whiter paper. */
+  .plate {
+    border: 1px solid var(--color-ink);
+    padding: 4px;
+  }
+  .plate-in {
+    border: 0.75px solid var(--color-ink-3);
+    background-color: var(--color-paper-2);
+  }
+
+  /*
+   * A row of the plate: the margin (country), the track (time) and the key (who held power).
+   * Phones stack them; tablets put the key beside the track; desktops print three columns.
+   */
+  .plate-row {
+    display: grid;
+    grid-template-areas: "m" "t" "k";
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .plate-row + .plate-row {
+    border-top: 0.75px solid var(--color-rule);
+  }
+  .cell-m { grid-area: m; }
+  .cell-t { grid-area: t; }
+  .cell-k { grid-area: k; }
+  @media (min-width: 48rem) {
+    .plate-row {
+      grid-template-areas: "m k" "t k";
+      grid-template-columns: minmax(0, 1fr) 15rem;
+      grid-template-rows: auto 1fr;
+    }
+    .plate-row > .cell-k {
+      border-inline-start: 0.75px solid var(--color-rule);
+    }
+  }
+  @media (min-width: 64rem) {
+    .plate-row {
+      grid-template-areas: "m t k";
+      grid-template-columns: 8.75rem minmax(0, 1fr) 17.5rem;
+      grid-template-rows: auto;
+    }
+  }
+  @media (min-width: 80rem) {
+    .plate-row {
+      grid-template-columns: 9rem minmax(0, 1fr) 20.5rem;
+    }
+  }
+
+  /* A flag in a mount: a hairline frame and a paper margin, so white flags keep their edges. */
+  .mount {
+    display: inline-block;
+    flex: none;
+    padding: 1.5px;
+    border: 0.75px solid var(--color-ink);
+    background: var(--color-paper-2);
+    line-height: 0;
+  }
+  .mount > * {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .mount-on-ink {
+    border-color: var(--color-paper-2);
+  }
+
+  /* Alternate states on a lane are hatched in the lane's ink; "no state" is hatched in rule (IN-7). */
+  .hatch-lane {
+    background-image: repeating-linear-gradient(135deg, var(--lane-hatch) 0 1px, transparent 1px 4px);
+  }
+  .hatched {
+    background-color: var(--color-paper-3);
+    background-image: repeating-linear-gradient(135deg, var(--color-rule) 0 1px, transparent 1px 5px);
+  }
+
+  /* The anchored reign: a hatched column with dashed edges, through every row. */
+  .anchor-band {
+    border-inline: 1px dashed var(--color-ink-2);
+    background-image: repeating-linear-gradient(135deg, oklch(0.25 0.02 55 / 0.09) 0 1px, transparent 1px 5px);
+  }
+
+  /* A list of holders, as a printed index: name, dotted leader, years. */
+  /* The politics card's nub: a corner of its frame pointing at the band it describes. */
+  .plate-card-nub {
+    position: absolute;
+    top: -7.5px;
+    left: var(--nub, 2rem);
+    width: 14px;
+    height: 14px;
+    margin-left: -7px;
+    background: var(--color-paper-2);
+    border-top: 1px solid var(--color-ink);
+    border-left: 1px solid var(--color-ink);
+    transform: rotate(45deg);
+  }
+  .plate-card[data-side="above"] > .plate-card-nub {
+    top: auto;
+    bottom: -7.5px;
+    transform: rotate(225deg);
+  }
+  /* A card's lists, when they scroll: a faint shade at an edge with more beyond it (scroll shadows). */
+  .card-scroll {
+    background:
+      linear-gradient(var(--color-paper-2) 40%, transparent) top / 100% 1.25rem no-repeat local,
+      linear-gradient(transparent, var(--color-paper-2) 60%) bottom / 100% 1.25rem no-repeat local,
+      radial-gradient(farthest-side at 50% 0, oklch(0.25 0.022 55 / 0.16), transparent) top / 100% 0.5rem no-repeat scroll,
+      radial-gradient(farthest-side at 50% 100%, oklch(0.25 0.022 55 / 0.16), transparent) bottom / 100% 0.5rem no-repeat scroll;
+    background-color: var(--color-paper-2);
+  }
+  /* A card laid over the plate, or kept on screen while its band scrolls away, points at nothing. */
+  .plate-card[data-side="over"] > .plate-card-nub {
+    display: none;
+  }
+  .leaders > li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: 0.25rem;
+    break-inside: avoid;
+  }
+  .leaders > li > :first-child {
+    display: flex;
+    align-items: baseline;
+    gap: 0.3rem;
+    min-width: 0;
+  }
+  .leaders > li > :first-child::after {
+    content: "";
+    flex: 1 1 0.75rem;
+    min-width: 0.75rem;
+    border-bottom: 1px dotted var(--color-rule);
+    transform: translateY(-0.2em);
+  }
 }
 
 /* A-9 */
