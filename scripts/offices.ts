@@ -17,6 +17,11 @@ export const OFFICES: Record<string, string[]> = {
   us: ["Q11696"], // President of the United States: head of state and of government from 1789
   // Prime Minister of the Kingdom of Sardinia (from 1848); of the Kingdom of Italy; of the Italian Republic
   italy: ["Q25174735", "Q25160174", "Q796897"],
+  austria: ["Q15902790", "Q1006398"], // Minister-President of Austria (from 1848); Chancellor of Austria (from 1918)
+  // First Secretary of State (from the Council of Ministers of 1823); President of the Council of
+  // Ministers (1834–1939); Prime Minister of Spain (1973–)
+  spain: ["Q2417901", "Q16020745", "Q844587"],
+  greece: ["Q4377230"], // Prime Minister of Greece
 };
 
 /**

@@ -1,21 +1,26 @@
 {
   "presets": [
-    { "id": "great-powers-1900s", "name": { "en": "Great powers, 1900s", "fa": "قدرت‌های بزرگ، دههٔ ۱۹۰۰" }, "countries": ["uk", "france", "germany", "russia", "italy", "japan", "us"] },
+    { "id": "great-powers-1900s", "name": { "en": "Great powers, 1900s", "fa": "قدرت‌های بزرگ، دههٔ ۱۹۰۰" }, "countries": ["uk", "france", "germany", "austria", "russia", "italy", "japan", "us"] },
     { "id": "middle-east", "name": { "en": "Middle East", "fa": "خاورمیانه" }, "countries": ["iran", "turkey"] },
     { "id": "silk-road", "name": { "en": "Silk Road", "fa": "جادهٔ ابریشم" }, "countries": ["china", "india", "iran", "turkey"] },
-    { "id": "east-asia", "name": { "en": "East Asia", "fa": "شرق آسیا" }, "countries": ["china", "japan", "russia"] }
+    { "id": "east-asia", "name": { "en": "East Asia", "fa": "شرق آسیا" }, "countries": ["china", "japan", "russia"] },
+    { "id": "mediterranean", "name": { "en": "Mediterranean", "fa": "مدیترانه" }, "countries": ["spain", "france", "italy", "greece", "turkey"] },
+    { "id": "vienna-1815", "name": { "en": "Congress of Vienna", "fa": "کنگرهٔ وین" }, "countries": ["austria", "uk", "russia", "germany", "france"] }
   ],
   "oftenCompared": {
     "iran": ["turkey", "russia", "uk"],
     "uk": ["france", "germany", "russia", "us"],
     "russia": ["germany", "turkey", "uk", "us"],
-    "turkey": ["iran", "russia", "uk"],
+    "turkey": ["iran", "greece", "russia", "uk"],
     "france": ["uk", "germany", "italy", "russia"],
-    "germany": ["france", "uk", "italy", "russia"],
+    "germany": ["france", "uk", "austria", "russia"],
     "china": ["japan", "russia", "india", "us"],
     "india": ["uk", "china", "iran"],
     "japan": ["china", "russia", "uk", "us"],
     "us": ["uk", "russia", "china", "japan"],
-    "italy": ["france", "germany", "uk", "russia"]
+    "italy": ["france", "austria", "germany", "spain"],
+    "spain": ["france", "italy", "uk", "us"],
+    "austria": ["germany", "italy", "russia", "turkey"],
+    "greece": ["turkey", "italy", "uk", "russia"]
   }
 }

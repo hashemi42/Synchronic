@@ -1,0 +1,4934 @@
+{
+  "country": {
+    "id": "austria",
+    "name": {
+      "en": "Austria",
+      "fa": "اتریش"
+    },
+    "aliases": [
+      "Österreich",
+      "Republic of Austria",
+      "Austria-Hungary",
+      "جمهوری اتریش"
+    ],
+    "wikidata": "Q40",
+    "sources": [
+      {
+        "title": "Austria — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Austria"
+      }
+    ]
+  },
+  "states": [
+    {
+      "id": "habsburg-monarchy",
+      "name": {
+        "en": "Habsburg monarchy",
+        "fa": "پادشاهی هابسبورگ"
+      },
+      "start": 1526,
+      "end": 1804,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Absolute monarchy; union of crowns under one ruler",
+        "fa": "پادشاهی مطلقه؛ اتحاد چند تاج‌وتخت زیر یک فرمانروا"
+      },
+      "wikidata": "Q153136",
+      "sources": [
+        {
+          "title": "Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Habsburg_monarchy"
+        },
+        {
+          "title": "پادشاهی هابسبورگ — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%A7%D8%AF%D8%B4%D8%A7%D9%87%DB%8C_%D9%87%D8%A7%D8%A8%D8%B3%D8%A8%D9%88%D8%B1%DA%AF"
+        }
+      ]
+    },
+    {
+      "id": "austrian-empire",
+      "name": {
+        "en": "Austrian Empire",
+        "fa": "امپراتوری اتریش"
+      },
+      "start": 1804,
+      "end": 1867,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Absolute monarchy; constitutional from 1861",
+        "fa": "پادشاهی مطلقه؛ از ۱۸۶۱ مشروطه"
+      },
+      "wikidata": "Q131964",
+      "sources": [
+        {
+          "title": "Austrian Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+        },
+        {
+          "title": "امپراتوری اتریش — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4"
+        }
+      ]
+    },
+    {
+      "id": "austria-hungary",
+      "name": {
+        "en": "Austria-Hungary",
+        "fa": "اتریش-مجارستان"
+      },
+      "officialName": {
+        "en": "Austro-Hungarian Monarchy",
+        "fa": "پادشاهی اتریش-مجارستان"
+      },
+      "start": 1867,
+      "end": 1918,
+      "capital": {
+        "en": "Vienna; Budapest for the Hungarian half",
+        "fa": "وین؛ بوداپست برای نیمهٔ مجارستانی"
+      },
+      "system": {
+        "en": "Dual monarchy: two constitutional monarchies in real union",
+        "fa": "پادشاهی دوگانه: دو پادشاهی مشروطه در اتحاد واقعی"
+      },
+      "wikidata": "Q28513",
+      "sources": [
+        {
+          "title": "Austria-Hungary — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+        },
+        {
+          "title": "اتریش-مجارستان — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4-%D9%85%D8%AC%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86"
+        }
+      ]
+    },
+    {
+      "id": "german-austria",
+      "name": {
+        "en": "German-Austria",
+        "fa": "آلمان-اتریش"
+      },
+      "officialName": {
+        "en": "Republic of German-Austria",
+        "fa": "جمهوری آلمان-اتریش"
+      },
+      "start": 1918,
+      "end": 1919,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Republic",
+        "fa": "جمهوری"
+      },
+      "wikidata": "Q268970",
+      "sources": [
+        {
+          "title": "Republic of German-Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_German-Austria"
+        },
+        {
+          "title": "جمهوری آلمان-اتریش — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4"
+        }
+      ]
+    },
+    {
+      "id": "first-austrian-republic",
+      "name": {
+        "en": "First Austrian Republic",
+        "fa": "جمهوری اول اتریش"
+      },
+      "officialName": {
+        "en": "Republic of Austria",
+        "fa": "جمهوری اتریش"
+      },
+      "start": 1919,
+      "end": 1934,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Federal parliamentary republic",
+        "fa": "جمهوری فدرال پارلمانی"
+      },
+      "wikidata": "Q518101",
+      "sources": [
+        {
+          "title": "First Austrian Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Austrian_Republic"
+        },
+        {
+          "title": "جمهوری اول اتریش — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D8%A7%D9%88%D9%84_%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4"
+        }
+      ]
+    },
+    {
+      "id": "federal-state-of-austria",
+      "name": {
+        "en": "Federal State of Austria",
+        "fa": "دولت فدرال اتریش"
+      },
+      "start": 1934,
+      "end": 1938,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Federal authoritarian one-party state",
+        "fa": "حکومت فدرال اقتدارگرای تک‌حزبی"
+      },
+      "wikidata": "Q176495",
+      "sources": [
+        {
+          "title": "Federal State of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+        },
+        {
+          "title": "دولت فدرال اتریش — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%AA_%D9%81%D8%AF%D8%B1%D8%A7%D9%84_%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4"
+        }
+      ]
+    },
+    {
+      "id": "allied-occupied-austria",
+      "name": {
+        "en": "Allied-occupied Austria",
+        "fa": "اتریش تحت اشغال متفقین"
+      },
+      "officialName": {
+        "en": "Republic of Austria",
+        "fa": "جمهوری اتریش"
+      },
+      "start": 1945,
+      "end": 1955,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Federal parliamentary republic under occupation by four powers",
+        "fa": "جمهوری فدرال پارلمانی زیر اشغال چهار قدرت"
+      },
+      "wikidata": "Q596239",
+      "sources": [
+        {
+          "title": "Allied-occupied Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+        },
+        {
+          "title": "اتریش تحت اشغال متفقین — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4_%D8%AA%D8%AD%D8%AA_%D8%A7%D8%B4%D8%BA%D8%A7%D9%84_%D9%85%D8%AA%D9%81%D9%82%DB%8C%D9%86"
+        }
+      ]
+    },
+    {
+      "id": "second-austrian-republic",
+      "name": {
+        "en": "Second Austrian Republic",
+        "fa": "جمهوری دوم اتریش"
+      },
+      "officialName": {
+        "en": "Republic of Austria",
+        "fa": "جمهوری اتریش"
+      },
+      "start": 1955,
+      "end": null,
+      "capital": {
+        "en": "Vienna",
+        "fa": "وین"
+      },
+      "system": {
+        "en": "Federal parliamentary republic",
+        "fa": "جمهوری فدرال پارلمانی"
+      },
+      "wikidata": "Q40",
+      "sources": [
+        {
+          "title": "Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austria"
+        },
+        {
+          "title": "Allied-occupied Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+        }
+      ]
+    }
+  ],
+  "persons": [
+    {
+      "id": "adolf-of-auersperg",
+      "name": {
+        "en": "Prince Adolf of Auersperg",
+        "fa": "آدولف فون آورسپرگ"
+      },
+      "born": 1821,
+      "died": 1885,
+      "wikidata": "Q364689",
+      "sources": [
+        {
+          "title": "Prince Adolf of Auersperg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Adolf_of_Auersperg"
+        },
+        {
+          "title": "Prince Adolf of Auersperg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q364689"
+        }
+      ]
+    },
+    {
+      "id": "adolf-scharf",
+      "name": {
+        "en": "Adolf Schärf",
+        "fa": "آدولف شرف"
+      },
+      "born": 1890,
+      "died": 1965,
+      "wikidata": "Q72898",
+      "sources": [
+        {
+          "title": "Adolf Schärf — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Sch%C3%A4rf"
+        },
+        {
+          "title": "Adolf Schärf — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72898"
+        }
+      ]
+    },
+    {
+      "id": "alexander-schallenberg",
+      "name": {
+        "en": "Alexander Schallenberg",
+        "fa": "الکساندر شالنبرگ"
+      },
+      "born": 1969,
+      "wikidata": "Q64168538",
+      "sources": [
+        {
+          "title": "Alexander Schallenberg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Schallenberg"
+        },
+        {
+          "title": "Alexander Schallenberg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q64168538"
+        }
+      ]
+    },
+    {
+      "id": "alexander-van-der-bellen",
+      "name": {
+        "en": "Alexander Van der Bellen",
+        "fa": "الکساندر فن در بلن"
+      },
+      "born": 1944,
+      "wikidata": "Q78869",
+      "sources": [
+        {
+          "title": "Alexander Van der Bellen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+        },
+        {
+          "title": "Alexander Van der Bellen — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78869"
+        }
+      ]
+    },
+    {
+      "id": "alexander-von-mensdorff-pouilly",
+      "name": {
+        "en": "Alexander von Mensdorff-Pouilly",
+        "fa": "الکساندر فون منسدورف-پویی"
+      },
+      "born": 1813,
+      "died": 1871,
+      "wikidata": "Q78702",
+      "sources": [
+        {
+          "title": "Alexander von Mensdorff-Pouilly, Prince von Dietrichstein zu Nikolsburg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_von_Mensdorff-Pouilly%2C_Prince_von_Dietrichstein_zu_Nikolsburg"
+        },
+        {
+          "title": "Alexander von Mensdorff-Pouilly — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78702"
+        }
+      ]
+    },
+    {
+      "id": "alfons-gorbach",
+      "name": {
+        "en": "Alfons Gorbach",
+        "fa": "آلفونس گورباخ"
+      },
+      "born": 1898,
+      "died": 1972,
+      "wikidata": "Q29008",
+      "sources": [
+        {
+          "title": "Alfons Gorbach — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfons_Gorbach"
+        },
+        {
+          "title": "Alfons Gorbach — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29008"
+        }
+      ]
+    },
+    {
+      "id": "alfred-gusenbauer",
+      "name": {
+        "en": "Alfred Gusenbauer",
+        "fa": "آلفرد گوزنباور"
+      },
+      "born": 1960,
+      "wikidata": "Q260037",
+      "sources": [
+        {
+          "title": "Alfred Gusenbauer — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_Gusenbauer"
+        },
+        {
+          "title": "Alfred Gusenbauer — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q260037"
+        }
+      ]
+    },
+    {
+      "id": "alfred-iii-of-windisch-gratz",
+      "name": {
+        "en": "Alfred III, Prince of Windisch-Grätz",
+        "fa": "آلفرد سوم ویندیش-گرتس"
+      },
+      "born": 1851,
+      "died": 1927,
+      "wikidata": "Q697844",
+      "sources": [
+        {
+          "title": "Alfred III, Prince of Windisch-Grätz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_III%2C_Prince_of_Windisch-Gr%C3%A4tz"
+        },
+        {
+          "title": "Alfred III, Prince of Windisch-Grätz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q697844"
+        }
+      ]
+    },
+    {
+      "id": "alfred-jozef-potocki",
+      "name": {
+        "en": "Alfred Józef Potocki",
+        "fa": "آلفرد یوزف پوتوتسکی"
+      },
+      "born": 1817,
+      "died": 1889,
+      "wikidata": "Q220030",
+      "sources": [
+        {
+          "title": "Alfred Józef Potocki — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_J%C3%B3zef_Potocki"
+        },
+        {
+          "title": "Alfred Józef Potocki — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q220030"
+        }
+      ]
+    },
+    {
+      "id": "anton-von-doblhoff-dier",
+      "name": {
+        "en": "Baron Anton von Doblhoff-Dier",
+        "fa": "آنتون فون دوبلهوف-دیر"
+      },
+      "born": 1800,
+      "died": 1872,
+      "wikidata": "Q78770",
+      "sources": [
+        {
+          "title": "Baron Anton von Doblhoff-Dier — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Anton_von_Doblhoff-Dier"
+        },
+        {
+          "title": "Baron Anton von Doblhoff-Dier — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78770"
+        }
+      ]
+    },
+    {
+      "id": "archduke-rainer-of-austria",
+      "name": {
+        "en": "Archduke Rainer of Austria",
+        "fa": "آرشیدوک راینر اتریش"
+      },
+      "born": 1827,
+      "died": 1913,
+      "wikidata": "Q111971",
+      "sources": [
+        {
+          "title": "Archduke Rainer of Austria (1827–1913) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Archduke_Rainer_of_Austria_(1827%E2%80%931913)"
+        },
+        {
+          "title": "Archduke Rainer of Austria — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111971"
+        }
+      ]
+    },
+    {
+      "id": "arthur-seyss-inquart",
+      "name": {
+        "en": "Arthur Seyss-Inquart",
+        "fa": "آرتور زایس-اینکوارت"
+      },
+      "born": 1892,
+      "died": 1946,
+      "wikidata": "Q650219",
+      "sources": [
+        {
+          "title": "Arthur Seyss-Inquart — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Seyss-Inquart"
+        },
+        {
+          "title": "Arthur Seyss-Inquart — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q650219"
+        }
+      ]
+    },
+    {
+      "id": "brigitte-bierlein",
+      "name": {
+        "en": "Brigitte Bierlein",
+        "fa": "بریگیته بیرلاین"
+      },
+      "born": 1949,
+      "died": 2024,
+      "wikidata": "Q916162",
+      "sources": [
+        {
+          "title": "Brigitte Bierlein — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brigitte_Bierlein"
+        },
+        {
+          "title": "Brigitte Bierlein — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q916162"
+        }
+      ]
+    },
+    {
+      "id": "bruno-kreisky",
+      "name": {
+        "en": "Bruno Kreisky",
+        "fa": "برونو کرایسکی"
+      },
+      "born": 1911,
+      "died": 1990,
+      "wikidata": "Q44517",
+      "sources": [
+        {
+          "title": "Bruno Kreisky — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bruno_Kreisky"
+        },
+        {
+          "title": "Bruno Kreisky — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q44517"
+        }
+      ]
+    },
+    {
+      "id": "carl-vaugoin",
+      "name": {
+        "en": "Carl Vaugoin",
+        "fa": "کارل فاوگون"
+      },
+      "born": 1873,
+      "died": 1949,
+      "wikidata": "Q683400",
+      "sources": [
+        {
+          "title": "Carl Vaugoin — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_Vaugoin"
+        },
+        {
+          "title": "Carl Vaugoin — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q683400"
+        }
+      ]
+    },
+    {
+      "id": "charles-i-of-austria",
+      "name": {
+        "en": "Charles I of Austria",
+        "fa": "کارل یکم"
+      },
+      "born": 1887,
+      "died": 1922,
+      "wikidata": "Q51068",
+      "sources": [
+        {
+          "title": "Charles I of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_I_of_Austria"
+        },
+        {
+          "title": "Charles I of Austria — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51068"
+        }
+      ]
+    },
+    {
+      "id": "christian-kern",
+      "name": {
+        "en": "Christian Kern",
+        "fa": "کریستیان کرن"
+      },
+      "born": 1966,
+      "wikidata": "Q18135060",
+      "sources": [
+        {
+          "title": "Christian Kern — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Kern"
+        },
+        {
+          "title": "Christian Kern — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18135060"
+        }
+      ]
+    },
+    {
+      "id": "christian-stocker",
+      "name": {
+        "en": "Christian Stocker",
+        "fa": "کریستین اشتوکر"
+      },
+      "born": 1960,
+      "wikidata": "Q64576653",
+      "sources": [
+        {
+          "title": "Christian Stocker — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Stocker"
+        },
+        {
+          "title": "Christian Stocker — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q64576653"
+        }
+      ]
+    },
+    {
+      "id": "eduard-taaffe",
+      "name": {
+        "en": "Eduard, Count of Taaffe",
+        "fa": "ادوارد تافه"
+      },
+      "born": 1833,
+      "died": 1895,
+      "wikidata": "Q550748",
+      "sources": [
+        {
+          "title": "Eduard, Count of Taaffe — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eduard%2C_Count_of_Taaffe"
+        },
+        {
+          "title": "Eduard, Count of Taaffe — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q550748"
+        }
+      ]
+    },
+    {
+      "id": "engelbert-dollfuss",
+      "name": {
+        "en": "Engelbert Dollfuss",
+        "fa": "انگلبرت دلفوس"
+      },
+      "born": 1892,
+      "died": 1934,
+      "wikidata": "Q11734",
+      "sources": [
+        {
+          "title": "Engelbert Dollfuss — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Engelbert_Dollfuss"
+        },
+        {
+          "title": "Engelbert Dollfuss — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11734"
+        }
+      ]
+    },
+    {
+      "id": "erich-kielmansegg",
+      "name": {
+        "en": "Count Erich Kielmansegg",
+        "fa": "اریش فون کیلمانزگ"
+      },
+      "born": 1847,
+      "died": 1923,
+      "wikidata": "Q85457",
+      "sources": [
+        {
+          "title": "Count Erich Kielmansegg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Erich_Kielmansegg"
+        },
+        {
+          "title": "Count Erich Kielmansegg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q85457"
+        }
+      ]
+    },
+    {
+      "id": "ernest-von-koerber",
+      "name": {
+        "en": "Ernest von Koerber",
+        "fa": "ارنست فون کوربر"
+      },
+      "born": 1850,
+      "died": 1919,
+      "wikidata": "Q72242",
+      "sources": [
+        {
+          "title": "Ernest von Koerber — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernest_von_Koerber"
+        },
+        {
+          "title": "Ernest von Koerber — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72242"
+        }
+      ]
+    },
+    {
+      "id": "ernst-seidler-von-feuchtenegg",
+      "name": {
+        "en": "Ernst Seidler von Feuchtenegg",
+        "fa": "ارنست زایدلر فون فویشتنگ"
+      },
+      "born": 1862,
+      "died": 1931,
+      "wikidata": "Q78744",
+      "sources": [
+        {
+          "title": "Ernst Seidler von Feuchtenegg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernst_Seidler_von_Feuchtenegg"
+        },
+        {
+          "title": "Ernst Seidler von Feuchtenegg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78744"
+        }
+      ]
+    },
+    {
+      "id": "ernst-streeruwitz",
+      "name": {
+        "en": "Ernst Streeruwitz",
+        "fa": "ارنست اشتریروویتس"
+      },
+      "born": 1874,
+      "died": 1952,
+      "wikidata": "Q84639",
+      "sources": [
+        {
+          "title": "Ernst Streeruwitz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernst_Streeruwitz"
+        },
+        {
+          "title": "Ernst Streeruwitz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84639"
+        }
+      ]
+    },
+    {
+      "id": "felix-of-schwarzenberg",
+      "name": {
+        "en": "Prince Felix of Schwarzenberg",
+        "fa": "فلیکس شوارتسنبرگ"
+      },
+      "born": 1800,
+      "died": 1852,
+      "wikidata": "Q547074",
+      "sources": [
+        {
+          "title": "Prince Felix of Schwarzenberg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Felix_of_Schwarzenberg"
+        },
+        {
+          "title": "Prince Felix of Schwarzenberg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q547074"
+        }
+      ]
+    },
+    {
+      "id": "ferdinand-i-of-austria",
+      "name": {
+        "en": "Ferdinand I of Austria",
+        "fa": "فردیناند یکم"
+      },
+      "born": 1793,
+      "died": 1875,
+      "wikidata": "Q183579",
+      "sources": [
+        {
+          "title": "Ferdinand I of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Austria"
+        },
+        {
+          "title": "Ferdinand I of Austria — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q183579"
+        }
+      ]
+    },
+    {
+      "id": "francis-ii",
+      "name": {
+        "en": "Francis II",
+        "fa": "فرانتس دوم"
+      },
+      "born": 1768,
+      "died": 1835,
+      "wikidata": "Q130834",
+      "sources": [
+        {
+          "title": "Francis II, Holy Roman Emperor — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_II%2C_Holy_Roman_Emperor"
+        },
+        {
+          "title": "Francis II — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130834"
+        }
+      ]
+    },
+    {
+      "id": "franz-anton-von-kolowrat-liebsteinsky",
+      "name": {
+        "en": "Franz Anton von Kolowrat-Liebsteinsky",
+        "fa": "فرانتس آنتون فون کولوورات-لیبشتاینسکی"
+      },
+      "born": 1773,
+      "died": 1861,
+      "wikidata": "Q78871",
+      "sources": [
+        {
+          "title": "Franz Anton von Kolowrat-Liebsteinsky — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Anton_von_Kolowrat-Liebsteinsky"
+        },
+        {
+          "title": "Franz Anton von Kolowrat-Liebsteinsky — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78871"
+        }
+      ]
+    },
+    {
+      "id": "franz-jonas",
+      "name": {
+        "en": "Franz Jonas",
+        "fa": "فرانتس یوناس"
+      },
+      "born": 1899,
+      "died": 1974,
+      "wikidata": "Q13014",
+      "sources": [
+        {
+          "title": "Franz Jonas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Jonas"
+        },
+        {
+          "title": "Franz Jonas — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13014"
+        }
+      ]
+    },
+    {
+      "id": "franz-joseph-i",
+      "name": {
+        "en": "Franz Joseph I",
+        "fa": "فرانتس یوزف یکم"
+      },
+      "born": 1830,
+      "died": 1916,
+      "wikidata": "Q51056",
+      "sources": [
+        {
+          "title": "Franz Joseph I — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+        },
+        {
+          "title": "Franz Joseph I — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51056"
+        }
+      ]
+    },
+    {
+      "id": "franz-of-thun-and-hohenstein",
+      "name": {
+        "en": "Franz, Prince of Thun and Hohenstein",
+        "fa": "فرانتس فون تون و هوهنشتاین"
+      },
+      "born": 1847,
+      "died": 1916,
+      "wikidata": "Q79119",
+      "sources": [
+        {
+          "title": "Franz, Prince of Thun and Hohenstein — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz%2C_Prince_of_Thun_and_Hohenstein"
+        },
+        {
+          "title": "Franz, Prince of Thun and Hohenstein — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q79119"
+        }
+      ]
+    },
+    {
+      "id": "franz-von-pillersdorf",
+      "name": {
+        "en": "Baron Franz von Pillersdorf",
+        "fa": "فرانتس فون پیلرسدورف"
+      },
+      "born": 1786,
+      "died": 1862,
+      "wikidata": "Q78823",
+      "sources": [
+        {
+          "title": "Baron Franz von Pillersdorf — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Franz_von_Pillersdorf"
+        },
+        {
+          "title": "Baron Franz von Pillersdorf — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78823"
+        }
+      ]
+    },
+    {
+      "id": "franz-vranitzky",
+      "name": {
+        "en": "Franz Vranitzky",
+        "fa": "فرانتس ورانیتسکی"
+      },
+      "born": 1937,
+      "wikidata": "Q158123",
+      "sources": [
+        {
+          "title": "Franz Vranitzky — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Vranitzky"
+        },
+        {
+          "title": "Franz Vranitzky — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q158123"
+        }
+      ]
+    },
+    {
+      "id": "fred-sinowatz",
+      "name": {
+        "en": "Fred Sinowatz",
+        "fa": "فرد زینواتس"
+      },
+      "born": 1929,
+      "died": 2008,
+      "wikidata": "Q84190",
+      "sources": [
+        {
+          "title": "Fred Sinowatz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fred_Sinowatz"
+        },
+        {
+          "title": "Fred Sinowatz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84190"
+        }
+      ]
+    },
+    {
+      "id": "friedrich-ferdinand-von-beust",
+      "name": {
+        "en": "Friedrich Ferdinand von Beust",
+        "fa": "فریدریش فردیناند فون بویست"
+      },
+      "born": 1809,
+      "died": 1886,
+      "wikidata": "Q387614",
+      "sources": [
+        {
+          "title": "Friedrich Ferdinand von Beust — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Ferdinand_von_Beust"
+        },
+        {
+          "title": "Friedrich Ferdinand von Beust — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q387614"
+        }
+      ]
+    },
+    {
+      "id": "heinrich-clam-martinic",
+      "name": {
+        "en": "Heinrich Clam-Martinic",
+        "fa": "هاینریش کلام-مارتینیتس"
+      },
+      "born": 1863,
+      "died": 1932,
+      "wikidata": "Q698043",
+      "sources": [
+        {
+          "title": "Heinrich Clam-Martinic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Clam-Martinic"
+        },
+        {
+          "title": "Heinrich Clam-Martinic — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q698043"
+        }
+      ]
+    },
+    {
+      "id": "heinrich-lammasch",
+      "name": {
+        "en": "Heinrich Lammasch",
+        "fa": "هاینریش لاماش"
+      },
+      "born": 1853,
+      "died": 1920,
+      "wikidata": "Q112023",
+      "sources": [
+        {
+          "title": "Heinrich Lammasch — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Lammasch"
+        },
+        {
+          "title": "Heinrich Lammasch — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112023"
+        }
+      ]
+    },
+    {
+      "id": "heinrich-von-wittek",
+      "name": {
+        "en": "Heinrich Ritter von Wittek",
+        "fa": "هاینریش فون ویتک"
+      },
+      "born": 1844,
+      "died": 1930,
+      "wikidata": "Q85225",
+      "sources": [
+        {
+          "title": "Heinrich Ritter von Wittek — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Ritter_von_Wittek"
+        },
+        {
+          "title": "Heinrich Ritter von Wittek — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q85225"
+        }
+      ]
+    },
+    {
+      "id": "heinz-fischer",
+      "name": {
+        "en": "Heinz Fischer",
+        "fa": "هاینتس فیشر"
+      },
+      "born": 1938,
+      "wikidata": "Q11753",
+      "sources": [
+        {
+          "title": "Heinz Fischer — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinz_Fischer"
+        },
+        {
+          "title": "Heinz Fischer — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11753"
+        }
+      ]
+    },
+    {
+      "id": "ignaz-seipel",
+      "name": {
+        "en": "Ignaz Seipel",
+        "fa": "ایگناتس زایپل"
+      },
+      "born": 1876,
+      "died": 1932,
+      "wikidata": "Q78720",
+      "sources": [
+        {
+          "title": "Ignaz Seipel — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ignaz_Seipel"
+        },
+        {
+          "title": "Ignaz Seipel — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78720"
+        }
+      ]
+    },
+    {
+      "id": "ignaz-von-plener",
+      "name": {
+        "en": "Baron Ignaz von Plener",
+        "fa": "بارون ایگناز فون پلنر"
+      },
+      "born": 1810,
+      "died": 1908,
+      "wikidata": "Q78834",
+      "sources": [
+        {
+          "title": "Baron Ignaz von Plener — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Ignaz_von_Plener"
+        },
+        {
+          "title": "Baron Ignaz von Plener — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78834"
+        }
+      ]
+    },
+    {
+      "id": "johann-bernhard-von-rechberg",
+      "name": {
+        "en": "Count Johann Bernhard von Rechberg und Rothenlöwen",
+        "fa": "یوهان برنهارد فون رشبرگ"
+      },
+      "born": 1806,
+      "died": 1899,
+      "wikidata": "Q78831",
+      "sources": [
+        {
+          "title": "Count Johann Bernhard von Rechberg und Rothenlöwen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Johann_Bernhard_von_Rechberg_und_Rothenl%C3%B6wen"
+        },
+        {
+          "title": "Count Johann Bernhard von Rechberg und Rothenlöwen — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78831"
+        }
+      ]
+    },
+    {
+      "id": "johann-von-wessenberg-ampringen",
+      "name": {
+        "en": "Baron Johann von Wessenberg-Ampringen",
+        "fa": "یوهان فون وسنبرگ-آمپرینگن"
+      },
+      "born": 1773,
+      "died": 1858,
+      "wikidata": "Q697262",
+      "sources": [
+        {
+          "title": "Baron Johann von Wessenberg-Ampringen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Johann_von_Wessenberg-Ampringen"
+        },
+        {
+          "title": "Baron Johann von Wessenberg-Ampringen — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q697262"
+        }
+      ]
+    },
+    {
+      "id": "johannes-schober",
+      "name": {
+        "en": "Johannes Schober",
+        "fa": "یوهان شوبر"
+      },
+      "born": 1874,
+      "died": 1932,
+      "wikidata": "Q78557",
+      "sources": [
+        {
+          "title": "Johannes Schober — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johannes_Schober"
+        },
+        {
+          "title": "Johannes Schober — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78557"
+        }
+      ]
+    },
+    {
+      "id": "josef-klaus",
+      "name": {
+        "en": "Josef Klaus",
+        "fa": "یوزف کلاوس"
+      },
+      "born": 1910,
+      "died": 2001,
+      "wikidata": "Q241131",
+      "sources": [
+        {
+          "title": "Josef Klaus — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Josef_Klaus"
+        },
+        {
+          "title": "Josef Klaus — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q241131"
+        }
+      ]
+    },
+    {
+      "id": "joseph-ii",
+      "name": {
+        "en": "Joseph II",
+        "fa": "یوزف دوم"
+      },
+      "born": 1741,
+      "died": 1790,
+      "wikidata": "Q76555",
+      "sources": [
+        {
+          "title": "Joseph II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_II"
+        },
+        {
+          "title": "Joseph II — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q76555"
+        }
+      ]
+    },
+    {
+      "id": "julius-raab",
+      "name": {
+        "en": "Julius Raab",
+        "fa": "یولیوس راب"
+      },
+      "born": 1891,
+      "died": 1964,
+      "wikidata": "Q78539",
+      "sources": [
+        {
+          "title": "Julius Raab — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julius_Raab"
+        },
+        {
+          "title": "Julius Raab — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78539"
+        }
+      ]
+    },
+    {
+      "id": "karl-buresch",
+      "name": {
+        "en": "Karl Buresch",
+        "fa": "کارل بورش"
+      },
+      "born": 1878,
+      "died": 1936,
+      "wikidata": "Q84511",
+      "sources": [
+        {
+          "title": "Karl Buresch — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Buresch"
+        },
+        {
+          "title": "Karl Buresch — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84511"
+        }
+      ]
+    },
+    {
+      "id": "karl-ferdinand-von-buol",
+      "name": {
+        "en": "Count Karl Ferdinand von Buol",
+        "fa": "کارل فردیناند فون بوئول"
+      },
+      "born": 1794,
+      "died": 1865,
+      "wikidata": "Q79001",
+      "sources": [
+        {
+          "title": "Count Karl Ferdinand von Buol — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Karl_Ferdinand_von_Buol"
+        },
+        {
+          "title": "Count Karl Ferdinand von Buol — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q79001"
+        }
+      ]
+    },
+    {
+      "id": "karl-ludwig-von-ficquelmont",
+      "name": {
+        "en": "Karl Ludwig von Ficquelmont",
+        "fa": "کارل لودویگ فون فیکلمون"
+      },
+      "born": 1777,
+      "died": 1857,
+      "wikidata": "Q78673",
+      "sources": [
+        {
+          "title": "Karl Ludwig von Ficquelmont — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Ludwig_von_Ficquelmont"
+        },
+        {
+          "title": "Karl Ludwig von Ficquelmont — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78673"
+        }
+      ]
+    },
+    {
+      "id": "karl-nehammer",
+      "name": {
+        "en": "Karl Nehammer",
+        "fa": "کارل نهامر"
+      },
+      "born": 1972,
+      "wikidata": "Q42860944",
+      "sources": [
+        {
+          "title": "Karl Nehammer — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Nehammer"
+        },
+        {
+          "title": "Karl Nehammer — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q42860944"
+        }
+      ]
+    },
+    {
+      "id": "karl-of-auersperg",
+      "name": {
+        "en": "Prince Karl of Auersperg",
+        "fa": "کارل فون آورسپرگ"
+      },
+      "born": 1814,
+      "died": 1890,
+      "wikidata": "Q78692",
+      "sources": [
+        {
+          "title": "Prince Karl of Auersperg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Karl_of_Auersperg"
+        },
+        {
+          "title": "Prince Karl of Auersperg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78692"
+        }
+      ]
+    },
+    {
+      "id": "karl-renner",
+      "name": {
+        "en": "Karl Renner",
+        "fa": "کارل رنر"
+      },
+      "born": 1870,
+      "died": 1950,
+      "wikidata": "Q11726",
+      "sources": [
+        {
+          "title": "Karl Renner — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Renner"
+        },
+        {
+          "title": "Karl Renner — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11726"
+        }
+      ]
+    },
+    {
+      "id": "karl-seitz",
+      "name": {
+        "en": "Karl Seitz",
+        "fa": "کارل زایتس"
+      },
+      "born": 1869,
+      "died": 1950,
+      "wikidata": "Q84254",
+      "sources": [
+        {
+          "title": "Karl Seitz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Seitz"
+        },
+        {
+          "title": "Karl Seitz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84254"
+        }
+      ]
+    },
+    {
+      "id": "karl-sigmund-von-hohenwart",
+      "name": {
+        "en": "Count Karl Sigmund von Hohenwart",
+        "fa": "کارل زیگموند فون هوهنوارت"
+      },
+      "born": 1824,
+      "died": 1899,
+      "wikidata": "Q695744",
+      "sources": [
+        {
+          "title": "Count Karl Sigmund von Hohenwart — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Karl_Sigmund_von_Hohenwart"
+        },
+        {
+          "title": "Count Karl Sigmund von Hohenwart — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q695744"
+        }
+      ]
+    },
+    {
+      "id": "karl-von-stremayr",
+      "name": {
+        "en": "Karl Ritter von Stremayr",
+        "fa": "کارل فون اشترمایر"
+      },
+      "born": 1823,
+      "died": 1904,
+      "wikidata": "Q85210",
+      "sources": [
+        {
+          "title": "Karl Ritter von Stremayr — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Ritter_von_Stremayr"
+        },
+        {
+          "title": "Karl Ritter von Stremayr — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q85210"
+        }
+      ]
+    },
+    {
+      "id": "karl-von-sturgkh",
+      "name": {
+        "en": "Karl von Stürgkh",
+        "fa": "کارل فون اشتورک"
+      },
+      "born": 1859,
+      "died": 1916,
+      "wikidata": "Q78537",
+      "sources": [
+        {
+          "title": "Karl von Stürgkh — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_von_St%C3%BCrgkh"
+        },
+        {
+          "title": "Karl von Stürgkh — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78537"
+        }
+      ]
+    },
+    {
+      "id": "kasimir-felix-badeni",
+      "name": {
+        "en": "Count Kasimir Felix Badeni",
+        "fa": "کازیمیر فلیکس بادنی"
+      },
+      "born": 1846,
+      "died": 1909,
+      "wikidata": "Q697799",
+      "sources": [
+        {
+          "title": "Count Kasimir Felix Badeni — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Kasimir_Felix_Badeni"
+        },
+        {
+          "title": "Count Kasimir Felix Badeni — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q697799"
+        }
+      ]
+    },
+    {
+      "id": "klemens-von-metternich",
+      "name": {
+        "en": "Klemens von Metternich",
+        "fa": "کلمنس فون مترنیخ"
+      },
+      "born": 1773,
+      "died": 1859,
+      "wikidata": "Q45662",
+      "sources": [
+        {
+          "title": "Klemens von Metternich — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Klemens_von_Metternich"
+        },
+        {
+          "title": "Klemens von Metternich — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q45662"
+        }
+      ]
+    },
+    {
+      "id": "konrad-of-hohenlohe-schillingsfurst",
+      "name": {
+        "en": "Prince Konrad of Hohenlohe-Schillingsfürst",
+        "fa": "کنراد هوهنلوهه-شیلینگسفورست"
+      },
+      "born": 1863,
+      "died": 1918,
+      "wikidata": "Q689030",
+      "sources": [
+        {
+          "title": "Prince Konrad of Hohenlohe-Schillingsfürst — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Konrad_of_Hohenlohe-Schillingsf%C3%BCrst"
+        },
+        {
+          "title": "Prince Konrad of Hohenlohe-Schillingsfürst — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q689030"
+        }
+      ]
+    },
+    {
+      "id": "kurt-schuschnigg",
+      "name": {
+        "en": "Kurt Schuschnigg",
+        "fa": "کورت شوشنیگ"
+      },
+      "born": 1897,
+      "died": 1977,
+      "wikidata": "Q738635",
+      "sources": [
+        {
+          "title": "Kurt Schuschnigg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Schuschnigg"
+        },
+        {
+          "title": "Kurt Schuschnigg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q738635"
+        }
+      ]
+    },
+    {
+      "id": "kurt-waldheim",
+      "name": {
+        "en": "Kurt Waldheim",
+        "fa": "کورت والدهایم"
+      },
+      "born": 1918,
+      "died": 2007,
+      "wikidata": "Q1260",
+      "sources": [
+        {
+          "title": "Kurt Waldheim — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Waldheim"
+        },
+        {
+          "title": "Kurt Waldheim — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1260"
+        }
+      ]
+    },
+    {
+      "id": "leopold-figl",
+      "name": {
+        "en": "Leopold Figl",
+        "fa": "لئوپولد فیگل"
+      },
+      "born": 1902,
+      "died": 1965,
+      "wikidata": "Q11715",
+      "sources": [
+        {
+          "title": "Leopold Figl — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopold_Figl"
+        },
+        {
+          "title": "Leopold Figl — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11715"
+        }
+      ]
+    },
+    {
+      "id": "leopold-hasner-von-artha",
+      "name": {
+        "en": "Leopold Hasner von Artha",
+        "fa": "لئوپولد هاسنر فون آرتا"
+      },
+      "born": 1818,
+      "died": 1891,
+      "wikidata": "Q78824",
+      "sources": [
+        {
+          "title": "Leopold Hasner von Artha — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopold_Hasner_von_Artha"
+        },
+        {
+          "title": "Leopold Hasner von Artha — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78824"
+        }
+      ]
+    },
+    {
+      "id": "leopold-ii",
+      "name": {
+        "en": "Leopold II",
+        "fa": "لئوپولد دوم"
+      },
+      "born": 1747,
+      "died": 1792,
+      "wikidata": "Q151321",
+      "sources": [
+        {
+          "title": "Leopold II, Holy Roman Emperor — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopold_II%2C_Holy_Roman_Emperor"
+        },
+        {
+          "title": "Leopold II — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q151321"
+        }
+      ]
+    },
+    {
+      "id": "ludwig-von-holzgethan",
+      "name": {
+        "en": "Ludwig Freiherr von Holzgethan",
+        "fa": "لودویگ فون هولتسگتان"
+      },
+      "born": 1800,
+      "died": 1876,
+      "wikidata": "Q673686",
+      "sources": [
+        {
+          "title": "Ludwig Freiherr von Holzgethan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ludwig_Freiherr_von_Holzgethan"
+        },
+        {
+          "title": "Ludwig Freiherr von Holzgethan — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q673686"
+        }
+      ]
+    },
+    {
+      "id": "manfred-von-clary-aldringen",
+      "name": {
+        "en": "Count Manfred von Clary-Aldringen",
+        "fa": "مانفرد فون کلاری-آلدرینگن"
+      },
+      "born": 1852,
+      "died": 1928,
+      "wikidata": "Q78852",
+      "sources": [
+        {
+          "title": "Count Manfred von Clary-Aldringen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Manfred_von_Clary-Aldringen"
+        },
+        {
+          "title": "Count Manfred von Clary-Aldringen — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78852"
+        }
+      ]
+    },
+    {
+      "id": "max-hussarek-von-heinlein",
+      "name": {
+        "en": "Max Hussarek von Heinlein",
+        "fa": "ماکس هوسارک فون هاینلاین"
+      },
+      "born": 1865,
+      "died": 1935,
+      "wikidata": "Q78628",
+      "sources": [
+        {
+          "title": "Max Hussarek von Heinlein — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Hussarek_von_Heinlein"
+        },
+        {
+          "title": "Max Hussarek von Heinlein — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78628"
+        }
+      ]
+    },
+    {
+      "id": "max-wladimir-von-beck",
+      "name": {
+        "en": "Max Wladimir von Beck",
+        "fa": "ماکس ولادیمیر فون بک"
+      },
+      "born": 1854,
+      "died": 1943,
+      "wikidata": "Q78741",
+      "sources": [
+        {
+          "title": "Max Wladimir von Beck — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Wladimir_von_Beck"
+        },
+        {
+          "title": "Max Wladimir von Beck — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78741"
+        }
+      ]
+    },
+    {
+      "id": "michael-hainisch",
+      "name": {
+        "en": "Michael Hainisch",
+        "fa": "میشائل هاینیش"
+      },
+      "born": 1858,
+      "died": 1940,
+      "wikidata": "Q84475",
+      "sources": [
+        {
+          "title": "Michael Hainisch — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Hainisch"
+        },
+        {
+          "title": "Michael Hainisch — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84475"
+        }
+      ]
+    },
+    {
+      "id": "michael-mayr",
+      "name": {
+        "en": "Michael Mayr",
+        "fa": "میشائل مایر"
+      },
+      "born": 1864,
+      "died": 1922,
+      "wikidata": "Q11732",
+      "sources": [
+        {
+          "title": "Michael Mayr — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Mayr"
+        },
+        {
+          "title": "Michael Mayr — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11732"
+        }
+      ]
+    },
+    {
+      "id": "otto-ender",
+      "name": {
+        "en": "Otto Ender",
+        "fa": "اوتو اندر"
+      },
+      "born": 1875,
+      "died": 1960,
+      "wikidata": "Q698104",
+      "sources": [
+        {
+          "title": "Otto Ender — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_Ender"
+        },
+        {
+          "title": "Otto Ender — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q698104"
+        }
+      ]
+    },
+    {
+      "id": "paul-gautsch-von-frankenthurn",
+      "name": {
+        "en": "Paul Gautsch von Frankenthurn",
+        "fa": "پاول گاوچ فون فرانکنتورن"
+      },
+      "born": 1850,
+      "died": 1918,
+      "wikidata": "Q241524",
+      "sources": [
+        {
+          "title": "Paul Gautsch von Frankenthurn — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Gautsch_von_Frankenthurn"
+        },
+        {
+          "title": "Paul Gautsch von Frankenthurn — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q241524"
+        }
+      ]
+    },
+    {
+      "id": "richard-belcredi",
+      "name": {
+        "en": "Count Richard Belcredi",
+        "fa": "ریشارد بلکردی"
+      },
+      "born": 1823,
+      "died": 1902,
+      "wikidata": "Q78617",
+      "sources": [
+        {
+          "title": "Count Richard Belcredi — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Richard_Belcredi"
+        },
+        {
+          "title": "Count Richard Belcredi — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78617"
+        }
+      ]
+    },
+    {
+      "id": "richard-von-bienerth-schmerling",
+      "name": {
+        "en": "Count Richard von Bienerth-Schmerling",
+        "fa": "ریشارد فون بینرت-شمرلینگ"
+      },
+      "born": 1863,
+      "died": 1918,
+      "wikidata": "Q79052",
+      "sources": [
+        {
+          "title": "Count Richard von Bienerth-Schmerling — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Richard_von_Bienerth-Schmerling"
+        },
+        {
+          "title": "Count Richard von Bienerth-Schmerling — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q79052"
+        }
+      ]
+    },
+    {
+      "id": "rudolf-kirchschlager",
+      "name": {
+        "en": "Rudolf Kirchschläger",
+        "fa": "رودلف کیرشلگر"
+      },
+      "born": 1915,
+      "died": 2000,
+      "wikidata": "Q72856",
+      "sources": [
+        {
+          "title": "Rudolf Kirchschläger — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Kirchschl%C3%A4ger"
+        },
+        {
+          "title": "Rudolf Kirchschläger — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72856"
+        }
+      ]
+    },
+    {
+      "id": "rudolf-ramek",
+      "name": {
+        "en": "Rudolf Ramek",
+        "fa": "رادولف رمک"
+      },
+      "born": 1881,
+      "died": 1941,
+      "wikidata": "Q11722",
+      "sources": [
+        {
+          "title": "Rudolf Ramek — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Ramek"
+        },
+        {
+          "title": "Rudolf Ramek — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11722"
+        }
+      ]
+    },
+    {
+      "id": "sebastian-kurz",
+      "name": {
+        "en": "Sebastian Kurz",
+        "fa": "زباستیان کورتس"
+      },
+      "born": 1986,
+      "wikidata": "Q2262885",
+      "sources": [
+        {
+          "title": "Sebastian Kurz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sebastian_Kurz"
+        },
+        {
+          "title": "Sebastian Kurz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2262885"
+        }
+      ]
+    },
+    {
+      "id": "theodor-korner",
+      "name": {
+        "en": "Theodor Körner",
+        "fa": "تئودور کورنر"
+      },
+      "born": 1873,
+      "died": 1957,
+      "wikidata": "Q84204",
+      "sources": [
+        {
+          "title": "Theodor Körner (Austrian politician) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodor_K%C3%B6rner_(Austrian_politician)"
+        },
+        {
+          "title": "Theodor Körner — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84204"
+        }
+      ]
+    },
+    {
+      "id": "thomas-klestil",
+      "name": {
+        "en": "Thomas Klestil",
+        "fa": "تامس کلستیل"
+      },
+      "born": 1932,
+      "died": 2004,
+      "wikidata": "Q78490",
+      "sources": [
+        {
+          "title": "Thomas Klestil — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Klestil"
+        },
+        {
+          "title": "Thomas Klestil — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78490"
+        }
+      ]
+    },
+    {
+      "id": "viktor-klima",
+      "name": {
+        "en": "Viktor Klima",
+        "fa": "ویکتور کلیما"
+      },
+      "born": 1947,
+      "wikidata": "Q78538",
+      "sources": [
+        {
+          "title": "Viktor Klima — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Viktor_Klima"
+        },
+        {
+          "title": "Viktor Klima — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78538"
+        }
+      ]
+    },
+    {
+      "id": "werner-faymann",
+      "name": {
+        "en": "Werner Faymann",
+        "fa": "ورنر فایمان"
+      },
+      "born": 1960,
+      "wikidata": "Q53282",
+      "sources": [
+        {
+          "title": "Werner Faymann — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Werner_Faymann"
+        },
+        {
+          "title": "Werner Faymann — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q53282"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-miklas",
+      "name": {
+        "en": "Wilhelm Miklas",
+        "fa": "ویلهلم میکلاس"
+      },
+      "born": 1872,
+      "died": 1956,
+      "wikidata": "Q84263",
+      "sources": [
+        {
+          "title": "Wilhelm Miklas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_Miklas"
+        },
+        {
+          "title": "Wilhelm Miklas — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84263"
+        }
+      ]
+    },
+    {
+      "id": "wolfgang-schussel",
+      "name": {
+        "en": "Wolfgang Schüssel",
+        "fa": "ولفگانگ اشلوسل"
+      },
+      "born": 1945,
+      "wikidata": "Q2125645",
+      "sources": [
+        {
+          "title": "Wolfgang Schüssel — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wolfgang_Sch%C3%BCssel"
+        },
+        {
+          "title": "Wolfgang Schüssel — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2125645"
+        }
+      ]
+    }
+  ],
+  "lane": [
+    {
+      "country": "austria",
+      "state": "habsburg-monarchy",
+      "start": 1789,
+      "end": 1804,
+      "kind": "state",
+      "note": {
+        "en": "The lands of the House of Habsburg, shared by one ruler, who was also Holy Roman Emperor. On 11 August 1804 Francis II proclaimed the Austrian Empire.",
+        "fa": "سرزمین‌های خاندان هابسبورگ با یک فرمانروای مشترک، که امپراتور مقدس روم هم بود. فرانتس دوم در ۱۱ اوت ۱۸۰۴ امپراتوری اتریش را اعلام کرد."
+      },
+      "sources": [
+        {
+          "title": "Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Habsburg_monarchy"
+        },
+        {
+          "title": "Austrian Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "austrian-empire",
+      "start": 1804,
+      "end": 1867,
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Austrian Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "austria-hungary",
+      "start": 1867,
+      "end": 1918,
+      "kind": "state",
+      "note": {
+        "en": "Austria and Hungary each had a government of its own, and there was no common head of government. The heads of government shown are the minister-presidents of the Austrian half (Cisleithania).",
+        "fa": "اتریش و مجارستان هر یک دولت خود را داشتند و رئیس دولت مشترکی در کار نبود. رؤسای دولتی که اینجا آمده‌اند نخست‌وزیران نیمهٔ اتریشی (سیسلتنیا) هستند."
+      },
+      "sources": [
+        {
+          "title": "Austria-Hungary — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "german-austria",
+      "start": 1918,
+      "end": 1919,
+      "kind": "state",
+      "label": {
+        "en": "German-Austria (unrecognised rump state)",
+        "fa": "آلمان-اتریش (دولت تقلیل‌یافتهٔ به‌رسمیت‌شناخته‌نشده)"
+      },
+      "note": {
+        "en": "Proclaimed on 12 November 1918 for the German-speaking lands of the fallen monarchy. The Treaty of Saint-Germain of 10 September 1919 forbade the name and union with Germany; the law of 21 October 1919 renamed the state the Republic of Austria.",
+        "fa": "در ۱۲ نوامبر ۱۹۱۸ برای سرزمین‌های آلمانی‌زبانِ پادشاهی فروپاشیده اعلام شد. پیمان سن‌ژرمن در ۱۰ سپتامبر ۱۹۱۹ این نام و اتحاد با آلمان را ممنوع کرد و قانون ۲۱ اکتبر ۱۹۱۹ نام کشور را جمهوری اتریش گذاشت."
+      },
+      "sources": [
+        {
+          "title": "Republic of German-Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_German-Austria"
+        },
+        {
+          "title": "First Austrian Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Austrian_Republic"
+        },
+        {
+          "title": "Deutschösterreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Deutsch%C3%B6sterreich"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "first-austrian-republic",
+      "start": 1919,
+      "end": 1934,
+      "kind": "state",
+      "sources": [
+        {
+          "title": "First Austrian Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Austrian_Republic"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "federal-state-of-austria",
+      "start": 1934,
+      "end": 1938,
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Federal State of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": null,
+      "start": 1938,
+      "end": 1945,
+      "kind": "no-state",
+      "label": {
+        "en": "Annexed by Nazi Germany (Anschluss)",
+        "fa": "پیوست‌شده به آلمان نازی (آنشلوس)"
+      },
+      "note": {
+        "en": "No Austrian state: German troops entered on 12 March 1938 and Austria was made part of Nazi Germany on 13 March. Independence was declared again on 27 April 1945.",
+        "fa": "بدون دولت اتریشی: نیروهای آلمان در ۱۲ مارس ۱۹۳۸ وارد شدند و اتریش در ۱۳ مارس بخشی از آلمان نازی شد. استقلال در ۲۷ آوریل ۱۹۴۵ دوباره اعلام شد."
+      },
+      "sources": [
+        {
+          "title": "Anschluss — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anschluss"
+        },
+        {
+          "title": "Austria within Nazi Germany — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austria_within_Nazi_Germany"
+        },
+        {
+          "title": "Allied-occupied Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "allied-occupied-austria",
+      "start": 1945,
+      "end": 1955,
+      "kind": "occupation",
+      "note": {
+        "en": "Occupied by the Soviet Union, the United States, the United Kingdom and France, beside an Austrian government formed on 27 April 1945. The State Treaty came into force on 27 July 1955.",
+        "fa": "زیر اشغال شوروی، ایالات متحده، بریتانیا و فرانسه، در کنار دولتی اتریشی که در ۲۷ آوریل ۱۹۴۵ تشکیل شد. پیمان دولتی اتریش در ۲۷ ژوئیهٔ ۱۹۵۵ به اجرا درآمد."
+      },
+      "sources": [
+        {
+          "title": "Allied-occupied Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+        },
+        {
+          "title": "Austrian State Treaty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austrian_State_Treaty"
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "state": "second-austrian-republic",
+      "start": 1955,
+      "end": null,
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austria"
+        },
+        {
+          "title": "Austrian State Treaty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austrian_State_Treaty"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "person": "joseph-ii",
+      "state": "habsburg-monarchy",
+      "office": "head-of-state",
+      "title": {
+        "en": "Archduke of Austria, King of Hungary and Bohemia",
+        "fa": "آرشیدوک اتریش، پادشاه مجارستان و بوهم"
+      },
+      "start": 1780,
+      "end": 1790,
+      "exactStart": "1780-11-29",
+      "exactEnd": "1790-02-20",
+      "sources": [
+        {
+          "title": "Joseph II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_II"
+        },
+        {
+          "title": "Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Habsburg_monarchy"
+        }
+      ]
+    },
+    {
+      "person": "leopold-ii",
+      "state": "habsburg-monarchy",
+      "office": "head-of-state",
+      "title": {
+        "en": "Archduke of Austria, King of Hungary and Bohemia",
+        "fa": "آرشیدوک اتریش، پادشاه مجارستان و بوهم"
+      },
+      "start": 1790,
+      "end": 1792,
+      "exactStart": "1790-02-20",
+      "exactEnd": "1792-03-01",
+      "sources": [
+        {
+          "title": "Leopold II, Holy Roman Emperor — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopold_II%2C_Holy_Roman_Emperor"
+        }
+      ]
+    },
+    {
+      "person": "francis-ii",
+      "state": "habsburg-monarchy",
+      "office": "head-of-state",
+      "title": {
+        "en": "Archduke of Austria, King of Hungary and Bohemia",
+        "fa": "آرشیدوک اتریش، پادشاه مجارستان و بوهم"
+      },
+      "start": 1792,
+      "end": 1804,
+      "exactStart": "1792-03-01",
+      "exactEnd": "1804-08-11",
+      "sources": [
+        {
+          "title": "Francis II, Holy Roman Emperor — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_II%2C_Holy_Roman_Emperor"
+        }
+      ]
+    },
+    {
+      "person": "francis-ii",
+      "state": "austrian-empire",
+      "office": "head-of-state",
+      "title": {
+        "en": "Emperor of Austria (as Francis I)",
+        "fa": "امپراتور اتریش (با نام فرانتس یکم)"
+      },
+      "start": 1804,
+      "end": 1835,
+      "exactStart": "1804-08-11",
+      "exactEnd": "1835-03-02",
+      "sources": [
+        {
+          "title": "Francis II, Holy Roman Emperor — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_II%2C_Holy_Roman_Emperor"
+        },
+        {
+          "title": "Emperor of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emperor_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "klemens-von-metternich",
+      "state": "austrian-empire",
+      "office": "other",
+      "title": {
+        "en": "State Chancellor",
+        "fa": "صدراعظم کشور"
+      },
+      "start": 1821,
+      "end": 1848,
+      "exactStart": "1821-05-25",
+      "exactEnd": "1848-03-13",
+      "note": {
+        "en": "Not a head of government: he chaired the State Council, which the emperor himself headed; the office of minister-president was created on 20 March 1848. The infobox of the Austrian Empire article nevertheless lists him as the first minister-president.",
+        "fa": "رئیس دولت نبود: ریاست جلسات شورای دولتی را داشت که خود امپراتور در رأس آن بود؛ منصب نخست‌وزیری در ۲۰ مارس ۱۸۴۸ پدید آمد. با این حال جعبهٔ اطلاعات مقالهٔ امپراتوری اتریش او را نخستین نخست‌وزیر آورده است."
+      },
+      "sources": [
+        {
+          "title": "Klemens von Metternich — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Klemens_von_Metternich"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "ferdinand-i-of-austria",
+      "state": "austrian-empire",
+      "start": 1835,
+      "end": 1848,
+      "office": "head-of-state",
+      "title": {
+        "en": "Emperor of Austria",
+        "fa": "امپراتور اتریش"
+      },
+      "exactStart": "1835-03-02",
+      "exactEnd": "1848-12-02",
+      "sources": [
+        {
+          "title": "Ferdinand I of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Austria"
+        },
+        {
+          "title": "Ferdinand I of Austria — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q183579"
+        }
+      ]
+    },
+    {
+      "person": "anton-von-doblhoff-dier",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1848,
+      "exactStart": "1848-07-08",
+      "exactEnd": "1848-07-18",
+      "sources": [
+        {
+          "title": "Baron Anton von Doblhoff-Dier — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Anton_von_Doblhoff-Dier"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "franz-anton-von-kolowrat-liebsteinsky",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1848,
+      "exactStart": "1848-03-20",
+      "exactEnd": "1848-04-19",
+      "sources": [
+        {
+          "title": "Franz Anton von Kolowrat-Liebsteinsky — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Anton_von_Kolowrat-Liebsteinsky"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "franz-von-pillersdorf",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1848,
+      "exactStart": "1848-05-04",
+      "exactEnd": "1848-07-08",
+      "sources": [
+        {
+          "title": "Baron Franz von Pillersdorf — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Franz_von_Pillersdorf"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "johann-von-wessenberg-ampringen",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1848,
+      "exactStart": "1848-07-18",
+      "exactEnd": "1848-11-21",
+      "sources": [
+        {
+          "title": "Baron Johann von Wessenberg-Ampringen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Johann_von_Wessenberg-Ampringen"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "karl-ludwig-von-ficquelmont",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1848,
+      "exactStart": "1848-04-19",
+      "exactEnd": "1848-05-04",
+      "note": {
+        "en": "Dates of the English and German lists; the infobox of his English article gives 4 April 1848 as the start.",
+        "fa": "تاریخ‌ها از فهرست‌های انگلیسی و آلمانی است؛ جعبهٔ اطلاعات مقالهٔ انگلیسی او آغاز را ۴ آوریل ۱۸۴۸ می‌آورد."
+      },
+      "sources": [
+        {
+          "title": "Karl Ludwig von Ficquelmont — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Ludwig_von_Ficquelmont"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "felix-of-schwarzenberg",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1852,
+      "exactStart": "1848-11-21",
+      "exactEnd": "1852-04-05",
+      "sources": [
+        {
+          "title": "Prince Felix of Schwarzenberg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Felix_of_Schwarzenberg"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "franz-joseph-i",
+      "state": "austrian-empire",
+      "start": 1848,
+      "end": 1867,
+      "office": "head-of-state",
+      "title": {
+        "en": "Emperor of Austria",
+        "fa": "امپراتور اتریش"
+      },
+      "exactStart": "1848-12-02",
+      "sources": [
+        {
+          "title": "Franz Joseph I — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+        },
+        {
+          "title": "Franz Joseph I — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51056"
+        }
+      ]
+    },
+    {
+      "person": "karl-ferdinand-von-buol",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1852,
+      "end": 1859,
+      "exactStart": "1852-04-11",
+      "exactEnd": "1859-08-21",
+      "note": {
+        "en": "End date of the English and German lists; the infobox of his English article gives 4 May 1859. After 1852 the emperor led the ministers himself and the chairman coordinated them.",
+        "fa": "تاریخ پایان از فهرست‌های انگلیسی و آلمانی است؛ جعبهٔ اطلاعات مقالهٔ انگلیسی او ۴ مهٔ ۱۸۵۹ را می‌آورد. پس از ۱۸۵۲ خود امپراتور در رأس وزیران بود و رئیس کنفرانس آنان را هماهنگ می‌کرد."
+      },
+      "sources": [
+        {
+          "title": "Count Karl Ferdinand von Buol — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Karl_Ferdinand_von_Buol"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "johann-bernhard-von-rechberg",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1859,
+      "end": 1861,
+      "exactStart": "1859-08-21",
+      "exactEnd": "1861-02-04",
+      "sources": [
+        {
+          "title": "Count Johann Bernhard von Rechberg und Rothenlöwen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Johann_Bernhard_von_Rechberg_und_Rothenl%C3%B6wen"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "archduke-rainer-of-austria",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1861,
+      "end": 1865,
+      "exactStart": "1861-02-04",
+      "exactEnd": "1865-06-26",
+      "sources": [
+        {
+          "title": "Archduke Rainer of Austria (1827–1913) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Archduke_Rainer_of_Austria_%281827%E2%80%931913%29"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "alexander-von-mensdorff-pouilly",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1865,
+      "end": 1865,
+      "exactStart": "1865-06-26",
+      "exactEnd": "1865-07-27",
+      "sources": [
+        {
+          "title": "Alexander von Mensdorff-Pouilly, Prince von Dietrichstein zu Nikolsburg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_von_Mensdorff-Pouilly%2C_Prince_von_Dietrichstein_zu_Nikolsburg"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "richard-belcredi",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1865,
+      "end": 1867,
+      "exactStart": "1865-07-27",
+      "exactEnd": "1867-02-07",
+      "sources": [
+        {
+          "title": "Count Richard Belcredi — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Richard_Belcredi"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "friedrich-ferdinand-von-beust",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1867,
+      "end": 1867,
+      "exactEnd": "1867-12-30",
+      "note": {
+        "en": "Head of government of the Austrian half until its first own ministry under the December Constitution took office on 30 December 1867.",
+        "fa": "تا روی کار آمدن نخستین دولت جداگانهٔ نیمهٔ اتریشی بر پایهٔ قانون اساسی دسامبر، در ۳۰ دسامبر ۱۸۶۷، رئیس دولت این نیمه بود."
+      },
+      "sources": [
+        {
+          "title": "Friedrich Ferdinand von Beust — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Ferdinand_von_Beust"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "friedrich-ferdinand-von-beust",
+      "state": "austrian-empire",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chairman of the Ministers' Conference",
+        "fa": "رئیس کنفرانس وزیران"
+      },
+      "start": 1867,
+      "end": 1867,
+      "exactStart": "1867-02-07",
+      "sources": [
+        {
+          "title": "Friedrich Ferdinand von Beust — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Ferdinand_von_Beust"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten des Kaisertums Österreich — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_des_Kaisertums_%C3%96sterreich"
+        }
+      ]
+    },
+    {
+      "person": "karl-of-auersperg",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1867,
+      "end": 1868,
+      "exactStart": "1867-12-30",
+      "exactEnd": "1868-09-24",
+      "sources": [
+        {
+          "title": "Prince Karl of Auersperg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Karl_of_Auersperg"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "franz-joseph-i",
+      "state": "austria-hungary",
+      "start": 1867,
+      "end": 1916,
+      "office": "head-of-state",
+      "title": {
+        "en": "Emperor of Austria and King of Hungary",
+        "fa": "امپراتور اتریش و پادشاه مجارستان"
+      },
+      "exactEnd": "1916-11-21",
+      "sources": [
+        {
+          "title": "Franz Joseph I — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+        },
+        {
+          "title": "Franz Joseph I — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51056"
+        }
+      ]
+    },
+    {
+      "person": "eduard-taaffe",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1868,
+      "end": 1870,
+      "exactStart": "1868-09-24",
+      "exactEnd": "1870-01-15",
+      "sources": [
+        {
+          "title": "Eduard, Count of Taaffe — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eduard%2C_Count_of_Taaffe"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "ignaz-von-plener",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1870,
+      "end": 1870,
+      "exactStart": "1870-01-15",
+      "exactEnd": "1870-02-01",
+      "sources": [
+        {
+          "title": "Baron Ignaz von Plener — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baron_Ignaz_von_Plener"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "leopold-hasner-von-artha",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1870,
+      "end": 1870,
+      "exactStart": "1870-02-01",
+      "exactEnd": "1870-04-12",
+      "sources": [
+        {
+          "title": "Leopold Hasner von Artha — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopold_Hasner_von_Artha"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "alfred-jozef-potocki",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1870,
+      "end": 1871,
+      "exactStart": "1870-04-12",
+      "exactEnd": "1871-02-06",
+      "sources": [
+        {
+          "title": "Alfred Józef Potocki — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_J%C3%B3zef_Potocki"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "karl-sigmund-von-hohenwart",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1871,
+      "end": 1871,
+      "exactStart": "1871-02-06",
+      "exactEnd": "1871-10-30",
+      "sources": [
+        {
+          "title": "Count Karl Sigmund von Hohenwart — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Karl_Sigmund_von_Hohenwart"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "ludwig-von-holzgethan",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1871,
+      "end": 1871,
+      "exactStart": "1871-10-30",
+      "exactEnd": "1871-11-25",
+      "sources": [
+        {
+          "title": "Ludwig Freiherr von Holzgethan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ludwig_Freiherr_von_Holzgethan"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "adolf-of-auersperg",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1871,
+      "end": 1879,
+      "exactStart": "1871-11-25",
+      "exactEnd": "1879-02-15",
+      "sources": [
+        {
+          "title": "Prince Adolf of Auersperg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Adolf_of_Auersperg"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "karl-von-stremayr",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1879,
+      "end": 1879,
+      "exactStart": "1879-02-15",
+      "exactEnd": "1879-08-12",
+      "sources": [
+        {
+          "title": "Karl Ritter von Stremayr — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Ritter_von_Stremayr"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "eduard-taaffe",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1879,
+      "end": 1893,
+      "exactStart": "1879-08-12",
+      "exactEnd": "1893-11-11",
+      "sources": [
+        {
+          "title": "Eduard, Count of Taaffe — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eduard%2C_Count_of_Taaffe"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "alfred-iii-of-windisch-gratz",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1893,
+      "end": 1895,
+      "exactStart": "1893-11-11",
+      "exactEnd": "1895-06-19",
+      "sources": [
+        {
+          "title": "Alfred III, Prince of Windisch-Grätz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_III%2C_Prince_of_Windisch-Gr%C3%A4tz"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "erich-kielmansegg",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1895,
+      "end": 1895,
+      "exactStart": "1895-06-19",
+      "exactEnd": "1895-09-30",
+      "sources": [
+        {
+          "title": "Count Erich Kielmansegg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Erich_Kielmansegg"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "kasimir-felix-badeni",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1895,
+      "end": 1897,
+      "exactStart": "1895-09-30",
+      "exactEnd": "1897-11-30",
+      "note": {
+        "en": "The lists end his term on 30 November 1897; the infobox of his English article ends it on 28 November.",
+        "fa": "فهرست‌ها پایان دورهٔ او را ۳۰ نوامبر ۱۸۹۷ می‌آورند؛ جعبهٔ اطلاعات مقالهٔ انگلیسی او ۲۸ نوامبر را."
+      },
+      "sources": [
+        {
+          "title": "Count Kasimir Felix Badeni — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Kasimir_Felix_Badeni"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "paul-gautsch-von-frankenthurn",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1897,
+      "end": 1898,
+      "exactStart": "1897-11-30",
+      "exactEnd": "1898-03-05",
+      "sources": [
+        {
+          "title": "Paul Gautsch von Frankenthurn — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Gautsch_von_Frankenthurn"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "franz-of-thun-and-hohenstein",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1898,
+      "end": 1899,
+      "exactStart": "1898-03-05",
+      "exactEnd": "1899-10-02",
+      "sources": [
+        {
+          "title": "Franz, Prince of Thun and Hohenstein — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz%2C_Prince_of_Thun_and_Hohenstein"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "manfred-von-clary-aldringen",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1899,
+      "end": 1899,
+      "exactStart": "1899-10-02",
+      "exactEnd": "1899-12-21",
+      "sources": [
+        {
+          "title": "Count Manfred von Clary-Aldringen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Manfred_von_Clary-Aldringen"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "heinrich-von-wittek",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1899,
+      "end": 1900,
+      "exactStart": "1899-12-21",
+      "exactEnd": "1900-01-18",
+      "sources": [
+        {
+          "title": "Heinrich Ritter von Wittek — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Ritter_von_Wittek"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "ernest-von-koerber",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1900,
+      "end": 1904,
+      "exactStart": "1900-01-19",
+      "exactEnd": "1904-12-31",
+      "sources": [
+        {
+          "title": "Ernest von Koerber — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernest_von_Koerber"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "paul-gautsch-von-frankenthurn",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1904,
+      "end": 1906,
+      "exactStart": "1904-12-31",
+      "exactEnd": "1906-05-02",
+      "note": {
+        "en": "Start date of the German list and of his English infobox; the English list gives 1 January 1904, although Koerber held the office until 31 December 1904.",
+        "fa": "تاریخ آغاز از فهرست آلمانی و جعبهٔ اطلاعات مقالهٔ انگلیسی اوست؛ فهرست انگلیسی ۱ ژانویهٔ ۱۹۰۴ را می‌آورد، هرچند کوربر تا ۳۱ دسامبر ۱۹۰۴ این منصب را داشت."
+      },
+      "sources": [
+        {
+          "title": "Paul Gautsch von Frankenthurn — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Gautsch_von_Frankenthurn"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "konrad-of-hohenlohe-schillingsfurst",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1906,
+      "end": 1906,
+      "exactStart": "1906-05-02",
+      "exactEnd": "1906-06-02",
+      "sources": [
+        {
+          "title": "Prince Konrad of Hohenlohe-Schillingsfürst — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Konrad_of_Hohenlohe-Schillingsf%C3%BCrst"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "max-wladimir-von-beck",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1906,
+      "end": 1908,
+      "exactStart": "1906-06-02",
+      "exactEnd": "1908-11-15",
+      "sources": [
+        {
+          "title": "Max Wladimir von Beck — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Wladimir_von_Beck"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "richard-von-bienerth-schmerling",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1908,
+      "end": 1911,
+      "exactStart": "1908-11-15",
+      "exactEnd": "1911-06-28",
+      "sources": [
+        {
+          "title": "Count Richard von Bienerth-Schmerling — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Count_Richard_von_Bienerth-Schmerling"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "paul-gautsch-von-frankenthurn",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1911,
+      "end": 1911,
+      "exactStart": "1911-06-28",
+      "exactEnd": "1911-11-03",
+      "sources": [
+        {
+          "title": "Paul Gautsch von Frankenthurn — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Gautsch_von_Frankenthurn"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "karl-von-sturgkh",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1911,
+      "end": 1916,
+      "exactStart": "1911-11-03",
+      "exactEnd": "1916-10-21",
+      "sources": [
+        {
+          "title": "Karl von Stürgkh — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_von_St%C3%BCrgkh"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "ernest-von-koerber",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1916,
+      "end": 1916,
+      "exactStart": "1916-10-29",
+      "exactEnd": "1916-12-20",
+      "note": {
+        "en": "Start date of the German list and of his English infobox; the English list gives 21 October 1916, the day Stürgkh was killed.",
+        "fa": "تاریخ آغاز از فهرست آلمانی و جعبهٔ اطلاعات مقالهٔ انگلیسی اوست؛ فهرست انگلیسی ۲۱ اکتبر ۱۹۱۶، روز کشته شدن اشتورک، را می‌آورد."
+      },
+      "sources": [
+        {
+          "title": "Ernest von Koerber — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernest_von_Koerber"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "heinrich-clam-martinic",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1916,
+      "end": 1917,
+      "exactStart": "1916-12-20",
+      "exactEnd": "1917-06-23",
+      "sources": [
+        {
+          "title": "Heinrich Clam-Martinic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Clam-Martinic"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "charles-i-of-austria",
+      "state": "austria-hungary",
+      "start": 1916,
+      "end": 1918,
+      "office": "head-of-state",
+      "title": {
+        "en": "Emperor of Austria and King of Hungary",
+        "fa": "امپراتور اتریش و پادشاه مجارستان"
+      },
+      "exactStart": "1916-11-21",
+      "exactEnd": "1918-11-12",
+      "sources": [
+        {
+          "title": "Charles I of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_I_of_Austria"
+        },
+        {
+          "title": "Charles I of Austria — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51068"
+        }
+      ]
+    },
+    {
+      "person": "ernst-seidler-von-feuchtenegg",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1917,
+      "end": 1918,
+      "exactStart": "1917-06-23",
+      "exactEnd": "1918-07-25",
+      "note": {
+        "en": "End date of the German list and of his successor's English infobox; the English list gives 27 July 1918.",
+        "fa": "تاریخ پایان از فهرست آلمانی و جعبهٔ اطلاعات جانشین او در ویکی‌پدیای انگلیسی است؛ فهرست انگلیسی ۲۷ ژوئیهٔ ۱۹۱۸ را می‌آورد."
+      },
+      "sources": [
+        {
+          "title": "Ernst Seidler von Feuchtenegg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernst_Seidler_von_Feuchtenegg"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "heinrich-lammasch",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1918,
+      "end": 1918,
+      "exactStart": "1918-10-27",
+      "exactEnd": "1918-11-11",
+      "sources": [
+        {
+          "title": "Heinrich Lammasch — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Lammasch"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "max-hussarek-von-heinlein",
+      "state": "austria-hungary",
+      "office": "head-of-government",
+      "title": {
+        "en": "Minister-President of Austria (Cisleithania)",
+        "fa": "نخست‌وزیر اتریش (سیسلتنیا)"
+      },
+      "start": 1918,
+      "end": 1918,
+      "exactStart": "1918-07-25",
+      "exactEnd": "1918-10-27",
+      "sources": [
+        {
+          "title": "Max Hussarek von Heinlein — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Hussarek_von_Heinlein"
+        },
+        {
+          "title": "List of minister-presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+        },
+        {
+          "title": "Liste der Ministerpräsidenten Österreich-Ungarns (1867–1918) — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Ministerpr%C3%A4sidenten_%C3%96sterreich-Ungarns_%281867%E2%80%931918%29"
+        }
+      ]
+    },
+    {
+      "person": "karl-renner",
+      "state": "german-austria",
+      "office": "head-of-government",
+      "title": {
+        "en": "State Chancellor",
+        "fa": "صدراعظم کشور"
+      },
+      "start": 1918,
+      "end": 1919,
+      "exactStart": "1918-10-30",
+      "exactEnd": "1919-10-21",
+      "sources": [
+        {
+          "title": "Karl Renner — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Renner"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "karl-seitz",
+      "state": "german-austria",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the National Assembly (de facto head of state)",
+        "fa": "رئیس مجلس ملی (رئیس دوفاکتوی کشور)"
+      },
+      "start": 1918,
+      "end": 1919,
+      "exactStart": "1918-11-12",
+      "note": {
+        "en": "Until March 1919 the three equal presidents of the Provisional National Assembly (Seitz, Franz Dinghofer and, first Jodok Fink, then Johann Hauser) were head of state together, at the head of the State Council; from 15 March 1919 Seitz was so alone.",
+        "fa": "تا مارس ۱۹۱۹ سه رئیس هم‌رتبهٔ مجلس ملی موقت (زایتس، فرانتس دینگهوفر و نخست یودوک فینک و سپس یوهان هاوزر) در رأس شورای دولتی با هم رئیس کشور بودند؛ از ۱۵ مارس ۱۹۱۹ زایتس به‌تنهایی."
+      },
+      "sources": [
+        {
+          "title": "Karl Seitz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Seitz"
+        },
+        {
+          "title": "President of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/President_of_Austria"
+        },
+        {
+          "title": "State Council (German-Austria) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/State_Council_%28German-Austria%29"
+        }
+      ]
+    },
+    {
+      "person": "karl-renner",
+      "state": "first-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "State Chancellor",
+        "fa": "صدراعظم کشور"
+      },
+      "start": 1919,
+      "end": 1920,
+      "exactStart": "1919-10-21",
+      "exactEnd": "1920-07-07",
+      "sources": [
+        {
+          "title": "Karl Renner — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Renner"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "karl-seitz",
+      "state": "first-austrian-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the National Assembly (de facto head of state)",
+        "fa": "رئیس مجلس ملی (رئیس دوفاکتوی کشور)"
+      },
+      "start": 1919,
+      "end": 1920,
+      "exactEnd": "1920-12-09",
+      "note": {
+        "en": "The office of Federal President was created on 10 November 1920; the list of presidents counts Seitz from that day, and Michael Hainisch was the first to be elected.",
+        "fa": "منصب ریاست‌جمهوری فدرال در ۱۰ نوامبر ۱۹۲۰ پدید آمد؛ فهرست رؤسای جمهور زایتس را از همان روز می‌شمارد و میشائل هاینیش نخستین رئیس‌جمهور برگزیده بود."
+      },
+      "sources": [
+        {
+          "title": "Karl Seitz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Seitz"
+        },
+        {
+          "title": "President of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/President_of_Austria"
+        },
+        {
+          "title": "List of presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "michael-mayr",
+      "state": "first-austrian-republic",
+      "start": 1920,
+      "end": 1921,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1920-07-07",
+      "exactEnd": "1921-06-21",
+      "sources": [
+        {
+          "title": "Michael Mayr — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Mayr"
+        },
+        {
+          "title": "Michael Mayr — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11732"
+        }
+      ]
+    },
+    {
+      "person": "michael-hainisch",
+      "state": "first-austrian-republic",
+      "start": 1920,
+      "end": 1928,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1920-12-09",
+      "exactEnd": "1928-12-10",
+      "sources": [
+        {
+          "title": "Michael Hainisch — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Hainisch"
+        },
+        {
+          "title": "Michael Hainisch — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84475"
+        }
+      ]
+    },
+    {
+      "person": "johannes-schober",
+      "state": "first-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1921,
+      "end": 1922,
+      "exactStart": "1921-06-21",
+      "exactEnd": "1922-05-31",
+      "note": {
+        "en": "Walter Breisky was acting chancellor for one day, 26–27 January 1922, between Schober's first two cabinets.",
+        "fa": "والتر بریسکی یک روز، ۲۶ تا ۲۷ ژانویهٔ ۱۹۲۲، میان دو کابینهٔ نخست شوبر سرپرست صدارت بود."
+      },
+      "sources": [
+        {
+          "title": "Johannes Schober — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johannes_Schober"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "ignaz-seipel",
+      "state": "first-austrian-republic",
+      "start": 1922,
+      "end": 1924,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1922-05-31",
+      "exactEnd": "1924-11-20",
+      "sources": [
+        {
+          "title": "Ignaz Seipel — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ignaz_Seipel"
+        },
+        {
+          "title": "Ignaz Seipel — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78720"
+        }
+      ]
+    },
+    {
+      "person": "rudolf-ramek",
+      "state": "first-austrian-republic",
+      "start": 1924,
+      "end": 1926,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1924-11-20",
+      "exactEnd": "1926-10-20",
+      "sources": [
+        {
+          "title": "Rudolf Ramek — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Ramek"
+        },
+        {
+          "title": "Rudolf Ramek — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11722"
+        }
+      ]
+    },
+    {
+      "person": "ignaz-seipel",
+      "state": "first-austrian-republic",
+      "start": 1926,
+      "end": 1929,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1926-10-20",
+      "exactEnd": "1929-05-04",
+      "sources": [
+        {
+          "title": "Ignaz Seipel — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ignaz_Seipel"
+        },
+        {
+          "title": "Ignaz Seipel — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78720"
+        }
+      ]
+    },
+    {
+      "person": "wilhelm-miklas",
+      "state": "first-austrian-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "start": 1928,
+      "end": 1934,
+      "exactStart": "1928-12-10",
+      "sources": [
+        {
+          "title": "Wilhelm Miklas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_Miklas"
+        },
+        {
+          "title": "List of presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "ernst-streeruwitz",
+      "state": "first-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1929,
+      "end": 1929,
+      "exactStart": "1929-05-04",
+      "exactEnd": "1929-09-26",
+      "sources": [
+        {
+          "title": "Ernst Streeruwitz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernst_Streeruwitz"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "johannes-schober",
+      "state": "first-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1929,
+      "end": 1930,
+      "exactStart": "1929-09-26",
+      "exactEnd": "1930-09-30",
+      "sources": [
+        {
+          "title": "Johannes Schober — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johannes_Schober"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "carl-vaugoin",
+      "state": "first-austrian-republic",
+      "start": 1930,
+      "end": 1930,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1930-09-30",
+      "exactEnd": "1930-12-04",
+      "sources": [
+        {
+          "title": "Carl Vaugoin — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_Vaugoin"
+        },
+        {
+          "title": "Carl Vaugoin — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q683400"
+        }
+      ]
+    },
+    {
+      "person": "otto-ender",
+      "state": "first-austrian-republic",
+      "start": 1930,
+      "end": 1931,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1930-12-04",
+      "exactEnd": "1931-06-20",
+      "sources": [
+        {
+          "title": "Otto Ender — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_Ender"
+        },
+        {
+          "title": "Otto Ender — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q698104"
+        }
+      ]
+    },
+    {
+      "person": "karl-buresch",
+      "state": "first-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1931,
+      "end": 1932,
+      "exactStart": "1931-06-20",
+      "exactEnd": "1932-05-20",
+      "sources": [
+        {
+          "title": "Karl Buresch — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Buresch"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "engelbert-dollfuss",
+      "state": "first-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1932,
+      "end": 1934,
+      "exactStart": "1932-05-20",
+      "sources": [
+        {
+          "title": "Engelbert Dollfuss — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Engelbert_Dollfuss"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "engelbert-dollfuss",
+      "state": "federal-state-of-austria",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1934,
+      "end": 1934,
+      "exactEnd": "1934-07-25",
+      "sources": [
+        {
+          "title": "Engelbert Dollfuss — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Engelbert_Dollfuss"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        },
+        {
+          "title": "Federal State of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "kurt-schuschnigg",
+      "state": "federal-state-of-austria",
+      "start": 1934,
+      "end": 1938,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1934-07-29",
+      "exactEnd": "1938-03-11",
+      "sources": [
+        {
+          "title": "Kurt Schuschnigg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Schuschnigg"
+        },
+        {
+          "title": "Kurt Schuschnigg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q738635"
+        }
+      ]
+    },
+    {
+      "person": "wilhelm-miklas",
+      "state": "federal-state-of-austria",
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "start": 1934,
+      "end": 1938,
+      "exactEnd": "1938-03-13",
+      "sources": [
+        {
+          "title": "Wilhelm Miklas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_Miklas"
+        },
+        {
+          "title": "List of presidents of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Austria"
+        },
+        {
+          "title": "Federal State of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "arthur-seyss-inquart",
+      "state": "federal-state-of-austria",
+      "start": 1938,
+      "end": 1938,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1938-03-11",
+      "exactEnd": "1938-03-13",
+      "sources": [
+        {
+          "title": "Arthur Seyss-Inquart — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Seyss-Inquart"
+        },
+        {
+          "title": "Arthur Seyss-Inquart — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q650219"
+        }
+      ]
+    },
+    {
+      "person": "karl-renner",
+      "state": "allied-occupied-austria",
+      "office": "head-of-government",
+      "title": {
+        "en": "State Chancellor",
+        "fa": "صدراعظم کشور"
+      },
+      "start": 1945,
+      "end": 1945,
+      "exactStart": "1945-04-27",
+      "exactEnd": "1945-12-20",
+      "sources": [
+        {
+          "title": "Karl Renner — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Renner"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        },
+        {
+          "title": "Provisorische Staatsregierung Renner 1945 — de.wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Provisorische_Staatsregierung_Renner_1945"
+        }
+      ]
+    },
+    {
+      "person": "karl-renner",
+      "state": "allied-occupied-austria",
+      "start": 1945,
+      "end": 1950,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1945-12-20",
+      "exactEnd": "1950-12-31",
+      "sources": [
+        {
+          "title": "Karl Renner — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Renner"
+        },
+        {
+          "title": "Karl Renner — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11726"
+        }
+      ]
+    },
+    {
+      "person": "leopold-figl",
+      "state": "allied-occupied-austria",
+      "start": 1945,
+      "end": 1953,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1945-12-20",
+      "exactEnd": "1953-04-02",
+      "sources": [
+        {
+          "title": "Leopold Figl — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopold_Figl"
+        },
+        {
+          "title": "Leopold Figl — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11715"
+        }
+      ]
+    },
+    {
+      "person": "theodor-korner",
+      "state": "allied-occupied-austria",
+      "start": 1951,
+      "end": 1955,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1951-06-21",
+      "sources": [
+        {
+          "title": "Theodor Körner (Austrian politician) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodor_K%C3%B6rner_(Austrian_politician)"
+        },
+        {
+          "title": "Theodor Körner — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84204"
+        }
+      ]
+    },
+    {
+      "person": "julius-raab",
+      "state": "allied-occupied-austria",
+      "start": 1953,
+      "end": 1955,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1953-04-02",
+      "sources": [
+        {
+          "title": "Julius Raab — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julius_Raab"
+        },
+        {
+          "title": "Julius Raab — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78539"
+        }
+      ]
+    },
+    {
+      "person": "theodor-korner",
+      "state": "second-austrian-republic",
+      "start": 1955,
+      "end": 1957,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactEnd": "1957-01-04",
+      "sources": [
+        {
+          "title": "Theodor Körner (Austrian politician) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodor_K%C3%B6rner_(Austrian_politician)"
+        },
+        {
+          "title": "Theodor Körner — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84204"
+        }
+      ]
+    },
+    {
+      "person": "julius-raab",
+      "state": "second-austrian-republic",
+      "start": 1955,
+      "end": 1961,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactEnd": "1961-04-11",
+      "sources": [
+        {
+          "title": "Julius Raab — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julius_Raab"
+        },
+        {
+          "title": "Julius Raab — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78539"
+        }
+      ]
+    },
+    {
+      "person": "adolf-scharf",
+      "state": "second-austrian-republic",
+      "start": 1957,
+      "end": 1965,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1957-05-22",
+      "exactEnd": "1965-02-28",
+      "sources": [
+        {
+          "title": "Adolf Schärf — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Sch%C3%A4rf"
+        },
+        {
+          "title": "Adolf Schärf — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72898"
+        }
+      ]
+    },
+    {
+      "person": "alfons-gorbach",
+      "state": "second-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1961,
+      "end": 1964,
+      "exactStart": "1961-04-11",
+      "exactEnd": "1964-04-02",
+      "sources": [
+        {
+          "title": "Alfons Gorbach — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfons_Gorbach"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "josef-klaus",
+      "state": "second-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1964,
+      "end": 1970,
+      "exactStart": "1964-04-02",
+      "exactEnd": "1970-04-21",
+      "sources": [
+        {
+          "title": "Josef Klaus — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Josef_Klaus"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "franz-jonas",
+      "state": "second-austrian-republic",
+      "start": 1965,
+      "end": 1974,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1965-06-09",
+      "exactEnd": "1974-04-24",
+      "sources": [
+        {
+          "title": "Franz Jonas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Jonas"
+        },
+        {
+          "title": "Franz Jonas — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13014"
+        }
+      ]
+    },
+    {
+      "person": "bruno-kreisky",
+      "state": "second-austrian-republic",
+      "start": 1970,
+      "end": 1983,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1970-04-21",
+      "exactEnd": "1983-05-24",
+      "sources": [
+        {
+          "title": "Bruno Kreisky — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bruno_Kreisky"
+        },
+        {
+          "title": "Bruno Kreisky — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q44517"
+        }
+      ]
+    },
+    {
+      "person": "rudolf-kirchschlager",
+      "state": "second-austrian-republic",
+      "start": 1974,
+      "end": 1986,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1974-07-08",
+      "exactEnd": "1986-07-08",
+      "sources": [
+        {
+          "title": "Rudolf Kirchschläger — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Kirchschl%C3%A4ger"
+        },
+        {
+          "title": "Rudolf Kirchschläger — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72856"
+        }
+      ]
+    },
+    {
+      "person": "fred-sinowatz",
+      "state": "second-austrian-republic",
+      "start": 1983,
+      "end": 1986,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1983-05-24",
+      "exactEnd": "1986-06-16",
+      "sources": [
+        {
+          "title": "Fred Sinowatz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fred_Sinowatz"
+        },
+        {
+          "title": "Fred Sinowatz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84190"
+        }
+      ]
+    },
+    {
+      "person": "kurt-waldheim",
+      "state": "second-austrian-republic",
+      "start": 1986,
+      "end": 1992,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1986-07-08",
+      "exactEnd": "1992-07-08",
+      "sources": [
+        {
+          "title": "Kurt Waldheim — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Waldheim"
+        },
+        {
+          "title": "Kurt Waldheim — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1260"
+        }
+      ]
+    },
+    {
+      "person": "franz-vranitzky",
+      "state": "second-austrian-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "start": 1986,
+      "end": 1997,
+      "exactStart": "1986-06-16",
+      "exactEnd": "1997-01-28",
+      "sources": [
+        {
+          "title": "Franz Vranitzky — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_Vranitzky"
+        },
+        {
+          "title": "List of chancellors of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_chancellors_of_Austria"
+        }
+      ]
+    },
+    {
+      "person": "thomas-klestil",
+      "state": "second-austrian-republic",
+      "start": 1992,
+      "end": 2004,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "1992-07-08",
+      "exactEnd": "2004-07-06",
+      "sources": [
+        {
+          "title": "Thomas Klestil — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Klestil"
+        },
+        {
+          "title": "Thomas Klestil — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78490"
+        }
+      ]
+    },
+    {
+      "person": "viktor-klima",
+      "state": "second-austrian-republic",
+      "start": 1997,
+      "end": 2000,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "1997-01-28",
+      "exactEnd": "2000-02-04",
+      "sources": [
+        {
+          "title": "Viktor Klima — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Viktor_Klima"
+        },
+        {
+          "title": "Viktor Klima — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78538"
+        }
+      ]
+    },
+    {
+      "person": "wolfgang-schussel",
+      "state": "second-austrian-republic",
+      "start": 2000,
+      "end": 2007,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2000-02-04",
+      "exactEnd": "2007-01-11",
+      "sources": [
+        {
+          "title": "Wolfgang Schüssel — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wolfgang_Sch%C3%BCssel"
+        },
+        {
+          "title": "Wolfgang Schüssel — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2125645"
+        }
+      ]
+    },
+    {
+      "person": "heinz-fischer",
+      "state": "second-austrian-republic",
+      "start": 2004,
+      "end": 2016,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "2004-07-08",
+      "exactEnd": "2016-07-08",
+      "sources": [
+        {
+          "title": "Heinz Fischer — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinz_Fischer"
+        },
+        {
+          "title": "Heinz Fischer — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11753"
+        }
+      ]
+    },
+    {
+      "person": "alfred-gusenbauer",
+      "state": "second-austrian-republic",
+      "start": 2007,
+      "end": 2008,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2007-01-11",
+      "exactEnd": "2008-12-02",
+      "sources": [
+        {
+          "title": "Alfred Gusenbauer — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_Gusenbauer"
+        },
+        {
+          "title": "Alfred Gusenbauer — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q260037"
+        }
+      ]
+    },
+    {
+      "person": "werner-faymann",
+      "state": "second-austrian-republic",
+      "start": 2008,
+      "end": 2016,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2008-12-02",
+      "exactEnd": "2016-05-09",
+      "sources": [
+        {
+          "title": "Werner Faymann — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Werner_Faymann"
+        },
+        {
+          "title": "Werner Faymann — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q53282"
+        }
+      ]
+    },
+    {
+      "person": "christian-kern",
+      "state": "second-austrian-republic",
+      "start": 2016,
+      "end": 2017,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2016-05-17",
+      "exactEnd": "2017-12-18",
+      "sources": [
+        {
+          "title": "Christian Kern — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Kern"
+        },
+        {
+          "title": "Christian Kern — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18135060"
+        }
+      ]
+    },
+    {
+      "person": "sebastian-kurz",
+      "state": "second-austrian-republic",
+      "start": 2017,
+      "end": 2019,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2017-12-18",
+      "exactEnd": "2019-05-28",
+      "sources": [
+        {
+          "title": "Sebastian Kurz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sebastian_Kurz"
+        },
+        {
+          "title": "Sebastian Kurz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2262885"
+        }
+      ]
+    },
+    {
+      "person": "alexander-van-der-bellen",
+      "state": "second-austrian-republic",
+      "start": 2017,
+      "end": null,
+      "office": "head-of-state",
+      "title": {
+        "en": "Federal President",
+        "fa": "رئیس‌جمهور فدرال"
+      },
+      "exactStart": "2017-01-26",
+      "sources": [
+        {
+          "title": "Alexander Van der Bellen — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+        },
+        {
+          "title": "Alexander Van der Bellen — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78869"
+        }
+      ]
+    },
+    {
+      "person": "brigitte-bierlein",
+      "state": "second-austrian-republic",
+      "start": 2019,
+      "end": 2020,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2019-06-03",
+      "exactEnd": "2020-01-07",
+      "sources": [
+        {
+          "title": "Brigitte Bierlein — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brigitte_Bierlein"
+        },
+        {
+          "title": "Brigitte Bierlein — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q916162"
+        }
+      ]
+    },
+    {
+      "person": "sebastian-kurz",
+      "state": "second-austrian-republic",
+      "start": 2020,
+      "end": 2021,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2020-01-07",
+      "exactEnd": "2021-10-11",
+      "sources": [
+        {
+          "title": "Sebastian Kurz — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sebastian_Kurz"
+        },
+        {
+          "title": "Sebastian Kurz — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2262885"
+        }
+      ]
+    },
+    {
+      "person": "alexander-schallenberg",
+      "state": "second-austrian-republic",
+      "start": 2021,
+      "end": 2021,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2021-10-11",
+      "exactEnd": "2021-12-06",
+      "sources": [
+        {
+          "title": "Alexander Schallenberg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Schallenberg"
+        },
+        {
+          "title": "Alexander Schallenberg — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q64168538"
+        }
+      ]
+    },
+    {
+      "person": "karl-nehammer",
+      "state": "second-austrian-republic",
+      "start": 2021,
+      "end": 2025,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2021-12-06",
+      "exactEnd": "2025-01-10",
+      "sources": [
+        {
+          "title": "Karl Nehammer — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Nehammer"
+        },
+        {
+          "title": "Karl Nehammer — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q42860944"
+        }
+      ]
+    },
+    {
+      "person": "christian-stocker",
+      "state": "second-austrian-republic",
+      "start": 2025,
+      "end": null,
+      "office": "head-of-government",
+      "title": {
+        "en": "Federal Chancellor",
+        "fa": "صدراعظم فدرال"
+      },
+      "exactStart": "2025-03-03",
+      "sources": [
+        {
+          "title": "Christian Stocker — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Stocker"
+        },
+        {
+          "title": "Christian Stocker — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q64576653"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "state": "habsburg-monarchy",
+      "file": "Banner of the Holy Roman Emperor with haloes (1430-1806).svg",
+      "name": {
+        "en": "Imperial banner",
+        "fa": "بیرق امپراتوری"
+      },
+      "start": 1526,
+      "end": 1804,
+      "certainty": "reconstructed",
+      "license": "CC BY-SA 3.0",
+      "attribution": "David Liuzzo, eagle by N3MO",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Banner of the Holy Roman Emperor with haloes (1430-1806).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg"
+        },
+        {
+          "title": "Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Habsburg_monarchy"
+        },
+        {
+          "title": "Flag of the Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_the_Habsburg_monarchy"
+        }
+      ],
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sha1": "d2f3d0bb900f561438ab204c3721ee3935d0dd87",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "austrian-empire",
+      "file": "Flag of the Habsburg Monarchy.svg",
+      "name": {
+        "en": "Black and yellow flag of the Habsburgs",
+        "fa": "پرچم سیاه و زرد هابسبورگ"
+      },
+      "start": 1804,
+      "end": 1867,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "ThrashedParanoid and Peregrine981",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of the Habsburg Monarchy.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Habsburg_Monarchy.svg"
+        },
+        {
+          "title": "Flag of the Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_the_Habsburg_monarchy"
+        },
+        {
+          "title": "Austrian Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+        }
+      ],
+      "sha1": "fd234d9f9091a4e1ee357a8deebf3b406f24e8c9",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "austria-hungary",
+      "file": "Flag of the Habsburg Monarchy.svg",
+      "name": {
+        "en": "Flag of the Austrian half; Austria-Hungary had no common flag",
+        "fa": "پرچم نیمهٔ اتریشی؛ اتریش-مجارستان پرچم مشترکی نداشت"
+      },
+      "start": 1867,
+      "end": 1918,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "ThrashedParanoid and Peregrine981",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of the Habsburg Monarchy.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Habsburg_Monarchy.svg"
+        },
+        {
+          "title": "Flag of the Habsburg monarchy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_the_Habsburg_monarchy"
+        },
+        {
+          "title": "Flags of Austria-Hungary — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flags_of_Austria-Hungary"
+        }
+      ],
+      "sha1": "fd234d9f9091a4e1ee357a8deebf3b406f24e8c9",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "german-austria",
+      "file": "Flag of Austria (1230–1934, 1945–2000).svg",
+      "start": 1918,
+      "end": 1919,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "SpinnerLaserzthe2nd",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of Austria (1230–1934, 1945–2000).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria_%281230%E2%80%931934%2C_1945%E2%80%932000%29.svg"
+        },
+        {
+          "title": "Republic of German-Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_German-Austria"
+        }
+      ],
+      "sha1": "d75f70bc1469eca61089007d3fde246d50487849",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "first-austrian-republic",
+      "file": "Flag of Austria (1230–1934, 1945–2000).svg",
+      "start": 1919,
+      "end": 1934,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "SpinnerLaserzthe2nd",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of Austria (1230–1934, 1945–2000).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria_%281230%E2%80%931934%2C_1945%E2%80%932000%29.svg"
+        },
+        {
+          "title": "First Austrian Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Austrian_Republic"
+        }
+      ],
+      "sha1": "d75f70bc1469eca61089007d3fde246d50487849",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "federal-state-of-austria",
+      "file": "State flag of Austria (1934–1938).svg",
+      "name": {
+        "en": "State flag",
+        "fa": "پرچم دولتی"
+      },
+      "start": 1934,
+      "end": 1938,
+      "certainty": "documented",
+      "license": "CC BY-SA 3.0",
+      "attribution": "R-41; coat of arms by David Liuzzo",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:State flag of Austria (1934–1938).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:State_flag_of_Austria_%281934%E2%80%931938%29.svg"
+        },
+        {
+          "title": "Federal State of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+        }
+      ],
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sha1": "fc776fbccfe7d764598441fc8a57a1674e51429c",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "allied-occupied-austria",
+      "file": "Flag of Austria (1230–1934, 1945–2000).svg",
+      "start": 1945,
+      "end": 1955,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "SpinnerLaserzthe2nd",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of Austria (1230–1934, 1945–2000).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria_%281230%E2%80%931934%2C_1945%E2%80%932000%29.svg"
+        },
+        {
+          "title": "Allied-occupied Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+        }
+      ],
+      "sha1": "d75f70bc1469eca61089007d3fde246d50487849",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "second-austrian-republic",
+      "file": "Flag of Austria (1230–1934, 1945–2000).svg",
+      "start": 1955,
+      "end": 2000,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "SpinnerLaserzthe2nd",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of Austria (1230–1934, 1945–2000).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria_%281230%E2%80%931934%2C_1945%E2%80%932000%29.svg"
+        },
+        {
+          "title": "Flag of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Austria"
+        }
+      ],
+      "sha1": "d75f70bc1469eca61089007d3fde246d50487849",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "second-austrian-republic",
+      "file": "Flag of Austria (2000–2018).svg",
+      "start": 2000,
+      "end": 2018,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Informationsdienst des BM für Landesverteidigung",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of Austria (2000–2018).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria_%282000%E2%80%932018%29.svg"
+        },
+        {
+          "title": "Flag of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Austria"
+        }
+      ],
+      "sha1": "4bae14ed757a39edfc15f84299e49a1761982950",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "state": "second-austrian-republic",
+      "file": "Flag of Austria.svg",
+      "start": 2018,
+      "end": null,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Bundesministerium für Landesverteidigung",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "File:Flag of Austria.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+        },
+        {
+          "title": "Flag of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Austria"
+        }
+      ],
+      "sha1": "6183e2da9a0264dc227387294332895f1da4b9bf",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "narratives": []
+}

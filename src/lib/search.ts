@@ -62,6 +62,43 @@ export function buildSearchIndex(countries: CountrySummary[]): SearchEntry[] {
   }));
 }
 
+/** A ruler of one country, with the years from the first reign to the last (a state may change in between). */
+export type RulerEntry = { country: string; person: string; reigns: { start: number; end: number | null }[]; names: string[]; sounds: string[] };
+
+export function buildRulerIndex(countries: CountrySummary[]): RulerEntry[] {
+  return countries.flatMap((c) => {
+    const rulers = new Map<string, RulerEntry>();
+    for (const r of c.reigns) {
+      const known = rulers.get(r.person);
+      if (known) known.reigns.push({ start: r.start, end: r.end });
+      else rulers.set(r.person, { country: c.id, person: r.person, reigns: [{ start: r.start, end: r.end }], names: [r.name.en, r.name.fa].map(fold), sounds: latinWords([r.name.en]) });
+    }
+    return [...rulers.values()];
+  });
+}
+
+/** SH-3: rulers by name, from two letters on: the start of a name, the start of a word in it, then "sounds like". */
+export function searchRulers(index: RulerEntry[], query: string, limit = 6): RulerEntry[] {
+  const q = fold(query);
+  if (q.length < 2) return [];
+  const heard = /[a-z]/.test(q) ? q.split(" ").map(sound).filter((w) => w.length >= SOUND_MIN) : [];
+  const ranked = index.map((entry) => ({
+    entry,
+    rank:
+      entry.names.some((n) => n.startsWith(q)) ? 0
+      : entry.names.some((n) => n.includes(` ${q}`) || n.includes(`-${q}`)) ? 1
+      : heard.length > 0 && heard.every((h) => entry.sounds.some((w) => w.startsWith(h))) ? 2
+      : -1,
+  }));
+  // A likeness in sound is offered only when nothing is spelled that way.
+  const spelled = ranked.some((r) => r.rank === 0 || r.rank === 1);
+  return ranked
+    .filter((r) => r.rank !== -1 && (r.rank !== 2 || !spelled))
+    .sort((a, b) => a.rank - b.rank)
+    .slice(0, limit)
+    .map((r) => r.entry);
+}
+
 /** Ids in the index's order, best matches first: name prefix, name, aliases and states, then "sounds like". */
 export function searchCountries(index: SearchEntry[], query: string): string[] {
   const q = fold(query);

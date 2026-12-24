@@ -3,12 +3,12 @@
 import { useEffect, useEffectEvent, useId, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { FlagImage } from "@/components/flag-image";
-import { displayYear, type CalendarLocale } from "@/lib/calendar";
+import { displayRange, displayYear, type CalendarLocale } from "@/lib/calendar";
 import { covers } from "@/lib/data/query";
 import type { Presets } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { OPEN_SEARCH_EVENT } from "@/lib/site";
-import { buildSearchIndex, searchCountries } from "@/lib/search";
+import { buildRulerIndex, buildSearchIndex, searchCountries, searchRulers, type RulerEntry } from "@/lib/search";
 import { prefetchCountryFile } from "./use-country-files";
 
 type Props = {
@@ -24,10 +24,12 @@ type Props = {
   compareWith: string | null;
   onToggle: (id: string) => void;
   onPreset: (ids: string[]) => void;
+  /** SH-3: compare by this ruler, adding the country's lane if it is not on screen. */
+  onRuler: (country: string, person: string, year: number) => void;
 };
 
 /** AC-1 … AC-5: the Add-country dialog, with its trigger and lane counter. */
-export function AddCountry({ countries, urls, lanes, max, year, locale, presets, compareWith, onToggle, onPreset }: Props) {
+export function AddCountry({ countries, urls, lanes, max, year, locale, presets, compareWith, onToggle, onPreset, onRuler }: Props) {
   const t = useTranslations("add");
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
@@ -38,7 +40,10 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
 
   const index = useMemo(() => buildSearchIndex([...countries.values()]), [countries]);
   const results = searchCountries(index, query);
-  const current = Math.min(active, Math.max(results.length - 1, 0));
+  const rulerIndex = useMemo(() => buildRulerIndex([...countries.values()]), [countries]);
+  const rulers = searchRulers(rulerIndex, query);
+  const total = results.length + rulers.length;
+  const current = Math.min(active, Math.max(total - 1, 0));
   const full = lanes.length >= max;
   const nameOf = (id: string) => countries.get(id)?.name[locale] ?? id;
   const counter = t("counter", { count: lanes.length, max });
@@ -55,7 +60,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
   };
 
   // Start loading the highlighted country, so it is usually there by the time it is added.
-  const highlighted = results[current];
+  const highlighted = results[current] ?? rulers[current - results.length]?.country;
   useEffect(() => {
     if (highlighted) prefetchCountryFile(highlighted, urls[highlighted]);
   }, [highlighted, urls]);
@@ -93,6 +98,17 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
 
   const toggle = (id: string) => {
     if (lanes.includes(id) || !full) onToggle(id);
+  };
+
+  const pickRuler = (r: RulerEntry) => {
+    if (full && !lanes.includes(r.country)) return;
+    // The year stays if this ruler already ruled in it; otherwise it moves to the start of the reign.
+    onRuler(r.country, r.person, r.reigns.some((reign) => covers(reign, year)) ? year : r.reigns[0].start);
+    close();
+  };
+  const pick = (i: number) => {
+    if (results[i]) toggle(results[i]);
+    else if (rulers[i - results.length]) pickRuler(rulers[i - results.length]);
   };
 
   const suggestions = (compareWith ? (presets.oftenCompared[compareWith] ?? []) : []).filter(
@@ -156,7 +172,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
               role="combobox"
               aria-expanded="true"
               aria-controls={listId}
-              aria-activedescendant={results.length > 0 ? `${listId}-${current}` : undefined}
+              aria-activedescendant={total > 0 ? `${listId}-${current}` : undefined}
               aria-autocomplete="list"
               aria-label={t("search")}
               placeholder={t("search")}
@@ -168,11 +184,11 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                 setActive(0);
               }}
               onKeyDown={(e) => {
-                if (e.key === "ArrowDown") setActive(Math.min(current + 1, results.length - 1));
+                if (e.key === "ArrowDown") setActive(Math.min(current + 1, total - 1));
                 else if (e.key === "ArrowUp") setActive(Math.max(current - 1, 0));
-                else if (e.key === "Home" && results.length > 0) setActive(0);
-                else if (e.key === "End" && results.length > 0) setActive(results.length - 1);
-                else if (e.key === "Enter" && results[current]) toggle(results[current]);
+                else if (e.key === "Home" && total > 0) setActive(0);
+                else if (e.key === "End" && total > 0) setActive(total - 1);
+                else if (e.key === "Enter" && total > 0) pick(current);
                 else return;
                 e.preventDefault();
               }}
@@ -232,8 +248,41 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
                   </li>
                 );
               })}
+              {rulers.map((r, j) => {
+                const i = results.length + j;
+                const reign = countries.get(r.country)!.reigns.find((x) => x.person === r.person)!;
+                const blocked = full && !lanes.includes(r.country);
+                const years = { start: r.reigns[0].start, end: r.reigns.at(-1)!.end };
+                return (
+                  <li
+                    key={`${r.country}-${r.person}`}
+                    id={`${listId}-${i}`}
+                    role="option"
+                    aria-selected={false}
+                    aria-disabled={blocked || undefined}
+                    data-country={r.country}
+                    data-ruler={r.person}
+                    onClick={() => pickRuler(r)}
+                    onPointerMove={() => setActive(i)}
+                    className={`flex min-h-12 items-center gap-3 rounded-lg px-2 py-1.5 ${
+                      i === current ? "bg-fill outline-2 -outline-offset-2 outline-ink" : ""
+                    } ${blocked ? "cursor-not-allowed" : "cursor-pointer"}`}
+                  >
+                    <span aria-hidden="true" className="h-2 w-7 shrink-0 rounded-full bg-lane-1" />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-semibold">{reign.name[locale]}</span>
+                      <span className="block truncate text-xs text-ink-2">
+                        {reign.title[locale]} · {nameOf(r.country)} · {displayRange(years, locale, t("present"))}
+                      </span>
+                    </span>
+                    <span className={`flex h-7 shrink-0 items-center rounded-full px-2.5 text-xs font-medium ${blocked ? "text-ink-3" : "border border-edge text-ink"}`}>
+                      {blocked ? t("limit") : t("compareBy")}
+                    </span>
+                  </li>
+                );
+              })}
             </ul>
-            {results.length === 0 && <p className="px-2 py-6 text-center text-sm text-ink-2">{t("none", { query })}</p>}
+            {total === 0 && <p className="px-2 py-6 text-center text-sm text-ink-2">{t("none", { query })}</p>}
 
             {query.trim() === "" && (
               <div className="mt-2 space-y-3 border-t border-hairline px-2 pt-3">

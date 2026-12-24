@@ -15,6 +15,27 @@ export const LANE_HUES: Record<string, number> = {
   japan: 330,
   us: 200,
   italy: 118,
+  spain: 68,
+  austria: 175,
+  greece: 222,
+};
+
+/** Two-letter codes, for names on the map that have no room. */
+export const LANE_CODES: Record<string, string> = {
+  iran: "IR",
+  uk: "GB",
+  russia: "RU",
+  turkey: "TR",
+  france: "FR",
+  germany: "DE",
+  china: "CN",
+  india: "IN",
+  japan: "JP",
+  us: "US",
+  italy: "IT",
+  spain: "ES",
+  austria: "AT",
+  greece: "GR",
 };
 
 /** oklch(L C h) → "#rrggbb", clipped to sRGB. */

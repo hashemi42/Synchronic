@@ -344,8 +344,8 @@ The biggest risk is data, not code: coverage before 1800 and historical borders 
 **Open questions**
 
 - [ ] Timeline direction in Persian RTL: left → right (proposed) or right → left? Test with 5 Persian-speaking users.
-- [ ] Which historical border source, and is its licence compatible?
-- [ ] MapLibre GL or d3-geo SVG for the map?
+- [x] Which historical border source, and is its licence compatible? Cliopatria (CC BY 4.0); Historical basemaps is GPL.
+- [x] MapLibre GL or d3-geo SVG for the map? SVG, projected at build time.
 - [ ] Core region definition: one polygon per modern country, or a list of Wikidata regions?
 - [ ] Which presets ship in the MVP, and who curates them?
 - [ ] Project name and domain: keep "Synchronic"?

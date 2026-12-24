@@ -2,7 +2,7 @@
 
 **World history, side by side.** An open-source, bilingual (English and Persian) web app that shows who ruled where, and what was happening, across the world at the same moment.
 
-> Status: **MVP in progress** — the infographic view works for eleven countries (Iran, UK, Russia, Turkey, France, Germany, China, India, Japan, United States, Italy) from 1789 to today, with a time dock, anchoring, an add-country search dialog and shareable URLs. Each state has a politics card and historical flags from Wikimedia Commons, served from this site. Office holders, their names and years come from Wikidata through a pipeline, with curated corrections.
+> Status: **MVP in progress** — a chart and a map cover fourteen countries (Iran, UK, Russia, Turkey, France, Germany, China, India, Japan, United States, Italy, Spain, Austria, Greece) from 1789 to today, with a time dock, comparison by a ruler's reign, search for countries and rulers, and shareable URLs. The map draws the world's borders at 25 moments, with events. Each state has a politics card and historical flags from Wikimedia Commons, served from this site. Office holders, their names and years come from Wikidata through a pipeline, with curated corrections.
 
 ## Screenshots
 
@@ -34,6 +34,8 @@ Open <http://localhost:3000> — it redirects to `/en`; Persian (right-to-left) 
 | `pnpm data:audit` | Cross-check terms and Persian names against Wikidata and fetch every source URL. Fails on any open row; `--check` (what CI runs) verifies the last audit covers the committed data |
 | `pnpm data:pipeline` | Build every country from Wikidata and the curated files into `data/merged/`, and report which lanes are complete (`--refresh` queries Wikidata again) |
 | `pnpm data:build` | Validate the data and emit one content-hashed file per country to `public/data/` (runs before `dev`, `build` and `typecheck`) |
+| `pnpm data:borders <file>` | Cut Cliopatria's GeoJSON to the snapshot years in `data/borders/` and link it to the chart's states |
+| `pnpm data:events` | Fetch the map's events from Wikidata into `data/events.json` |
 | `pnpm data:validate` | Validate every file in `data/merged/` |
 | `pnpm fetch:flags` | List flag candidates from Wikidata and Commons in `data/raw/flags.json` |
 | `pnpm mirror:flags` | Download the flags the data uses into `public/flags/` (the site serves them itself; withheld flags are skipped) |
@@ -44,6 +46,8 @@ Open <http://localhost:3000> — it redirects to `/en`; Persian (right-to-left) 
 data/overrides/countries/   Curated files: states, lane, offices, ids and corrections
 data/policy/                Content-policy lists (withheld symbols)
 data/raw/                   Cached Wikidata and Commons responses, one folder per country
+data/borders/               World border snapshots, projected and simplified (TopoJSON)
+data/events.json            Events on the map, from Wikidata
 data/merged/                Pipeline output: the country files the site is built from
 messages/                   UI strings: en.json, fa.json
 scripts/                    Data pipeline scripts
@@ -75,14 +79,15 @@ Disputed history follows the [content policy](docs/CONTRIBUTING.md#content-polic
 
 ## Known limitations
 
-- **Search finds countries, not people.** It matches country names, aliases, states and capitals (with spelling variants such as Qajar/Ghajar and Tehran/Teheran), but not rulers. Searching "Victoria" finds nothing.
+- **Search finds heads of state, not every minister.** Prime ministers appear on the cards but cannot be searched for yet.
+- **Borders come in snapshots.** The map draws the one nearest to the year and says which. Small or short-lived territories can be missing or coarse, and Austria in 1938–1945 and Greece in 1941–1944 are drawn as the occupying powers held them.
 - **The "+1" badge sits in a lane's right column**, not on the lane itself. It counts rival governments and parallel states at the selected year and opens them in place.
 - **Real-device touch testing is still pending.** Taps are tested with Playwright's phone emulation (Pixel 7) only.
 - **Pinch zoom and touch drag-to-reorder need a physical device.** Both are implemented and keyboard-equivalents are tested, but neither has been tried on real hardware.
-- **The detail track has no event dots.** The data has no events yet (the schema exists), so it shows ticks, the cursor and the anchor's reign only.
+- **The chart's detail track has no event dots.** Events are on the map only; the track shows ticks, the cursor and the anchor's reign only.
 - **Phones shorter than 704 px (44rem) hide the era strip and detail track** to keep the floating dock compact. The lanes' own axis and the slider cover the same ground.
 - **Persian years are Solar Hijri, one per Gregorian year.** A Gregorian year spans two Solar Hijri years; the UI uses the one in force on 1 July (Gregorian − 621). Dates in the data and URLs stay Gregorian.
 
 ## Licences
 
-Code is [MIT](LICENSE). Data is licensed separately — curated data is CC BY-SA 4.0, Wikidata-derived data is CC0; see [DATA_LICENSE](DATA_LICENSE).
+Code is [MIT](LICENSE). Data is licensed separately — curated data is CC BY-SA 4.0, Wikidata-derived data is CC0, and the borders are adapted from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (Seshat Global History Databank, CC BY 4.0); see [DATA_LICENSE](DATA_LICENSE).

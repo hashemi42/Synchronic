@@ -25,4 +25,13 @@ separately, by origin:
    `attribution`.
 
 5. Historical border snapshots
-   Licensed per source; none are included yet.
+   Everything under data/borders/ and public/data/map/ is adapted from
+   Cliopatria v0.2.2, Seshat Global History Databank, CC BY 4.0.
+   https://github.com/Seshat-Global-History-Databank/cliopatria
+   https://creativecommons.org/licenses/by/4.0/
+   Changes: cut to snapshot years, simplified, projected and linked to the
+   chart's states. Corrections are listed in data/overrides/borders.json.
+
+6. Events on the map — data/events.json
+   Derived from Wikidata, CC0 1.0; label corrections in
+   data/overrides/events.json are CC BY-SA 4.0.

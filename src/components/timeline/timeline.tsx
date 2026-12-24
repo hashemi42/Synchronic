@@ -1,19 +1,19 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent as ReactPointerEvent } from "react";
+import { useEffect, useId, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import { useTranslations } from "next-intl";
 import { Segmented } from "@/components/segmented";
 import type { CalendarLocale } from "@/lib/calendar";
 import type { CountryFile, Presets, WorldPeriod } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { followYear, panWindow, RANGE, stepYear, zoomWindow, type Range, type Step } from "@/lib/time";
-import { setTimelineState, useTimelineState } from "@/lib/url-state";
+import { setTimelineState, useTimelineState, type TimelineState } from "@/lib/url-state";
 import { AddCountry } from "./add-country";
 import { Lane } from "./lane";
 import { LaneHandle } from "./lane-handle";
 import { moveBy, moveTo } from "@/lib/reorder";
-import { buildLaneModel, reignAt, wholeOf, type LaneModel, type Reign } from "./model";
-import type { EraContext } from "./context-strip";
+import { eraContext, findAnchor, modelOf, useMaxLanes } from "./comparison-state";
+import { reignAt, type LaneModel } from "./model";
 import { TimeDock } from "./time-dock";
 import { seedCountryFiles, useCountryFiles } from "./use-country-files";
 import { TimeAxis } from "./time-axis";
@@ -22,25 +22,8 @@ import { ZoomControls } from "./zoom-controls";
 
 type Mode = "year" | "reign";
 
-/** Lane models are built once per loaded file. */
-const modelCache = new WeakMap<CountryFile, LaneModel>();
-const modelOf = (file: CountryFile) => {
-  let model = modelCache.get(file);
-  if (!model) modelCache.set(file, (model = buildLaneModel(file)));
-  return model;
-};
-
-/** IN-9: at most ten lanes on desktop, four on a phone. */
-const PHONE = "(max-width: 639px)";
-const subscribePhone = (listener: () => void) => {
-  const query = window.matchMedia(PHONE);
-  query.addEventListener("change", listener);
-  return () => query.removeEventListener("change", listener);
-};
-const useMaxLanes = () =>
-  useSyncExternalStore(subscribePhone, () => (window.matchMedia(PHONE).matches ? 4 : 10), () => 10);
-
 export function Timeline({
+  initialState,
   initialFiles,
   summaries,
   world,
@@ -49,6 +32,7 @@ export function Timeline({
   withheld,
   presets,
 }: {
+  initialState: TimelineState;
   /** Full data for the default lanes, so the first paint needs no request. */
   initialFiles: CountryFile[];
   summaries: CountrySummary[];
@@ -60,7 +44,7 @@ export function Timeline({
   presets: Presets;
 }) {
   const t = useTranslations();
-  const { year, lanes: laneIds, anchor: anchorId, view: zoom } = useTimelineState();
+  const { year, lanes: laneIds, anchor: anchorId, view: zoom } = useTimelineState(initialState);
   const view = zoom ?? RANGE;
   const [step, setStep] = useState<Step>("year");
   const [mode, setMode] = useState<Mode>("year");
@@ -79,19 +63,7 @@ export function Timeline({
   const models = new Map(loaded.map((file) => [file.country.id, modelOf(file)]));
   const selected = validIds.map((id) => models.get(id)).filter((m): m is LaneModel => m !== undefined);
 
-  let anchor: Reign | null = null;
-  let anchorLane: LaneModel | null = null;
-  if (anchorId) {
-    for (const model of selected) {
-      const found = model.reigns.find((r) => r.person === anchorId && r.start !== r.end);
-      if (found) {
-        // The comparison is with the whole reign, also where this lane shows only part of it.
-        anchor = { ...found, ...wholeOf(found) };
-        anchorLane = model;
-        break;
-      }
-    }
-  }
+  const { anchor, anchorLane } = findAnchor(selected, anchorId);
   // IN-9: the anchor lane stays first.
   const ordered = anchorLane ? [anchorLane, ...selected.filter((m) => m !== anchorLane)] : selected;
   // Lanes in display order, by id; a lane whose data is still on its way keeps its place.
@@ -99,23 +71,7 @@ export function Timeline({
     ? [anchorLane.file.country.id, ...validIds.filter((id) => id !== anchorLane.file.country.id)]
     : validIds;
   // TD-2: the dynasties on the all-time strip belong to the anchor's country, else the first lane.
-  const contextModel = ordered[0];
-  const context: EraContext | null = contextModel
-    ? {
-        id: contextModel.file.country.id,
-        country: contextModel.file.country.name[locale],
-        eras: contextModel.mainline.map((p) => {
-          const s = p.state ? contextModel.states.get(p.state) : undefined;
-          return {
-            key: `${p.state ?? p.kind}-${p.start}`,
-            name: p.label?.[locale] ?? s?.name[locale] ?? p.note?.[locale] ?? "",
-            start: p.start,
-            end: p.end,
-            hatched: p.kind === "no-state",
-          };
-        }),
-      }
-    : null;
+  const context = ordered[0] ? eraContext(ordered[0], locale) : null;
   const anchorName = anchor && anchorLane ? (anchorLane.persons.get(anchor.person)?.name[locale] ?? anchor.person) : null;
 
   // A year outside the zoomed window pulls the window along with it.
@@ -326,6 +282,9 @@ export function Timeline({
           compareWith={laneOrder[0] ?? null}
           onToggle={toggleLane}
           onPreset={applyPreset}
+          onRuler={(country, person, next) =>
+            setTimelineState({ lanes: validIds.includes(country) ? validIds : [...validIds, country], anchor: person, year: next, ...(zoom ? { view: followYear(zoom, next) } : {}) })
+          }
         />
 
         <div className="flex flex-wrap items-center gap-3">

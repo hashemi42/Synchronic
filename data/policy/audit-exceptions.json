@@ -1,5 +1,5 @@
 {
-  "description": "Exceptions for `pnpm data:audit` (docs/data-rules.md). `missing`: Wikidata holders of P35/P6 the data leaves out on purpose, by rule. `verified`: our terms that disagree with Wikidata or that Wikidata lacks, checked by hand against the named source; keyed by Wikidata id, office and our years. `noOfficialName`: states confirmed to have had no official name, so the Persian-name sheet stops asking for one. `persianNames`: Persian names kept although they differ from Wikidata's label or have none there, by Wikidata id, with the reason.",
+  "description": "Exceptions for `pnpm data:audit` (docs/data-rules.md). `missing`: Wikidata holders of P35/P6 the data leaves out on purpose, by rule. `verified`: our terms that disagree with Wikidata or that Wikidata lacks, checked by hand against the named source; keyed by Wikidata id, office and our years. `noOfficialName`: states confirmed to have had no official name, so the Persian-name sheet stops asking for one. `persianNames`: Persian names kept although they differ from Wikidata's label or have none there, by Wikidata id, with the reason. `sourceNames`: how a cited page spells a person, by Wikidata id, where it differs from the English name; the audit looks for that spelling too.",
   "missing": {
     "Q12950": "R3: Alain Poher, acting President of France in 1969 (less than a year)",
     "Q44612": "R3: Horst Seehofer, acting President of Germany in 2012 (less than a year)",
@@ -73,7 +73,20 @@
     "Q5946187:head-of-government:1873-1886": "Mirza Yusuf Ashtiani: acting jointly from 1873, alone from 1880, Sadr-e A'zam 24 June 1884 – 7 April 1886, in three rows (English Wikipedia, List of grand viziers of Persia, checked 2026-11-17).",
     "Q128902:head-of-government:1789-1801": "William Pitt the Younger, Prime Minister of Great Britain from 19 December 1783, then of the United Kingdom until 14 March 1801 (English Wikipedia, infobox, checked 2026-11-22); heads of government start with the lane. Wikidata has both ministries on one statement, which the audit reads as 1783–1806.",
     "Q128902:head-of-government:1804-1806": "William Pitt the Younger, Prime Minister again 10 May 1804 – 23 January 1806, after Henry Addington (English Wikipedia, infobox, checked 2026-11-22). Wikidata has both ministries on one statement, which the audit reads as 1783–1806.",
-    "Q153832:head-of-government:1945-1946": "Alcide De Gasperi, Prime Minister from 10 December 1945 to 17 August 1953 (English Wikipedia, infobox, checked 2026-11-23), so of the Kingdom of Italy until it ended in June 1946. The term is Wikidata's own (P39, 10 December 1945 – 13 June 1946), which the audit does not read for one state of a term that runs across two."
+    "Q153832:head-of-government:1945-1946": "Alcide De Gasperi, Prime Minister from 10 December 1945 to 17 August 1953 (English Wikipedia, infobox, checked 2026-11-23), so of the Kingdom of Italy until it ended in June 1946. The term is Wikidata's own (P39, 10 December 1945 – 13 June 1946), which the audit does not read for one state of a term that runs across two.",
+    "Q11715:head-of-government:1945-1953": "Leopold Figl, Chancellor, 20 December 1945 – 2 April 1953 (English Wikipedia, List of chancellors of Austria, checked 2026-12-24). Wikidata's P6 starts in 1949.",
+    "Q708318:head-of-government:1866-1868": "Alexandros Koumoundouros, 18 December 1866 – 20 December 1867 Julian, which is 30 December 1866 – 1 January 1868 Gregorian (English Wikipedia, List of prime ministers of Greece, checked 2026-12-24).",
+    "Q708318:head-of-government:1875-1877": "Alexandros Koumoundouros, cabinets from 27 October 1875 to 7 June 1877, in Gregorian dates. Wikidata has one 1875–1882 span across several cabinets (English Wikipedia, List of prime ministers of Greece, checked 2026-12-24).",
+    "Q708318:head-of-government:1878-1882": "Alexandros Koumoundouros, cabinets from 23 January 1878 to 15 March 1882, in Gregorian dates. Wikidata has one 1875–1882 span across several cabinets (English Wikipedia, List of prime ministers of Greece, checked 2026-12-24).",
+    "Q660508:head-of-government:1832-1832": "Georgios Kountouriotis, President of the Provisional Administration, 2 April – 9 September 1832 (English Wikipedia, infobox, checked 2026-12-24).",
+    "Q77067:head-of-government:1837-1843": "King Otto presided over the cabinet himself, 20 December 1837 – 6 July 1841 and 22 August 1841 – 15 September 1843, Gregorian (English Wikipedia, List of prime ministers of Greece, checked 2026-12-24).",
+    "Q192894:head-of-government:1923-1930": "Miguel Primo de Rivera, Military Directory from 15 September 1923 and Civil Directory from 3 December 1925 to 30 January 1930 (English Wikipedia, List of prime ministers of Spain, checked 2026-12-24).",
+    "Q336901:head-of-government:1874-1881": "Antonio Cánovas del Castillo, from 31 December 1874; last of these cabinets ended 8 February 1881 (English Wikipedia, List of prime ministers of Spain, checked 2026-12-24).",
+    "Q454265:head-of-government:1856-1856": "Leopoldo O'Donnell, 14 July – 12 October 1856 (English Wikipedia, List of prime ministers of Spain, checked 2026-12-24).",
+    "Q379779:head-of-government:1871-1872": "Práxedes Mateo Sagasta, 21 December 1871 – 26 May 1872 (English Wikipedia, List of prime ministers of Spain, checked 2026-12-24).",
+    "Q51056:head-of-state:1848-1867": "Franz Joseph I, Emperor of Austria, 2 December 1848 – 21 November 1916 (English Wikipedia, infobox, checked 2026-12-24); split where the Empire became Austria-Hungary in 1867.",
+    "Q51056:head-of-state:1867-1916": "Franz Joseph I, Emperor of Austria, 2 December 1848 – 21 November 1916 (English Wikipedia, infobox, checked 2026-12-24); split where the Empire became Austria-Hungary in 1867.",
+    "Q186256:head-of-state:1808-1833": "Ferdinand VII reigned 19 March – 6 May 1808 and 11 December 1813 – 29 September 1833 (English Wikipedia, infobox, checked 2026-12-24). Shown unbroken on the Bourbon side: the Cortes and juntas governed in his name while Joseph Bonaparte held Madrid."
   },
   "noOfficialName": {
     "company-rule-in-india": "Not a state with an official name: the East India Company governed territories on the Crown's behalf (confirmed 2026-11-15)",
@@ -93,6 +106,20 @@
     "Q2949827": "State name confirmed by the maintainer; the review of 2026-11-17 keeps confirmed state names against the fa.wikipedia title.",
     "Q11076636": "State name confirmed by the maintainer; the review of 2026-11-17 keeps confirmed state names against the fa.wikipedia title.",
     "Q3486676": "Taiping Heavenly Kingdom has no Persian article; «پادشاهی آسمانی تایپینگ» is the name fa.wikipedia's article on the Taiping Rebellion uses. Confirmed on 2026-11-17 in the review of pull request 4.",
-    "Q38": "The Republic's name, as fa.wikipedia's article «ایتالیا» gives it («با نام رسمی جمهوری ایتالیا»); the label and the title are the country's name"
+    "Q38": "The Republic's name, as fa.wikipedia's article «ایتالیا» gives it («با نام رسمی جمهوری ایتالیا»); the label and the title are the country's name",
+    "Q268970": "Wikidata's label is the official name, جمهوری آلمان-اتریش; ours is the short name.",
+    "Q40": "Wikidata's item is the country; ours names the Second Republic, 1955 on.",
+    "Q1709185": "Kept to match our English name and how the lane tells its states apart; Wikidata describes the period.",
+    "Q1044536": "Kept to match our English name and how the lane tells its states apart; Wikidata's label does not name Spain."
+  },
+  "sourceNames": {
+    "Q111971": "Rainer Ferdinand von Österreich",
+    "Q78770": "Anton Freiherr von Doblhoff-Dier",
+    "Q697262": "Johann Freiherr von Wessenberg-Ampringen",
+    "Q78852": "Manfred von Clary-Aldringen",
+    "Q79052": "Richard von Bienerth-Schmerling",
+    "Q79119": "Franz von Thun",
+    "Q364689": "Fürst Adolf von Auersperg",
+    "Q689030": "Fürst Konrad Hohenlohe"
   }
 }

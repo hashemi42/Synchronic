@@ -1,0 +1,11 @@
+{
+"query": "commons imageinfo: Flag of Greece (1822-1978).svg | Flag of Greece (1970–1975).svg | Flag of Greece.svg | Flag of the Septinsular Republic.svg | State Flag of Greece (1863-1924 and 1935-1973).svg",
+"fetchedAt": "2026-12-24T12:58:55.625Z",
+"rows": [
+{"file":"Flag of Greece (1822-1978).svg","sha1":"464feedccaff45457749c286ab174ae5cb6e104c","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"(of code) User:Makaristos"},
+{"file":"Flag of Greece (1970–1975).svg","sha1":"06576c7f79d25587f1c0bf9ca7825e7cf4f5a105","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"SeNeKa, redone by Johannes Rössel"},
+{"file":"Flag of Greece.svg","sha1":"b88251a34cc7e113a42296a0b2c6f8622d453373","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"Unknown authorUnknown author"},
+{"file":"Flag of the Septinsular Republic.svg","sha1":"ce23b6550a4fcf1ce355ec8f9010942ba85f1c4b","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"Orange Tuesday"},
+{"file":"State Flag of Greece (1863-1924 and 1935-1973).svg","sha1":"74e4fb68ac0bf9bdb3ab5574ee987e9fdb7314d4","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"User:peeperman"}
+]
+}

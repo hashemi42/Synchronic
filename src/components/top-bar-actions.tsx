@@ -1,7 +1,9 @@
 "use client";
 
-import { useId, useSyncExternalStore } from "react";
+import { useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
+import { DEFAULTS, toSearch, useTimelineState } from "@/lib/url-state";
 import { OPEN_SEARCH_EVENT, REPO_URL } from "@/lib/site";
 
 const noop = () => () => {};
@@ -32,32 +34,32 @@ export function SearchTrigger() {
   );
 }
 
-/** SH-1: the view switch. The map is phase 1, so it is shown, named and not yet usable. */
+/** SH-1: the view switch. Both views show one comparison: year, lanes and anchor travel in the query. */
 export function ViewSwitch() {
   const t = useTranslations("shell");
-  const soonId = useId();
+  const map = usePathname().startsWith("/map");
+  const state = useTimelineState();
+  const query = state === DEFAULTS ? "" : `?${toSearch(state)}`;
 
   return (
-    <div role="group" aria-label={t("view")} className="flex rounded-full border border-edge p-0.5">
-      <span
-        aria-current="page"
-        className="flex h-8 items-center rounded-full bg-ink px-3 text-sm font-medium text-white"
-      >
-        {t("viewInfographic")}
-      </span>
-      <button
-        type="button"
-        aria-disabled="true"
-        aria-describedby={soonId}
-        title={t("soon")}
-        className="flex h-8 cursor-not-allowed items-center gap-1.5 rounded-full px-3 text-sm font-medium text-ink-3"
-      >
-        {t("viewMap")}
-        <span id={soonId} className="rounded-full bg-fill px-1.5 text-2xs text-ink-2">
-          {t("soon")}
-        </span>
-      </button>
-    </div>
+    <ul aria-label={t("view")} className="flex items-center rounded-full border border-edge p-0.5">
+      {[
+        { href: `/${query}`, label: t("viewInfographic"), current: !map },
+        { href: `/map${query}`, label: t("viewMap"), current: map },
+      ].map(({ href, label, current }) => (
+        <li key={label}>
+          <Link
+            href={href}
+            // Both pages are rendered for each request, so there is no shell to fetch ahead; Next would hold the request open.
+            prefetch={false}
+            aria-current={current ? "page" : undefined}
+            className="flex h-8 items-center rounded-full px-3 text-sm font-medium text-ink-2 hover:bg-fill aria-[current=page]:bg-ink aria-[current=page]:text-white"
+          >
+            {label}
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
 

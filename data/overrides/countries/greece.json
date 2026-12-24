@@ -1,0 +1,4969 @@
+{
+  "country": {
+    "id": "greece",
+    "name": {
+      "en": "Greece",
+      "fa": "یونان"
+    },
+    "aliases": [
+      "Hellas",
+      "Hellenic Republic",
+      "جمهوری یونان"
+    ],
+    "wikidata": "Q41",
+    "sources": [
+      {
+        "title": "Greece — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greece"
+      }
+    ]
+  },
+  "states": [
+    {
+      "id": "septinsular-republic",
+      "name": {
+        "en": "Septinsular Republic",
+        "fa": "جمهوری جزایر سبعه مجتمعه"
+      },
+      "officialName": {
+        "en": "Republic of the Seven United Islands",
+        "fa": "جمهوری هفت جزیرهٔ متحد"
+      },
+      "start": 1800,
+      "end": 1807,
+      "capital": {
+        "en": "Corfu",
+        "fa": "کورفو"
+      },
+      "system": {
+        "en": "Federal oligarchic republic, under Ottoman suzerainty and Russian protection",
+        "fa": "جمهوری فدرال اشرافی، زیر سلطهٔ اسمی عثمانی و حمایت روسیه"
+      },
+      "wikidata": "Q1077630",
+      "sources": [
+        {
+          "title": "Septinsular Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Septinsular_Republic"
+        },
+        {
+          "title": "جمهوری جزایر سبعه مجتمعه — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D8%AC%D8%B2%D8%A7%DB%8C%D8%B1_%D8%B3%D8%A8%D8%B9%D9%87_%D9%85%D8%AC%D8%AA%D9%85%D8%B9%D9%87"
+        }
+      ]
+    },
+    {
+      "id": "first-hellenic-republic",
+      "name": {
+        "en": "First Hellenic Republic",
+        "fa": "جمهوری نخست یونان"
+      },
+      "officialName": {
+        "en": "Provisional Administration of Greece; Hellenic State from 1827",
+        "fa": "ادارهٔ موقت یونان؛ از ۱۸۲۷ دولت یونان"
+      },
+      "start": 1822,
+      "end": 1832,
+      "capital": {
+        "en": "Nafplio (officially from 1827)",
+        "fa": "نافپلیو (رسماً از ۱۸۲۷)"
+      },
+      "system": {
+        "en": "Provisional government; from 1828 a republic under a governor",
+        "fa": "دولت موقت؛ از ۱۸۲۸ جمهوری به ریاست حاکم"
+      },
+      "wikidata": "Q528546",
+      "sources": [
+        {
+          "title": "First Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Hellenic_Republic"
+        },
+        {
+          "title": "جمهوری نخست یونان — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D9%86%D8%AE%D8%B3%D8%AA_%DB%8C%D9%88%D9%86%D8%A7%D9%86"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-of-greece",
+      "name": {
+        "en": "Kingdom of Greece",
+        "fa": "پادشاهی یونان"
+      },
+      "start": 1832,
+      "end": 1973,
+      "capital": {
+        "en": "Nafplio; Athens from 1834",
+        "fa": "نافپلیو؛ از ۱۸۳۴ آتن"
+      },
+      "system": {
+        "en": "Absolute monarchy; constitutional from 1844; dictatorship 1936–1941",
+        "fa": "پادشاهی مطلقه؛ از ۱۸۴۴ مشروطه؛ ۱۹۳۶–۱۹۴۱ دیکتاتوری"
+      },
+      "wikidata": "Q209065",
+      "sources": [
+        {
+          "title": "Kingdom of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
+        },
+        {
+          "title": "پادشاهی یونان — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%A7%D8%AF%D8%B4%D8%A7%D9%87%DB%8C_%DB%8C%D9%88%D9%86%D8%A7%D9%86"
+        }
+      ]
+    },
+    {
+      "id": "second-hellenic-republic",
+      "name": {
+        "en": "Second Hellenic Republic",
+        "fa": "جمهوری دوم یونان"
+      },
+      "officialName": {
+        "en": "Hellenic Republic",
+        "fa": "جمهوری یونان"
+      },
+      "start": 1924,
+      "end": 1935,
+      "capital": {
+        "en": "Athens",
+        "fa": "آتن"
+      },
+      "system": {
+        "en": "Parliamentary republic; military dictatorship 1925–1926",
+        "fa": "جمهوری پارلمانی؛ ۱۹۲۵–۱۹۲۶ دیکتاتوری نظامی"
+      },
+      "wikidata": "Q265824",
+      "sources": [
+        {
+          "title": "Second Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_Hellenic_Republic"
+        },
+        {
+          "title": "جمهوری دوم یونان — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D8%AF%D9%88%D9%85_%DB%8C%D9%88%D9%86%D8%A7%D9%86"
+        }
+      ]
+    },
+    {
+      "id": "hellenic-state",
+      "name": {
+        "en": "Hellenic State",
+        "fa": "دولت یونان"
+      },
+      "start": 1941,
+      "end": 1944,
+      "capital": {
+        "en": "Athens",
+        "fa": "آتن"
+      },
+      "system": {
+        "en": "Collaborationist puppet government under Axis occupation",
+        "fa": "دولت دست‌نشاندهٔ همکار اشغالگران، زیر اشغال متحدین"
+      },
+      "wikidata": "Q3013827",
+      "sources": [
+        {
+          "title": "Hellenic State (1941–1944) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hellenic_State_(1941%E2%80%931944)"
+        },
+        {
+          "title": "دولت یونان (۱۹۴۱–۱۹۴۴) — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%AA_%DB%8C%D9%88%D9%86%D8%A7%D9%86_%28%DB%B1%DB%B9%DB%B4%DB%B1%E2%80%93%DB%B1%DB%B9%DB%B4%DB%B4%29"
+        }
+      ]
+    },
+    {
+      "id": "greek-junta",
+      "name": {
+        "en": "Greek junta",
+        "fa": "حکومت نظامی یونان"
+      },
+      "officialName": {
+        "en": "Kingdom of Greece; Hellenic Republic from 1973",
+        "fa": "پادشاهی یونان؛ از ۱۹۷۳ جمهوری یونان"
+      },
+      "start": 1967,
+      "end": 1974,
+      "capital": {
+        "en": "Athens",
+        "fa": "آتن"
+      },
+      "system": {
+        "en": "Military dictatorship; a monarchy until 1973, then a republic",
+        "fa": "دیکتاتوری نظامی؛ تا ۱۹۷۳ پادشاهی و سپس جمهوری"
+      },
+      "wikidata": "Q504081",
+      "sources": [
+        {
+          "title": "Greek junta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Greek_junta"
+        },
+        {
+          "title": "حکومت نظامی یونان — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AD%DA%A9%D9%88%D9%85%D8%AA_%D9%86%D8%B8%D8%A7%D9%85%DB%8C_%DB%8C%D9%88%D9%86%D8%A7%D9%86"
+        }
+      ]
+    },
+    {
+      "id": "third-hellenic-republic",
+      "name": {
+        "en": "Third Hellenic Republic",
+        "fa": "جمهوری سوم یونان"
+      },
+      "officialName": {
+        "en": "Hellenic Republic",
+        "fa": "جمهوری یونان"
+      },
+      "start": 1974,
+      "end": null,
+      "capital": {
+        "en": "Athens",
+        "fa": "آتن"
+      },
+      "system": {
+        "en": "Parliamentary republic",
+        "fa": "جمهوری پارلمانی"
+      },
+      "wikidata": "Q17765809",
+      "sources": [
+        {
+          "title": "Third Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Third_Hellenic_Republic"
+        },
+        {
+          "title": "جمهوری سوم یونان — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D8%B3%D9%88%D9%85_%DB%8C%D9%88%D9%86%D8%A7%D9%86"
+        }
+      ]
+    }
+  ],
+  "lane": [
+    {
+      "country": "greece",
+      "state": null,
+      "ruler": {
+        "country": "turkey",
+        "state": "ottoman-empire"
+      },
+      "start": 1789,
+      "end": 1822,
+      "kind": "ruled-by",
+      "label": {
+        "en": "Ottoman Greece",
+        "fa": "یونان عثمانی"
+      },
+      "note": {
+        "en": "The War of Independence began in early 1821, and the First National Assembly at Epidaurus proclaimed independence in January 1822.",
+        "fa": "جنگ استقلال در اوایل ۱۸۲۱ آغاز شد و نخستین مجلس ملی در اپیداوروس در ژانویهٔ ۱۸۲۲ استقلال را اعلام کرد."
+      },
+      "sources": [
+        {
+          "title": "Ottoman Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+        },
+        {
+          "title": "First Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Hellenic_Republic"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "first-hellenic-republic",
+      "start": 1822,
+      "end": 1832,
+      "kind": "state",
+      "note": {
+        "en": "Not recognised by other states until the London Protocol of 3 February 1830. It was called the Provisional Administration of Greece until 1827, then the Hellenic State.",
+        "fa": "تا پروتکل لندن در ۳ فوریهٔ ۱۸۳۰ دولت‌های دیگر آن را به رسمیت نمی‌شناختند. تا ۱۸۲۷ «ادارهٔ موقت یونان» و سپس «دولت یونان» نام داشت."
+      },
+      "sources": [
+        {
+          "title": "First Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Hellenic_Republic"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "kingdom-of-greece",
+      "start": 1832,
+      "end": 1924,
+      "exactEnd": "1924-03-25",
+      "kind": "state",
+      "note": {
+        "en": "Established by the London Conference on 7 May 1832. Otto was deposed on 23 October 1862, and George I was elected king on 30 March 1863.",
+        "fa": "کنفرانس لندن در ۷ مه ۱۸۳۲ آن را بنیان گذاشت. اتو در ۲۳ اکتبر ۱۸۶۲ برکنار شد و جرج یکم در ۳۰ مارس ۱۸۶۳ به پادشاهی برگزیده شد."
+      },
+      "sources": [
+        {
+          "title": "Kingdom of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "second-hellenic-republic",
+      "start": 1924,
+      "end": 1935,
+      "exactStart": "1924-03-25",
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Second Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_Hellenic_Republic"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "kingdom-of-greece",
+      "start": 1935,
+      "end": 1941,
+      "exactEnd": "1941-04-30",
+      "kind": "state",
+      "note": {
+        "en": "Monarchy restored after a coup on 10 October 1935 and a referendum on 3 November. Ioannis Metaxas ruled as dictator from 4 August 1936.",
+        "fa": "پادشاهی پس از کودتای ۱۰ اکتبر ۱۹۳۵ و همه‌پرسی ۳ نوامبر بازگشت. ایوانیس متاکساس از ۴ اوت ۱۹۳۶ با دیکتاتوری حکومت کرد."
+      },
+      "sources": [
+        {
+          "title": "Kingdom of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "hellenic-state",
+      "start": 1941,
+      "end": 1944,
+      "exactStart": "1941-04-30",
+      "exactEnd": "1944-10-12",
+      "kind": "occupation",
+      "label": {
+        "en": "German–Italian–Bulgarian occupation",
+        "fa": "اشغال آلمان، ایتالیا و بلغارستان"
+      },
+      "officialName": {
+        "en": "Hellenic State",
+        "fa": "دولت یونان"
+      },
+      "note": {
+        "en": "Germany, Italy and Bulgaria divided Greece into occupation zones. The Hellenic State was the collaborationist government they installed in Athens; Germany took over the Italian zone in September 1943.",
+        "fa": "آلمان، ایتالیا و بلغارستان یونان را به مناطق اشغالی تقسیم کردند. دولت یونان دولت همکاری بود که آن‌ها در آتن بر سر کار آوردند؛ آلمان در سپتامبر ۱۹۴۳ منطقهٔ ایتالیا را نیز گرفت."
+      },
+      "sources": [
+        {
+          "title": "Hellenic State (1941–1944) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hellenic_State_(1941%E2%80%931944)"
+        },
+        {
+          "title": "Axis occupation of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "kingdom-of-greece",
+      "start": 1944,
+      "end": 1967,
+      "exactStart": "1944-10-12",
+      "exactEnd": "1967-04-21",
+      "kind": "state",
+      "note": {
+        "en": "Civil war from 1946 to 1949.",
+        "fa": "جنگ داخلی از ۱۹۴۶ تا ۱۹۴۹."
+      },
+      "sources": [
+        {
+          "title": "Kingdom of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "greek-junta",
+      "start": 1967,
+      "end": 1974,
+      "exactStart": "1967-04-21",
+      "exactEnd": "1974-07-24",
+      "kind": "state",
+      "label": {
+        "en": "Military junta",
+        "fa": "حکومت نظامی"
+      },
+      "officialName": {
+        "en": "Greek junta",
+        "fa": "حکومت نظامی یونان"
+      },
+      "note": {
+        "en": "The army seized power on 21 April 1967. Greece stayed a monarchy, with the king in exile from December 1967, until the junta proclaimed a republic on 1 June 1973.",
+        "fa": "ارتش در ۲۱ آوریل ۱۹۶۷ قدرت را به دست گرفت. یونان همچنان پادشاهی بود و پادشاه از دسامبر ۱۹۶۷ در تبعید به سر می‌برد، تا آن‌که حکومت نظامی در ۱ ژوئن ۱۹۷۳ جمهوری اعلام کرد."
+      },
+      "sources": [
+        {
+          "title": "Greek junta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Greek_junta"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "third-hellenic-republic",
+      "start": 1974,
+      "end": null,
+      "exactStart": "1974-07-24",
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Third Hellenic Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Third_Hellenic_Republic"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "septinsular-republic",
+      "start": 1800,
+      "end": 1807,
+      "exactStart": "1800-04-02",
+      "exactEnd": "1807-08-20",
+      "kind": "parallel",
+      "note": {
+        "en": "The Ionian Islands, formerly Venetian, formed a republic under nominal Ottoman suzerainty and Russian protection until they were ceded to France by the Treaty of Tilsit.",
+        "fa": "جزایر ایونی، که پیش‌تر از آنِ ونیز بودند، جمهوری‌ای زیر سلطهٔ اسمی عثمانی و حمایت روسیه تشکیل دادند تا آن‌که با پیمان تیلزیت به فرانسه واگذار شدند."
+      },
+      "sources": [
+        {
+          "title": "Septinsular Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Septinsular_Republic"
+        }
+      ]
+    },
+    {
+      "country": "greece",
+      "state": "kingdom-of-greece",
+      "start": 1941,
+      "end": 1944,
+      "kind": "rival",
+      "label": {
+        "en": "Greek government-in-exile",
+        "fa": "دولت یونان در تبعید"
+      },
+      "officialName": {
+        "en": "Kingdom of Greece",
+        "fa": "پادشاهی یونان"
+      },
+      "note": {
+        "en": "King George II and his government left Greece in 1941 and remained the internationally recognised government, in Cairo and London, until the liberation in October 1944.",
+        "fa": "شاه جرج دوم و دولتش در ۱۹۴۱ یونان را ترک کردند و تا آزادی کشور در اکتبر ۱۹۴۴، در قاهره و لندن، دولت شناخته‌شدهٔ بین‌المللی ماندند."
+      },
+      "sources": [
+        {
+          "title": "Greek government-in-exile — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Greek_government-in-exile"
+        },
+        {
+          "title": "Kingdom of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
+        }
+      ]
+    }
+  ],
+  "offices": [
+    {
+      "office": "Q87071077",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      }
+    },
+    {
+      "office": "Q3409203",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      }
+    }
+  ],
+  "persons": [
+    {
+      "id": "otto",
+      "wikidata": "Q77067",
+      "name": {
+        "en": "Otto",
+        "fa": "اتو"
+      },
+      "note": "en: the Wikipedia title is \"Otto of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "george-i",
+      "wikidata": "Q17142",
+      "name": {
+        "en": "George I",
+        "fa": "جرج یکم"
+      },
+      "note": "en: the Wikipedia title is \"George I of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "constantine-i",
+      "wikidata": "Q152099",
+      "name": {
+        "en": "Constantine I",
+        "fa": "کنستانتین یکم"
+      },
+      "note": "en: the Wikipedia title is \"Constantine I of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "alexander",
+      "wikidata": "Q151742",
+      "name": {
+        "en": "Alexander",
+        "fa": "الکساندر"
+      },
+      "note": "en: the Wikipedia title is \"Alexander of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "george-ii",
+      "wikidata": "Q152935",
+      "name": {
+        "en": "George II",
+        "fa": "جرج دوم"
+      },
+      "note": "en: the Wikipedia title is \"George II of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "paul",
+      "wikidata": "Q155394",
+      "name": {
+        "en": "Paul",
+        "fa": "پائول"
+      },
+      "note": "en: the Wikipedia title is \"Paul of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "constantine-ii",
+      "wikidata": "Q151773",
+      "name": {
+        "en": "Constantine II",
+        "fa": "کنستانتین دوم"
+      },
+      "note": "en: the Wikipedia title is \"Constantine II of Greece\"; fa: the fa.wikipedia title carries \"king of Greece\" after the name"
+    },
+    {
+      "id": "spyridon-georgios-theotokis",
+      "wikidata": "Q16330332"
+    },
+    {
+      "id": "antonios-komoutos",
+      "wikidata": "Q16331280"
+    },
+    {
+      "id": "alexandros-mavrokordatos",
+      "wikidata": "Q459887"
+    },
+    {
+      "id": "petrobey-mavromichalis",
+      "wikidata": "Q2562396"
+    },
+    {
+      "id": "georgios-kountouriotis",
+      "wikidata": "Q660508"
+    },
+    {
+      "id": "andreas-zaimis",
+      "wikidata": "Q2365913"
+    },
+    {
+      "id": "ioannis-kapodistrias",
+      "wikidata": "Q220430"
+    },
+    {
+      "id": "augustinos-kapodistrias",
+      "wikidata": "Q471297"
+    },
+    {
+      "id": "josef-ludwig-von-armansperg",
+      "wikidata": "Q66090"
+    },
+    {
+      "id": "damaskinos",
+      "wikidata": "Q31280",
+      "name": {
+        "en": "Damaskinos"
+      },
+      "note": "en: the Wikipedia title is \"Damaskinos of Athens\""
+    },
+    {
+      "id": "georgios-zoitakis",
+      "wikidata": "Q728903"
+    },
+    {
+      "id": "georgios-papadopoulos",
+      "wikidata": "Q156505"
+    },
+    {
+      "id": "pavlos-kountouriotis",
+      "wikidata": "Q374655"
+    },
+    {
+      "id": "theodoros-pangalos",
+      "wikidata": "Q515693"
+    },
+    {
+      "id": "alexandros-zaimis",
+      "wikidata": "Q332096"
+    },
+    {
+      "id": "phaedon-gizikis",
+      "wikidata": "Q365196"
+    },
+    {
+      "id": "konstantinos-tsatsos",
+      "wikidata": "Q365209"
+    },
+    {
+      "id": "karolos-papoulias",
+      "wikidata": "Q57303"
+    },
+    {
+      "id": "spyridon-trikoupis",
+      "wikidata": "Q197690"
+    },
+    {
+      "id": "ioannis-kolettis",
+      "wikidata": "Q717119"
+    },
+    {
+      "id": "ignaz-von-rudhart",
+      "wikidata": "Q66140"
+    },
+    {
+      "id": "andreas-metaxas",
+      "wikidata": "Q499559"
+    },
+    {
+      "id": "konstantinos-kanaris",
+      "wikidata": "Q365201"
+    },
+    {
+      "id": "kitsos-tzavelas",
+      "wikidata": "Q738441"
+    },
+    {
+      "id": "antonios-kriezis",
+      "wikidata": "Q177296"
+    },
+    {
+      "id": "dimitrios-voulgaris",
+      "wikidata": "Q708383"
+    },
+    {
+      "id": "athanasios-miaoulis",
+      "wikidata": "Q370465"
+    },
+    {
+      "id": "gennaios-kolokotronis",
+      "wikidata": "Q1243847"
+    },
+    {
+      "id": "zinovios-valvis",
+      "wikidata": "Q205155"
+    },
+    {
+      "id": "diomidis-kyriakos",
+      "wikidata": "Q748810"
+    },
+    {
+      "id": "benizelos-roufos",
+      "wikidata": "Q817367"
+    },
+    {
+      "id": "alexandros-koumoundouros",
+      "wikidata": "Q708318"
+    },
+    {
+      "id": "epameinondas-deligeorgis",
+      "wikidata": "Q630181"
+    },
+    {
+      "id": "aristeidis-moraitinis",
+      "wikidata": "Q167451"
+    },
+    {
+      "id": "thrasyvoulos-zaimis",
+      "wikidata": "Q127366"
+    },
+    {
+      "id": "charilaos-trikoupis",
+      "wikidata": "Q197692"
+    },
+    {
+      "id": "theodoros-deligiannis",
+      "wikidata": "Q471319"
+    },
+    {
+      "id": "dimitrios-valvis",
+      "wikidata": "Q1226017"
+    },
+    {
+      "id": "konstantinos-konstantopoulos",
+      "wikidata": "Q959468"
+    },
+    {
+      "id": "sotirios-sotiropoulos",
+      "wikidata": "Q1243880"
+    },
+    {
+      "id": "nikolaos-deligiannis",
+      "wikidata": "Q387161"
+    },
+    {
+      "id": "dimitrios-rallis",
+      "wikidata": "Q209144"
+    },
+    {
+      "id": "georgios-theotokis",
+      "wikidata": "Q708300"
+    },
+    {
+      "id": "kyriakoulis-mavromichalis",
+      "wikidata": "Q633790"
+    },
+    {
+      "id": "stefanos-dragoumis",
+      "wikidata": "Q44132"
+    },
+    {
+      "id": "eleftherios-venizelos",
+      "wikidata": "Q205545"
+    },
+    {
+      "id": "dimitrios-gounaris",
+      "wikidata": "Q209529"
+    },
+    {
+      "id": "stefanos-skouloudis",
+      "wikidata": "Q959554"
+    },
+    {
+      "id": "nikolaos-kalogeropoulos",
+      "wikidata": "Q548724"
+    },
+    {
+      "id": "spyridon-lambros",
+      "wikidata": "Q728868"
+    },
+    {
+      "id": "nikolaos-stratos",
+      "wikidata": "Q375380"
+    },
+    {
+      "id": "petros-protopapadakis",
+      "wikidata": "Q528482"
+    },
+    {
+      "id": "nikolaos-triantafyllakos",
+      "wikidata": "Q728466"
+    },
+    {
+      "id": "sotirios-krokidas",
+      "wikidata": "Q1243870"
+    },
+    {
+      "id": "stylianos-gonatas",
+      "wikidata": "Q708293"
+    },
+    {
+      "id": "georgios-kafantaris",
+      "wikidata": "Q1243858"
+    },
+    {
+      "id": "panagis-tsaldaris",
+      "wikidata": "Q728895"
+    },
+    {
+      "id": "themistoklis-sofoulis",
+      "wikidata": "Q545617"
+    },
+    {
+      "id": "alexandros-koryzis",
+      "wikidata": "Q707214"
+    },
+    {
+      "id": "emmanouil-tsouderos",
+      "wikidata": "Q731193"
+    },
+    {
+      "id": "panagiotis-kanellopoulos",
+      "wikidata": "Q708364"
+    },
+    {
+      "id": "konstantinos-karamanlis",
+      "wikidata": "Q156806"
+    },
+    {
+      "id": "andreas-papandreou",
+      "wikidata": "Q219256"
+    },
+    {
+      "id": "tzannis-tzannetakis",
+      "wikidata": "Q316235"
+    },
+    {
+      "id": "costas-simitis",
+      "wikidata": "Q155390"
+    },
+    {
+      "id": "sofoklis-venizelos",
+      "wikidata": "Q708334"
+    },
+    {
+      "id": "nikolaos-plastiras",
+      "wikidata": "Q449445"
+    },
+    {
+      "id": "alexis-tsipras",
+      "wikidata": "Q312015"
+    },
+    {
+      "id": "konstantinos-demertzis",
+      "wikidata": "Q708377",
+      "name": {
+        "fa": "کونستانتینوس دیمیرتزیس"
+      },
+      "note": "fa: the Wikidata label «كونستانتينوس ديميرتزيس» is written with Arabic letters; the same name in Persian letters"
+    }
+  ],
+  "terms": [
+    {
+      "person": "spyridon-georgios-theotokis",
+      "state": "septinsular-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "Prince (President of the Senate)",
+        "fa": "شاهزاده (رئیس سنا)"
+      },
+      "start": 1800,
+      "end": 1803,
+      "exactEnd": "1803-11",
+      "sources": [
+        {
+          "title": "Spyridon Georgios Theotokis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spyridon_Georgios_Theotokis"
+        },
+        {
+          "title": "Septinsular Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Septinsular_Republic"
+        }
+      ]
+    },
+    {
+      "person": "antonios-komoutos",
+      "state": "septinsular-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "Prince (President of the Senate)",
+        "fa": "شاهزاده (رئیس سنا)"
+      },
+      "start": 1803,
+      "end": 1807,
+      "exactStart": "1803-11",
+      "sources": [
+        {
+          "title": "Antonios Komoutos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonios_Komoutos"
+        },
+        {
+          "title": "Septinsular Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Septinsular_Republic"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-mavrokordatos",
+      "state": "first-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the Executive",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1822,
+      "end": 1823,
+      "exactStart": "1822-01-27",
+      "exactEnd": "1823-05-08",
+      "sources": [
+        {
+          "title": "Alexandros Mavrokordatos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Mavrokordatos"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-mavrokordatos",
+      "state": "first-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1822,
+      "end": 1823,
+      "exactStart": "1822-01-27",
+      "exactEnd": "1823-05-08",
+      "sources": [
+        {
+          "title": "Alexandros Mavrokordatos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Mavrokordatos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "petrobey-mavromichalis",
+      "state": "first-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the Executive",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1823,
+      "end": 1824,
+      "exactStart": "1823-05-08",
+      "exactEnd": "1824-01-17",
+      "sources": [
+        {
+          "title": "Petrobey Mavromichalis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Petrobey_Mavromichalis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "petrobey-mavromichalis",
+      "state": "first-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1823,
+      "end": 1824,
+      "exactStart": "1823-05-08",
+      "exactEnd": "1824-01-17",
+      "sources": [
+        {
+          "title": "Petrobey Mavromichalis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Petrobey_Mavromichalis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-kountouriotis",
+      "state": "first-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the Executive",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1824,
+      "end": 1826,
+      "exactStart": "1824-01-18",
+      "exactEnd": "1826-04-29",
+      "sources": [
+        {
+          "title": "Georgios Kountouriotis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Kountouriotis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-kountouriotis",
+      "state": "first-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1824,
+      "end": 1826,
+      "exactStart": "1824-01-18",
+      "exactEnd": "1826-04-29",
+      "sources": [
+        {
+          "title": "Georgios Kountouriotis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Kountouriotis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "andreas-zaimis",
+      "state": "first-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the Government Commission",
+        "fa": "رئیس کمیسیون حکومتی"
+      },
+      "start": 1826,
+      "end": 1827,
+      "exactStart": "1826-04-30",
+      "exactEnd": "1827-04-07",
+      "sources": [
+        {
+          "title": "Andreas Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Zaimis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "andreas-zaimis",
+      "state": "first-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Government Commission",
+        "fa": "رئیس کمیسیون حکومتی"
+      },
+      "start": 1826,
+      "end": 1827,
+      "exactStart": "1826-04-30",
+      "exactEnd": "1827-04-07",
+      "sources": [
+        {
+          "title": "Andreas Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "ioannis-kapodistrias",
+      "state": "first-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "Governor",
+        "fa": "حاکم"
+      },
+      "start": 1828,
+      "end": 1831,
+      "exactEnd": "1831-10-09",
+      "note": {
+        "en": "Sources date the start of his term to 18 or 20 January 1828. From April 1827 a three-member committee governed in his name until he arrived.",
+        "fa": "منابع آغاز دورهٔ او را ۱۸ یا ۲۰ ژانویهٔ ۱۸۲۸ نوشته‌اند. از آوریل ۱۸۲۷ تا رسیدن او کمیته‌ای سه‌نفره به نام او حکومت می‌کرد."
+      },
+      "sources": [
+        {
+          "title": "Ioannis Kapodistrias — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ioannis_Kapodistrias"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "ioannis-kapodistrias",
+      "state": "first-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Governor",
+        "fa": "حاکم"
+      },
+      "start": 1828,
+      "end": 1831,
+      "exactEnd": "1831-10-09",
+      "note": {
+        "en": "Sources date the start of his term to 18 or 20 January 1828. From April 1827 a three-member committee governed in his name until he arrived.",
+        "fa": "منابع آغاز دورهٔ او را ۱۸ یا ۲۰ ژانویهٔ ۱۸۲۸ نوشته‌اند. از آوریل ۱۸۲۷ تا رسیدن او کمیته‌ای سه‌نفره به نام او حکومت می‌کرد."
+      },
+      "sources": [
+        {
+          "title": "Ioannis Kapodistrias — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ioannis_Kapodistrias"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "augustinos-kapodistrias",
+      "state": "first-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "Governor",
+        "fa": "حاکم"
+      },
+      "start": 1831,
+      "end": 1832,
+      "exactStart": "1831-10-09",
+      "exactEnd": "1832-04-09",
+      "note": {
+        "en": "Until December 1831 he governed as president of the Administrative Committee.",
+        "fa": "تا دسامبر ۱۸۳۱ به‌عنوان رئیس کمیتهٔ اداری حکومت کرد."
+      },
+      "sources": [
+        {
+          "title": "Augustinos Kapodistrias — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Augustinos_Kapodistrias"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "augustinos-kapodistrias",
+      "state": "first-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Governor",
+        "fa": "حاکم"
+      },
+      "start": 1831,
+      "end": 1832,
+      "exactStart": "1831-10-09",
+      "exactEnd": "1832-04-09",
+      "note": {
+        "en": "Until December 1831 he governed as president of the Administrative Committee.",
+        "fa": "تا دسامبر ۱۸۳۱ به‌عنوان رئیس کمیتهٔ اداری حکومت کرد."
+      },
+      "sources": [
+        {
+          "title": "Augustinos Kapodistrias — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Augustinos_Kapodistrias"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "otto",
+      "state": "kingdom-of-greece",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1832,
+      "end": 1862,
+      "exactStart": "1832-05-07",
+      "exactEnd": "1862-10-23",
+      "note": {
+        "en": "Chosen as king in May 1832; he arrived in January 1833, and a regency council governed for him until 1835.",
+        "fa": "در مه ۱۸۳۲ به پادشاهی برگزیده شد؛ در ژانویهٔ ۱۸۳۳ رسید و تا ۱۸۳۵ شورای نیابت سلطنت به جای او حکومت کرد."
+      },
+      "sources": [
+        {
+          "title": "Otto of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "constantine-i",
+      "state": "kingdom-of-greece",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1913,
+      "end": 1917,
+      "exactStart": "1913-03-18",
+      "exactEnd": "1917-06-11",
+      "sources": [
+        {
+          "title": "Constantine I of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Constantine_I_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "constantine-i",
+      "state": "kingdom-of-greece",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1920,
+      "end": 1922,
+      "exactStart": "1920-12-19",
+      "exactEnd": "1922-09-27",
+      "sources": [
+        {
+          "title": "Constantine I of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Constantine_I_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "george-ii",
+      "state": "kingdom-of-greece",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1922,
+      "end": 1924,
+      "exactStart": "1922-09-27",
+      "exactEnd": "1924-03-25",
+      "sources": [
+        {
+          "title": "George II of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_II_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "george-ii",
+      "state": "kingdom-of-greece",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1935,
+      "end": 1947,
+      "exactStart": "1935-11-25",
+      "exactEnd": "1947-04-01",
+      "note": {
+        "en": "In exile from 1941 to 1944. Archbishop Damaskinos was regent from 31 December 1944 to 27 September 1946.",
+        "fa": "از ۱۹۴۱ تا ۱۹۴۴ در تبعید بود. اسقف اعظم داماسکینوس از ۳۱ دسامبر ۱۹۴۴ تا ۲۷ سپتامبر ۱۹۴۶ نایب‌السلطنه بود."
+      },
+      "sources": [
+        {
+          "title": "George II of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_II_of_Greece"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "josef-ludwig-von-armansperg",
+      "state": "kingdom-of-greece",
+      "office": "other",
+      "title": {
+        "en": "Chairman of the Regency Council",
+        "fa": "رئیس شورای نیابت سلطنت"
+      },
+      "start": 1833,
+      "end": 1835,
+      "exactStart": "1833-02-06",
+      "exactEnd": "1835-06-01",
+      "sources": [
+        {
+          "title": "Josef Ludwig von Armansperg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Josef_Ludwig_von_Armansperg"
+        },
+        {
+          "title": "List of regents of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_regents_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "damaskinos",
+      "state": "kingdom-of-greece",
+      "office": "other",
+      "title": {
+        "en": "Regent",
+        "fa": "نایب‌السلطنه"
+      },
+      "start": 1944,
+      "end": 1946,
+      "exactStart": "1944-12-31",
+      "exactEnd": "1946-09-27",
+      "sources": [
+        {
+          "title": "Damaskinos of Athens — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Damaskinos_of_Athens"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-zoitakis",
+      "state": "greek-junta",
+      "office": "other",
+      "title": {
+        "en": "Regent",
+        "fa": "نایب‌السلطنه"
+      },
+      "start": 1967,
+      "end": 1972,
+      "exactStart": "1967-12-13",
+      "exactEnd": "1972-03-21",
+      "sources": [
+        {
+          "title": "Georgios Zoitakis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Zoitakis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-papadopoulos",
+      "state": "greek-junta",
+      "office": "other",
+      "title": {
+        "en": "Regent",
+        "fa": "نایب‌السلطنه"
+      },
+      "start": 1972,
+      "end": 1973,
+      "exactStart": "1972-03-21",
+      "exactEnd": "1973-06-01",
+      "sources": [
+        {
+          "title": "Georgios Papadopoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Papadopoulos"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "pavlos-kountouriotis",
+      "state": "second-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1924,
+      "end": 1926,
+      "exactStart": "1924-03-25",
+      "exactEnd": "1926-03-15",
+      "sources": [
+        {
+          "title": "Pavlos Kountouriotis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pavlos_Kountouriotis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-pangalos",
+      "state": "second-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1926,
+      "end": 1926,
+      "exactStart": "1926-03-15",
+      "exactEnd": "1926-08-22",
+      "note": {
+        "en": "Acting until he was elected on 18 April 1926.",
+        "fa": "تا انتخابش در ۱۸ آوریل ۱۹۲۶ سرپرست بود."
+      },
+      "sources": [
+        {
+          "title": "Theodoros Pangalos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Pangalos"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "pavlos-kountouriotis",
+      "state": "second-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1926,
+      "end": 1929,
+      "exactStart": "1926-08-22",
+      "exactEnd": "1929-12-10",
+      "sources": [
+        {
+          "title": "Pavlos Kountouriotis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pavlos_Kountouriotis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "second-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1929,
+      "end": 1935,
+      "exactStart": "1929-12-10",
+      "exactEnd": "1935-10-10",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "phaedon-gizikis",
+      "state": "greek-junta",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1973,
+      "end": 1974,
+      "exactStart": "1973-11-25",
+      "exactEnd": "1974-07-24",
+      "sources": [
+        {
+          "title": "Phaedon Gizikis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Phaedon_Gizikis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "phaedon-gizikis",
+      "state": "third-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1974,
+      "end": 1974,
+      "exactStart": "1974-07-24",
+      "exactEnd": "1974-12-18",
+      "sources": [
+        {
+          "title": "Phaedon Gizikis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Phaedon_Gizikis"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-tsatsos",
+      "state": "third-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1975,
+      "end": 1980,
+      "exactStart": "1975-07-19",
+      "exactEnd": "1980-05-10",
+      "sources": [
+        {
+          "title": "Konstantinos Tsatsos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Tsatsos"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "karolos-papoulias",
+      "state": "third-hellenic-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 2005,
+      "end": 2015,
+      "exactStart": "2005-03-12",
+      "exactEnd": "2015-03-13",
+      "sources": [
+        {
+          "title": "Karolos Papoulias — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karolos_Papoulias"
+        },
+        {
+          "title": "List of heads of state of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-kountouriotis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Administrative Committee",
+        "fa": "رئیس کمیتهٔ اداری"
+      },
+      "start": 1832,
+      "end": 1832,
+      "note": {
+        "en": "Headed the committee that governed after the departure of Augustinos Kapodistrias, before the regency of King Otto. Several rival committees claimed authority in 1832.",
+        "fa": "ریاست کمیته‌ای را داشت که پس از رفتن آوگوستینوس کاپودیستریاس و پیش از نیابت سلطنت شاه اتو حکومت می‌کرد. در ۱۸۳۲ چند کمیتهٔ رقیب مدعی قدرت بودند."
+      },
+      "sources": [
+        {
+          "title": "Georgios Kountouriotis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Kountouriotis"
+        },
+        {
+          "title": "Administrative Committee of Greece (1832) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Administrative_Committee_of_Greece_(1832)"
+        }
+      ]
+    },
+    {
+      "person": "spyridon-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Ministerial Council",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1833,
+      "end": 1833,
+      "exactStart": "1833-02-06",
+      "exactEnd": "1833-10-24",
+      "sources": [
+        {
+          "title": "Spyridon Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spyridon_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-mavrokordatos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Ministerial Council",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1833,
+      "end": 1834,
+      "exactStart": "1833-10-24",
+      "exactEnd": "1834-06-12",
+      "sources": [
+        {
+          "title": "Alexandros Mavrokordatos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Mavrokordatos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "ioannis-kolettis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Ministerial Council",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1834,
+      "end": 1835,
+      "exactStart": "1834-06-12",
+      "exactEnd": "1835-05-21",
+      "sources": [
+        {
+          "title": "Ioannis Kolettis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ioannis_Kolettis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "josef-ludwig-von-armansperg",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chief Secretary of State",
+        "fa": "دبیرکل دولت"
+      },
+      "start": 1835,
+      "end": 1837,
+      "exactStart": "1835-05-21",
+      "exactEnd": "1837-02-14",
+      "sources": [
+        {
+          "title": "Josef Ludwig von Armansperg — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Josef_Ludwig_von_Armansperg"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "ignaz-von-rudhart",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chief Secretary of State",
+        "fa": "دبیرکل دولت"
+      },
+      "start": 1837,
+      "end": 1837,
+      "exactStart": "1837-02-14",
+      "exactEnd": "1837-12-20",
+      "sources": [
+        {
+          "title": "Ignaz von Rudhart — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ignaz_von_Rudhart"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "otto",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "King, heading the government in person",
+        "fa": "پادشاه، در مقام رئیس دولت"
+      },
+      "start": 1837,
+      "end": 1841,
+      "exactStart": "1837-12-20",
+      "exactEnd": "1841-07-06",
+      "sources": [
+        {
+          "title": "Otto of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_of_Greece"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-mavrokordatos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Chief Secretary of State",
+        "fa": "دبیرکل دولت"
+      },
+      "start": 1841,
+      "end": 1841,
+      "exactStart": "1841-07-06",
+      "exactEnd": "1841-08-22",
+      "sources": [
+        {
+          "title": "Alexandros Mavrokordatos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Mavrokordatos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "otto",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "King, heading the government in person",
+        "fa": "پادشاه، در مقام رئیس دولت"
+      },
+      "start": 1841,
+      "end": 1843,
+      "exactStart": "1841-08-22",
+      "exactEnd": "1843-09-15",
+      "sources": [
+        {
+          "title": "Otto of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_of_Greece"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "andreas-metaxas",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1843,
+      "end": 1844,
+      "exactStart": "1843-09-15",
+      "exactEnd": "1844-02-24",
+      "sources": [
+        {
+          "title": "Andreas Metaxas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Metaxas"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-kanaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1844,
+      "end": 1844,
+      "exactStart": "1844-02-24",
+      "exactEnd": "1844-04-11",
+      "sources": [
+        {
+          "title": "Konstantinos Kanaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Kanaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-mavrokordatos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1844,
+      "end": 1844,
+      "exactStart": "1844-04-11",
+      "exactEnd": "1844-08-16",
+      "sources": [
+        {
+          "title": "Alexandros Mavrokordatos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Mavrokordatos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "ioannis-kolettis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1844,
+      "end": 1847,
+      "exactStart": "1844-08-18",
+      "exactEnd": "1847-09-17",
+      "sources": [
+        {
+          "title": "Ioannis Kolettis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ioannis_Kolettis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "kitsos-tzavelas",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1847,
+      "end": 1848,
+      "exactStart": "1847-09-17",
+      "exactEnd": "1848-03-20",
+      "sources": [
+        {
+          "title": "Kitsos Tzavelas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitsos_Tzavelas"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-kountouriotis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1848,
+      "exactStart": "1848-03-20",
+      "exactEnd": "1848-10-24",
+      "sources": [
+        {
+          "title": "Georgios Kountouriotis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Kountouriotis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-kanaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1848,
+      "end": 1849,
+      "exactStart": "1848-11-08",
+      "exactEnd": "1849-12-26",
+      "sources": [
+        {
+          "title": "Konstantinos Kanaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Kanaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "antonios-kriezis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1849,
+      "end": 1854,
+      "exactStart": "1849-12-26",
+      "exactEnd": "1854-05-28",
+      "sources": [
+        {
+          "title": "Antonios Kriezis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonios_Kriezis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-mavrokordatos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1854,
+      "end": 1855,
+      "exactStart": "1854-05-28",
+      "exactEnd": "1855-10-11",
+      "sources": [
+        {
+          "title": "Alexandros Mavrokordatos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Mavrokordatos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1855,
+      "end": 1857,
+      "exactStart": "1855-10-11",
+      "exactEnd": "1857-11-25",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "athanasios-miaoulis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1857,
+      "end": 1862,
+      "exactStart": "1857-11-25",
+      "exactEnd": "1862-06-07",
+      "sources": [
+        {
+          "title": "Athanasios Miaoulis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Athanasios_Miaoulis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "gennaios-kolokotronis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1862,
+      "end": 1862,
+      "exactStart": "1862-06-07",
+      "exactEnd": "1862-10-23",
+      "sources": [
+        {
+          "title": "Gennaios Kolokotronis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gennaios_Kolokotronis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1862,
+      "end": 1863,
+      "exactStart": "1862-10-23",
+      "exactEnd": "1863-02-21",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "zinovios-valvis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1863,
+      "end": 1863,
+      "exactStart": "1863-02-23",
+      "exactEnd": "1863-04-06",
+      "sources": [
+        {
+          "title": "Zinovios Valvis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zinovios_Valvis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "diomidis-kyriakos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1863,
+      "end": 1863,
+      "exactStart": "1863-04-08",
+      "exactEnd": "1863-05-11",
+      "sources": [
+        {
+          "title": "Diomidis Kyriakos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diomidis_Kyriakos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "benizelos-roufos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1863,
+      "end": 1863,
+      "exactStart": "1863-05-11",
+      "exactEnd": "1863-10-30",
+      "sources": [
+        {
+          "title": "Benizelos Roufos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Benizelos_Roufos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1863,
+      "end": 1864,
+      "exactStart": "1863-11-06",
+      "exactEnd": "1864-03-17",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-kanaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1864,
+      "end": 1864,
+      "exactStart": "1864-03-17",
+      "exactEnd": "1864-04-28",
+      "sources": [
+        {
+          "title": "Konstantinos Kanaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Kanaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "zinovios-valvis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1864,
+      "end": 1864,
+      "exactStart": "1864-04-28",
+      "exactEnd": "1864-08-07",
+      "sources": [
+        {
+          "title": "Zinovios Valvis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zinovios_Valvis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-kanaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1864,
+      "end": 1865,
+      "exactStart": "1864-08-07",
+      "exactEnd": "1865-03-14",
+      "sources": [
+        {
+          "title": "Konstantinos Kanaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Kanaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1865,
+      "end": 1865,
+      "exactStart": "1865-03-14",
+      "exactEnd": "1865-11-01",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "epameinondas-deligeorgis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1865,
+      "end": 1865,
+      "exactStart": "1865-11-01",
+      "exactEnd": "1865-11-15",
+      "sources": [
+        {
+          "title": "Epameinondas Deligeorgis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Epameinondas_Deligeorgis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1865,
+      "end": 1865,
+      "exactStart": "1865-11-15",
+      "exactEnd": "1865-11-18",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1865,
+      "end": 1865,
+      "exactStart": "1865-11-18",
+      "exactEnd": "1865-11-25",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "epameinondas-deligeorgis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1865,
+      "end": 1865,
+      "exactStart": "1865-11-25",
+      "exactEnd": "1865-12-10",
+      "sources": [
+        {
+          "title": "Epameinondas Deligeorgis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Epameinondas_Deligeorgis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "benizelos-roufos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1865,
+      "end": 1866,
+      "exactStart": "1865-12-10",
+      "exactEnd": "1866-06-21",
+      "sources": [
+        {
+          "title": "Benizelos Roufos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Benizelos_Roufos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1866,
+      "end": 1866,
+      "exactStart": "1866-06-21",
+      "exactEnd": "1866-12-29",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1866,
+      "end": 1868,
+      "exactStart": "1866-12-30",
+      "exactEnd": "1868-01-01",
+      "note": {
+        "en": "Dates are in the Gregorian calendar. 20 December 1867 in the Julian calendar, which Greece used until 1923, is 1 January 1868.",
+        "fa": "تاریخ‌ها به تقویم گرگوری است. ۲۰ دسامبر ۱۸۶۷ در تقویم ژولینی، که یونان تا ۱۹۲۳ به کار می‌برد، برابر ۱ ژانویه ۱۸۶۸ است."
+      },
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "aristeidis-moraitinis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1868,
+      "end": 1868,
+      "exactStart": "1868-01-01",
+      "exactEnd": "1868-02-06",
+      "note": {
+        "en": "Dates are in the Gregorian calendar. 20 December 1867 in the Julian calendar, which Greece used until 1923, is 1 January 1868.",
+        "fa": "تاریخ‌ها به تقویم گرگوری است. ۲۰ دسامبر ۱۸۶۷ در تقویم ژولینی، که یونان تا ۱۹۲۳ به کار می‌برد، برابر ۱ ژانویه ۱۸۶۸ است."
+      },
+      "sources": [
+        {
+          "title": "Aristeidis Moraitinis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aristeidis_Moraitinis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1868,
+      "end": 1869,
+      "exactStart": "1868-02-06",
+      "exactEnd": "1869-02-06",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "thrasyvoulos-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1869,
+      "end": 1870,
+      "exactStart": "1869-02-06",
+      "exactEnd": "1870-07-21",
+      "sources": [
+        {
+          "title": "Thrasyvoulos Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thrasyvoulos_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "epameinondas-deligeorgis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1870,
+      "end": 1870,
+      "exactStart": "1870-07-21",
+      "exactEnd": "1870-12-15",
+      "sources": [
+        {
+          "title": "Epameinondas Deligeorgis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Epameinondas_Deligeorgis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1870,
+      "end": 1871,
+      "exactStart": "1870-12-15",
+      "exactEnd": "1871-11-09",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "thrasyvoulos-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1871,
+      "end": 1872,
+      "exactStart": "1871-11-09",
+      "exactEnd": "1872-01-06",
+      "note": {
+        "en": "Dates are in the Gregorian calendar. 25 December 1871 in the Julian calendar, which Greece used until 1923, is 6 January 1872.",
+        "fa": "تاریخ‌ها به تقویم گرگوری است. ۲۵ دسامبر ۱۸۷۱ در تقویم ژولینی، که یونان تا ۱۹۲۳ به کار می‌برد، برابر ۶ ژانویه ۱۸۷۲ است."
+      },
+      "sources": [
+        {
+          "title": "Thrasyvoulos Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thrasyvoulos_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1872,
+      "end": 1872,
+      "exactStart": "1872-01-06",
+      "exactEnd": "1872-07-20",
+      "note": {
+        "en": "Dates are in the Gregorian calendar. 25 December 1871 in the Julian calendar, which Greece used until 1923, is 6 January 1872.",
+        "fa": "تاریخ‌ها به تقویم گرگوری است. ۲۵ دسامبر ۱۸۷۱ در تقویم ژولینی، که یونان تا ۱۹۲۳ به کار می‌برد، برابر ۶ ژانویه ۱۸۷۲ است."
+      },
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "epameinondas-deligeorgis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1872,
+      "end": 1874,
+      "exactStart": "1872-07-20",
+      "exactEnd": "1874-02-21",
+      "sources": [
+        {
+          "title": "Epameinondas Deligeorgis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Epameinondas_Deligeorgis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-voulgaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1874,
+      "end": 1875,
+      "exactStart": "1874-02-21",
+      "exactEnd": "1875-05-09",
+      "sources": [
+        {
+          "title": "Dimitrios Voulgaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Voulgaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1875,
+      "end": 1875,
+      "exactStart": "1875-05-09",
+      "exactEnd": "1875-10-27",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1875,
+      "end": 1876,
+      "exactStart": "1875-10-27",
+      "exactEnd": "1876-12-08",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "epameinondas-deligeorgis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1876,
+      "end": 1876,
+      "exactStart": "1876-12-08",
+      "exactEnd": "1876-12-13",
+      "sources": [
+        {
+          "title": "Epameinondas Deligeorgis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Epameinondas_Deligeorgis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1876,
+      "end": 1877,
+      "exactStart": "1876-12-13",
+      "exactEnd": "1877-03-10",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "epameinondas-deligeorgis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1877,
+      "end": 1877,
+      "exactStart": "1877-03-10",
+      "exactEnd": "1877-05-31",
+      "sources": [
+        {
+          "title": "Epameinondas Deligeorgis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Epameinondas_Deligeorgis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1877,
+      "end": 1877,
+      "exactStart": "1877-05-31",
+      "exactEnd": "1877-06-07",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-kanaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1877,
+      "end": 1877,
+      "exactStart": "1877-06-07",
+      "exactEnd": "1877-09-14",
+      "sources": [
+        {
+          "title": "Konstantinos Kanaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Kanaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1878,
+      "end": 1878,
+      "exactStart": "1878-01-23",
+      "exactEnd": "1878-11-02",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1878,
+      "end": 1878,
+      "exactStart": "1878-11-02",
+      "exactEnd": "1878-11-07",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1878,
+      "end": 1880,
+      "exactStart": "1878-11-07",
+      "exactEnd": "1880-03-22",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1880,
+      "end": 1880,
+      "exactStart": "1880-03-22",
+      "exactEnd": "1880-10-25",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koumoundouros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1880,
+      "end": 1882,
+      "exactStart": "1880-10-25",
+      "exactEnd": "1882-03-15",
+      "sources": [
+        {
+          "title": "Alexandros Koumoundouros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koumoundouros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1882,
+      "end": 1885,
+      "exactStart": "1882-03-15",
+      "exactEnd": "1885-05-01",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-deligiannis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1885,
+      "end": 1886,
+      "exactStart": "1885-05-01",
+      "exactEnd": "1886-05-12",
+      "sources": [
+        {
+          "title": "Theodoros Deligiannis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Deligiannis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-valvis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1886,
+      "end": 1886,
+      "exactStart": "1886-05-12",
+      "exactEnd": "1886-05-21",
+      "sources": [
+        {
+          "title": "Dimitrios Valvis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Valvis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1886,
+      "end": 1890,
+      "exactStart": "1886-05-21",
+      "exactEnd": "1890-11-05",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-deligiannis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1890,
+      "end": 1892,
+      "exactStart": "1890-11-05",
+      "note": {
+        "en": "The list of prime ministers gives both 10 and 18 February 1892 for the change of government.",
+        "fa": "فهرست نخست‌وزیران برای تغییر دولت هم ۱۰ و هم ۱۸ فوریهٔ ۱۸۹۲ را آورده است."
+      },
+      "sources": [
+        {
+          "title": "Theodoros Deligiannis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Deligiannis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-konstantopoulos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1892,
+      "end": 1892,
+      "exactEnd": "1892-06-22",
+      "sources": [
+        {
+          "title": "Konstantinos Konstantopoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Konstantopoulos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1892,
+      "end": 1893,
+      "exactStart": "1892-06-22",
+      "exactEnd": "1893-05-15",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "sotirios-sotiropoulos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1893,
+      "end": 1893,
+      "exactStart": "1893-05-15",
+      "exactEnd": "1893-11-11",
+      "sources": [
+        {
+          "title": "Sotirios Sotiropoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sotirios_Sotiropoulos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "charilaos-trikoupis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1893,
+      "end": 1895,
+      "exactStart": "1893-11-11",
+      "exactEnd": "1895-01-24",
+      "sources": [
+        {
+          "title": "Charilaos Trikoupis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charilaos_Trikoupis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-deligiannis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1895,
+      "end": 1895,
+      "exactStart": "1895-01-24",
+      "exactEnd": "1895-06-12",
+      "sources": [
+        {
+          "title": "Nikolaos Deligiannis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Deligiannis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-deligiannis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1895,
+      "end": 1897,
+      "exactStart": "1895-06-12",
+      "exactEnd": "1897-04-30",
+      "sources": [
+        {
+          "title": "Theodoros Deligiannis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Deligiannis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-rallis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1897,
+      "end": 1897,
+      "exactStart": "1897-04-30",
+      "exactEnd": "1897-10-03",
+      "sources": [
+        {
+          "title": "Dimitrios Rallis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Rallis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1897,
+      "end": 1899,
+      "exactStart": "1897-10-03",
+      "exactEnd": "1899-04-14",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-theotokis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1899,
+      "end": 1901,
+      "exactStart": "1899-04-14",
+      "exactEnd": "1901-11-25",
+      "sources": [
+        {
+          "title": "Georgios Theotokis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Theotokis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1901,
+      "end": 1902,
+      "exactStart": "1901-11-25",
+      "exactEnd": "1902-12-01",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-deligiannis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1902,
+      "end": 1903,
+      "exactStart": "1902-12-07",
+      "exactEnd": "1903-06-27",
+      "sources": [
+        {
+          "title": "Theodoros Deligiannis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Deligiannis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-theotokis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1903,
+      "end": 1903,
+      "exactStart": "1903-06-27",
+      "exactEnd": "1903-07-11",
+      "sources": [
+        {
+          "title": "Georgios Theotokis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Theotokis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-rallis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1903,
+      "end": 1903,
+      "exactStart": "1903-07-11",
+      "exactEnd": "1903-12-19",
+      "sources": [
+        {
+          "title": "Dimitrios Rallis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Rallis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-theotokis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1903,
+      "end": 1904,
+      "exactStart": "1903-12-19",
+      "exactEnd": "1904-12-30",
+      "sources": [
+        {
+          "title": "Georgios Theotokis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Theotokis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-deligiannis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1904,
+      "end": 1905,
+      "exactStart": "1904-12-30",
+      "exactEnd": "1905-06-22",
+      "sources": [
+        {
+          "title": "Theodoros Deligiannis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Deligiannis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-rallis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1905,
+      "end": 1905,
+      "exactStart": "1905-06-22",
+      "exactEnd": "1905-12-21",
+      "sources": [
+        {
+          "title": "Dimitrios Rallis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Rallis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-theotokis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1905,
+      "end": 1909,
+      "exactStart": "1905-12-21",
+      "exactEnd": "1909-07-20",
+      "sources": [
+        {
+          "title": "Georgios Theotokis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Theotokis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-rallis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1909,
+      "end": 1909,
+      "exactStart": "1909-07-20",
+      "exactEnd": "1909-08-28",
+      "sources": [
+        {
+          "title": "Dimitrios Rallis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Rallis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "kyriakoulis-mavromichalis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1909,
+      "end": 1910,
+      "exactStart": "1909-08-28",
+      "exactEnd": "1910-01-31",
+      "sources": [
+        {
+          "title": "Kyriakoulis Mavromichalis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kyriakoulis_Mavromichalis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "stefanos-dragoumis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1910,
+      "end": 1910,
+      "exactStart": "1910-01-31",
+      "exactEnd": "1910-10-19",
+      "sources": [
+        {
+          "title": "Stefanos Dragoumis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stefanos_Dragoumis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1910,
+      "end": 1915,
+      "exactStart": "1910-10-19",
+      "exactEnd": "1915-03-10",
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-gounaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1915,
+      "end": 1915,
+      "exactStart": "1915-03-10",
+      "exactEnd": "1915-08-23",
+      "sources": [
+        {
+          "title": "Dimitrios Gounaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Gounaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1915,
+      "end": 1915,
+      "exactStart": "1915-08-23",
+      "exactEnd": "1915-10-07",
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1915,
+      "end": 1915,
+      "exactStart": "1915-10-07",
+      "exactEnd": "1915-11-07",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "stefanos-skouloudis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1915,
+      "end": 1916,
+      "exactStart": "1915-11-07",
+      "exactEnd": "1916-06-22",
+      "sources": [
+        {
+          "title": "Stefanos Skouloudis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stefanos_Skouloudis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1916,
+      "end": 1916,
+      "exactStart": "1916-06-22",
+      "exactEnd": "1916-09-16",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-kalogeropoulos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1916,
+      "end": 1916,
+      "exactStart": "1916-09-16",
+      "exactEnd": "1916-10-10",
+      "sources": [
+        {
+          "title": "Nikolaos Kalogeropoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Kalogeropoulos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "spyridon-lambros",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1916,
+      "end": 1917,
+      "exactStart": "1916-10-10",
+      "exactEnd": "1917-05-04",
+      "sources": [
+        {
+          "title": "Spyridon Lambros — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spyridon_Lambros"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1917,
+      "end": 1917,
+      "exactStart": "1917-05-04",
+      "exactEnd": "1917-06-27",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1917,
+      "end": 1920,
+      "exactStart": "1917-06-27",
+      "exactEnd": "1920-11-17",
+      "note": {
+        "en": "From October 1916 he had headed the rival Provisional Government of National Defence in Thessaloniki.",
+        "fa": "از اکتبر ۱۹۱۶ ریاست دولت رقیب، دولت موقت دفاع ملی در تسالونیکی، را داشت."
+      },
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-rallis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1920,
+      "end": 1921,
+      "exactStart": "1920-11-17",
+      "exactEnd": "1921-02-06",
+      "sources": [
+        {
+          "title": "Dimitrios Rallis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Rallis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-kalogeropoulos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1921,
+      "end": 1921,
+      "exactStart": "1921-02-06",
+      "exactEnd": "1921-04-08",
+      "sources": [
+        {
+          "title": "Nikolaos Kalogeropoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Kalogeropoulos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "dimitrios-gounaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1921,
+      "end": 1922,
+      "exactStart": "1921-04-08",
+      "exactEnd": "1922-05-16",
+      "sources": [
+        {
+          "title": "Dimitrios Gounaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dimitrios_Gounaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-stratos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1922,
+      "end": 1922,
+      "exactStart": "1922-05-16",
+      "exactEnd": "1922-05-22",
+      "sources": [
+        {
+          "title": "Nikolaos Stratos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Stratos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "petros-protopapadakis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1922,
+      "end": 1922,
+      "exactStart": "1922-05-22",
+      "exactEnd": "1922-09-10",
+      "sources": [
+        {
+          "title": "Petros Protopapadakis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Petros_Protopapadakis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-triantafyllakos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1922,
+      "end": 1922,
+      "exactStart": "1922-09-10",
+      "exactEnd": "1922-09-29",
+      "sources": [
+        {
+          "title": "Nikolaos Triantafyllakos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Triantafyllakos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "sotirios-krokidas",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1922,
+      "end": 1922,
+      "exactStart": "1922-09-30",
+      "exactEnd": "1922-11-27",
+      "sources": [
+        {
+          "title": "Sotirios Krokidas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sotirios_Krokidas"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "stylianos-gonatas",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1922,
+      "end": 1924,
+      "exactStart": "1922-11-27",
+      "exactEnd": "1924-01-11",
+      "sources": [
+        {
+          "title": "Stylianos Gonatas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stylianos_Gonatas"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1924,
+      "end": 1924,
+      "exactStart": "1924-01-11",
+      "exactEnd": "1924-02-06",
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "georgios-kafantaris",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1924,
+      "end": 1924,
+      "exactStart": "1924-02-06",
+      "exactEnd": "1924-03-12",
+      "sources": [
+        {
+          "title": "Georgios Kafantaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgios_Kafantaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "theodoros-pangalos",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1925,
+      "end": 1926,
+      "exactStart": "1925-06-26",
+      "exactEnd": "1926-07-19",
+      "sources": [
+        {
+          "title": "Theodoros Pangalos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodoros_Pangalos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-zaimis",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1926,
+      "end": 1928,
+      "exactStart": "1926-12-04",
+      "exactEnd": "1928-07-04",
+      "sources": [
+        {
+          "title": "Alexandros Zaimis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Zaimis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1928,
+      "end": 1932,
+      "exactStart": "1928-07-04",
+      "exactEnd": "1932-05-26",
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1932,
+      "end": 1932,
+      "exactStart": "1932-06-05",
+      "exactEnd": "1932-11-04",
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "eleftherios-venizelos",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1933,
+      "end": 1933,
+      "exactStart": "1933-01-16",
+      "exactEnd": "1933-03-06",
+      "sources": [
+        {
+          "title": "Eleftherios Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "panagis-tsaldaris",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1932,
+      "end": 1933,
+      "exactStart": "1932-11-04",
+      "exactEnd": "1933-01-16",
+      "sources": [
+        {
+          "title": "Panagis Tsaldaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Panagis_Tsaldaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "panagis-tsaldaris",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1933,
+      "end": 1935,
+      "exactStart": "1933-03-10",
+      "exactEnd": "1935-10-10",
+      "sources": [
+        {
+          "title": "Panagis Tsaldaris — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Panagis_Tsaldaris"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "themistoklis-sofoulis",
+      "state": "second-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1924,
+      "end": 1924,
+      "exactStart": "1924-07-24",
+      "exactEnd": "1924-10-07",
+      "sources": [
+        {
+          "title": "Themistoklis Sofoulis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Themistoklis_Sofoulis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "themistoklis-sofoulis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1945,
+      "end": 1946,
+      "exactStart": "1945-11-22",
+      "exactEnd": "1946-04-04",
+      "sources": [
+        {
+          "title": "Themistoklis Sofoulis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Themistoklis_Sofoulis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "themistoklis-sofoulis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1947,
+      "end": 1949,
+      "exactStart": "1947-09-07",
+      "exactEnd": "1949-06-24",
+      "sources": [
+        {
+          "title": "Themistoklis Sofoulis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Themistoklis_Sofoulis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexandros-koryzis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1941,
+      "end": 1941,
+      "exactStart": "1941-01-29",
+      "exactEnd": "1941-04-18",
+      "sources": [
+        {
+          "title": "Alexandros Koryzis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandros_Koryzis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "emmanouil-tsouderos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1941,
+      "end": 1944,
+      "exactStart": "1941-04-21",
+      "exactEnd": "1944-04-14",
+      "note": {
+        "en": "Headed the government in exile, in London and Cairo, from 1941.",
+        "fa": "از ۱۹۴۱ ریاست دولت در تبعید را در لندن و قاهره داشت."
+      },
+      "sources": [
+        {
+          "title": "Emmanouil Tsouderos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emmanouil_Tsouderos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "panagiotis-kanellopoulos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1945,
+      "end": 1945,
+      "exactStart": "1945-11-01",
+      "exactEnd": "1945-11-22",
+      "sources": [
+        {
+          "title": "Panagiotis Kanellopoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Panagiotis_Kanellopoulos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "panagiotis-kanellopoulos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1967,
+      "end": 1967,
+      "exactStart": "1967-04-03",
+      "exactEnd": "1967-04-21",
+      "sources": [
+        {
+          "title": "Panagiotis Kanellopoulos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Panagiotis_Kanellopoulos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-karamanlis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1955,
+      "end": 1958,
+      "exactStart": "1955-10-06",
+      "exactEnd": "1958-03-05",
+      "sources": [
+        {
+          "title": "Konstantinos Karamanlis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Karamanlis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-karamanlis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1958,
+      "end": 1961,
+      "exactStart": "1958-05-17",
+      "exactEnd": "1961-09-20",
+      "sources": [
+        {
+          "title": "Konstantinos Karamanlis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Karamanlis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-karamanlis",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1961,
+      "end": 1963,
+      "exactStart": "1961-11-04",
+      "exactEnd": "1963-06",
+      "sources": [
+        {
+          "title": "Konstantinos Karamanlis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Karamanlis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "konstantinos-karamanlis",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1974,
+      "end": 1980,
+      "exactStart": "1974-07-24",
+      "exactEnd": "1980-05-10",
+      "sources": [
+        {
+          "title": "Konstantinos Karamanlis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantinos_Karamanlis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "andreas-papandreou",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1981,
+      "end": 1989,
+      "exactStart": "1981-10-21",
+      "exactEnd": "1989-07-02",
+      "sources": [
+        {
+          "title": "Andreas Papandreou — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Papandreou"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "andreas-papandreou",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1993,
+      "end": 1996,
+      "exactStart": "1993-10-13",
+      "exactEnd": "1996-01-22",
+      "sources": [
+        {
+          "title": "Andreas Papandreou — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Papandreou"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "tzannis-tzannetakis",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1989,
+      "end": 1989,
+      "exactStart": "1989-07-02",
+      "exactEnd": "1989-10-12",
+      "sources": [
+        {
+          "title": "Tzannis Tzannetakis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tzannis_Tzannetakis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "costas-simitis",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1996,
+      "end": 2004,
+      "exactStart": "1996-01-22",
+      "exactEnd": "2004-03-10",
+      "sources": [
+        {
+          "title": "Costas Simitis — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Costas_Simitis"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "sofoklis-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1944,
+      "end": 1944,
+      "exactStart": "1944-04-14",
+      "exactEnd": "1944-04-26",
+      "sources": [
+        {
+          "title": "Sofoklis Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sofoklis_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "sofoklis-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1950,
+      "end": 1950,
+      "exactStart": "1950-03-23",
+      "exactEnd": "1950-04-15",
+      "sources": [
+        {
+          "title": "Sofoklis Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sofoklis_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "sofoklis-venizelos",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1950,
+      "end": 1951,
+      "exactStart": "1950-08-21",
+      "exactEnd": "1951-10-27",
+      "sources": [
+        {
+          "title": "Sofoklis Venizelos — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sofoklis_Venizelos"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-plastiras",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1945,
+      "end": 1945,
+      "exactStart": "1945-01-03",
+      "exactEnd": "1945-04",
+      "sources": [
+        {
+          "title": "Nikolaos Plastiras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Plastiras"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-plastiras",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1950,
+      "end": 1950,
+      "exactStart": "1950-04-15",
+      "exactEnd": "1950-08-21",
+      "sources": [
+        {
+          "title": "Nikolaos Plastiras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Plastiras"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "nikolaos-plastiras",
+      "state": "kingdom-of-greece",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1951,
+      "end": 1952,
+      "exactEnd": "1952-10-11",
+      "note": {
+        "en": "Sources date the start of this government to 27 October or 1 November 1951.",
+        "fa": "منابع آغاز این دولت را ۲۷ اکتبر یا ۱ نوامبر ۱۹۵۱ نوشته‌اند."
+      },
+      "sources": [
+        {
+          "title": "Nikolaos Plastiras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaos_Plastiras"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexis-tsipras",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 2015,
+      "end": 2015,
+      "exactStart": "2015-01-26",
+      "exactEnd": "2015-08-27",
+      "sources": [
+        {
+          "title": "Alexis Tsipras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexis_Tsipras"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    },
+    {
+      "person": "alexis-tsipras",
+      "state": "third-hellenic-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 2015,
+      "end": 2019,
+      "exactStart": "2015-09-21",
+      "exactEnd": "2019-07-08",
+      "sources": [
+        {
+          "title": "Alexis Tsipras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexis_Tsipras"
+        },
+        {
+          "title": "List of prime ministers of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Greece"
+        }
+      ]
+    }
+  ],
+  "titles": [],
+  "exclude": [
+    {
+      "wikidata": "Q486796",
+      "office": "head-of-government",
+      "reason": "R3: Anastasios Charalambis, Prime Minister for one day (16–17 September 1922, Julian calendar) in the absence of Sotirios Krokidas"
+    },
+    {
+      "wikidata": "Q2007736",
+      "office": "head-of-government",
+      "reason": "Alexandros Svolos chaired the Political Committee of National Liberation (1944), a rival government in the resistance-held mountains, not the Greek government"
+    }
+  ],
+  "flags": [
+    {
+      "state": "first-hellenic-republic",
+      "file": "Flag of Greece (1822-1978).svg",
+      "start": 1822,
+      "end": 1832,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Makaristos",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1822-1978).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281822-1978%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "kingdom-of-greece",
+      "file": "Flag of Greece (1822-1978).svg",
+      "start": 1832,
+      "end": 1863,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Makaristos",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1822-1978).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281822-1978%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "kingdom-of-greece",
+      "file": "State Flag of Greece (1863-1924 and 1935-1973).svg",
+      "name": {
+        "en": "State flag",
+        "fa": "پرچم دولتی"
+      },
+      "start": 1863,
+      "end": 1924,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Peeperman",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "State Flag of Greece (1863-1924 and 1935-1973).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:State_Flag_of_Greece_%281863-1924_and_1935-1973%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "kingdom-of-greece",
+      "file": "State Flag of Greece (1863-1924 and 1935-1973).svg",
+      "name": {
+        "en": "State flag",
+        "fa": "پرچم دولتی"
+      },
+      "start": 1935,
+      "end": 1967,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Peeperman",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "State Flag of Greece (1863-1924 and 1935-1973).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:State_Flag_of_Greece_%281863-1924_and_1935-1973%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "second-hellenic-republic",
+      "file": "Flag of Greece (1822-1978).svg",
+      "start": 1924,
+      "end": 1935,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Makaristos",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1822-1978).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281822-1978%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "hellenic-state",
+      "file": "Flag of Greece (1822-1978).svg",
+      "start": 1941,
+      "end": 1944,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Makaristos",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1822-1978).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281822-1978%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "greek-junta",
+      "file": "State Flag of Greece (1863-1924 and 1935-1973).svg",
+      "name": {
+        "en": "State flag",
+        "fa": "پرچم دولتی"
+      },
+      "start": 1967,
+      "end": 1969,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Peeperman",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "State Flag of Greece (1863-1924 and 1935-1973).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:State_Flag_of_Greece_%281863-1924_and_1935-1973%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "greek-junta",
+      "file": "Flag of Greece.svg",
+      "start": 1969,
+      "end": 1970,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Wikimedia Commons contributors",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "greek-junta",
+      "file": "Flag of Greece (1970–1975).svg",
+      "start": 1970,
+      "end": 1974,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "SeNeKa; redone by Johannes Rössel",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1970–1975).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281970%E2%80%931975%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "third-hellenic-republic",
+      "file": "Flag of Greece (1970–1975).svg",
+      "start": 1974,
+      "end": 1975,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "SeNeKa; redone by Johannes Rössel",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1970–1975).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281970%E2%80%931975%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "third-hellenic-republic",
+      "file": "Flag of Greece (1822-1978).svg",
+      "start": 1975,
+      "end": 1978,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Makaristos",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece (1822-1978).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_%281822-1978%29.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "third-hellenic-republic",
+      "file": "Flag of Greece.svg",
+      "start": 1978,
+      "end": null,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Wikimedia Commons contributors",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Greece.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+        },
+        {
+          "title": "Flag of Greece — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+        }
+      ]
+    },
+    {
+      "state": "septinsular-republic",
+      "file": "Flag of the Septinsular Republic.svg",
+      "start": 1800,
+      "end": 1807,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "Orange Tuesday",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of the Septinsular Republic.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Septinsular_Republic.svg"
+        },
+        {
+          "title": "Septinsular Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Septinsular_Republic"
+        }
+      ]
+    }
+  ]
+}

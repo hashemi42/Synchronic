@@ -7,11 +7,10 @@
     "skipToTimeline": "Skip to timeline",
     "language": "Language",
     "primaryNav": "Primary",
-    "search": "Search countries",
+    "search": "Search countries and rulers",
     "view": "View",
     "viewInfographic": "Infographic",
     "viewMap": "Map",
-    "soon": "Coming soon",
     "github": "Synchronic on GitHub (opens in a new tab)"
   },
   "home": {
@@ -101,7 +100,7 @@
   "add": {
     "trigger": "Add country",
     "title": "Add a country",
-    "search": "Search countries, in English or Persian",
+    "search": "Search countries and rulers, in English or Persian",
     "hint": "↑ ↓ to move · Enter to add or remove · Esc to close",
     "counter": "{count, number} of {max, number} lanes",
     "results": "Countries, and what each was in {year}",
@@ -109,9 +108,11 @@
     "added": "Added",
     "limit": "Lanes full",
     "close": "Close",
-    "none": "No country matches “{query}”.",
+    "none": "No country or ruler matches “{query}”.",
     "oftenCompared": "Often compared with {country}",
-    "presets": "Preset sets"
+    "presets": "Preset sets",
+    "compareBy": "Compare by",
+    "present": "today"
   },
   "world": {
     "label": "World",
@@ -137,5 +138,52 @@
     "moved": "{country} moved to lane {position, number} of {total, number}",
     "pinned": "The anchored ruler's lane stays first",
     "cancelled": "Move cancelled"
+  },
+  "map": {
+    "label": "Map of the world's borders",
+    "hint": "Arrow keys move the map, plus and minus zoom, 0 returns to your lanes. Every state on it is listed in the panel.",
+    "controls": "Map view",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "fitLanes": "Back to your lanes",
+    "fitWorld": "Whole world",
+    "borders": "Borders of",
+    "bordersOf": "Borders of {year}",
+    "today": "Today's borders",
+    "panel": "About the map",
+    "tab": {
+      "politics": "Politics",
+      "meanwhile": "Meanwhile",
+      "events": "Events",
+      "sources": "Sources"
+    },
+    "loading": "Drawing the map…",
+    "failed": "The borders could not be loaded.",
+    "shiftClick": "Shift + click to add as a lane",
+    "addLane": "Add {country} as a lane",
+    "pick": "Select a state on the map to see who ruled it.",
+    "noLane": "On the map as it stood in {year}. This state is not on the chart yet.",
+    "disputed": "Occupied land, drawn as it stood in {year}. Its annexation is not internationally recognized.",
+    "allStates": "All {count, number} states in {year}",
+    "ruledFrom": "ruled from {country}",
+    "beside": "at the same time as the state on {country}'s lane",
+    "dependency": "overseas land of {country}",
+    "member": "a state within {country}'s confederation",
+    "noEvents": "No event is on record for {year}.",
+    "eventsOf": "Events of {year}",
+    "eventRule": "Chosen by rule, not by hand: events on Wikidata with both an English and a Persian Wikipedia article, in at least 45 languages.",
+    "changes": "Cut to 25 years, simplified, projected and linked to the chart; a few borders are corrected.",
+    "kind": {
+      "revolution": "Revolution",
+      "coup": "Coup",
+      "uprising": "Uprising",
+      "war": "War",
+      "battle": "Battle",
+      "treaty": "Treaty or conference",
+      "massacre": "Mass killing",
+      "attack": "Attack",
+      "assassination": "Assassination",
+      "disaster": "Disaster"
+    }
   }
 }

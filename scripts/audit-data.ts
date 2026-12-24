@@ -474,6 +474,7 @@ async function fetchPage(url: string): Promise<{ status: number; body: string; e
           continue;
         }
         const body = res.ok ? fold(text(await res.text())) : "";
+        await sleep(400); // only pages really fetched; the cached ones cost nothing
         return JSON.stringify({ status: res.status, body });
       } catch (err) {
         if (attempt < 2) continue;
@@ -507,10 +508,11 @@ async function checkUrls(files: CountryFile[], known: Map<string, Labels>) {
     uses.set(url, use);
   };
   const names = new Map<string, string[]>();
+  const spelled = (JSON.parse(await readFile(path.join(root, "data/policy/audit-exceptions.json"), "utf8")) as { sourceNames?: Record<string, string> }).sourceNames ?? {};
   for (const file of files) {
     const c = file.country.id;
     for (const p of file.persons) {
-      names.set(p.id, [p.name.en, ...(p.wikidata ? (known.get(p.wikidata)?.en ?? []) : [])]);
+      names.set(p.id, [p.name.en, ...(p.wikidata ? [...(known.get(p.wikidata)?.en ?? []), ...(spelled[p.wikidata] ? [spelled[p.wikidata]] : [])] : [])]);
       for (const s of p.sources) note(s.url, c, `person ${p.id}`, p.id);
     }
     for (const t of file.terms) for (const s of t.sources) note(s.url, c, `term ${t.person}`, t.person);
@@ -536,7 +538,6 @@ async function checkUrls(files: CountryFile[], known: Map<string, Labels>) {
         }
       }
       if (++done % 50 === 0) console.log(`  sources: ${done}/${urls.length}`);
-      await sleep(400);
     }
   };
   await Promise.all(Array.from({ length: 2 }, worker));

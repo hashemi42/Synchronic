@@ -114,7 +114,7 @@ test.describe("add a country (AC-1 … AC-4)", () => {
     await page.goto("/en?year=1905&lanes=iran");
     await page.getByRole("button", { name: "Add country" }).click();
     await page.getByRole("button", { name: /Great powers, 1900s/ }).click();
-    await expect.poll(() => laneOrder(page)).toEqual(["uk", "france", "germany", "russia", "italy", "japan", "us"]);
+    await expect.poll(() => laneOrder(page)).toEqual(["uk", "france", "germany", "austria", "russia", "italy", "japan", "us"]);
   });
 });
 
@@ -303,7 +303,8 @@ test.describe("spelling variants in search (L-6) @both", () => {
     await page.getByRole("button", { name: trigger }).click();
     const box = page.getByRole("dialog").getByRole("combobox");
     await box.fill(query);
-    return page.getByRole("dialog").getByRole("option");
+    // Countries only; the rulers found are listed after them.
+    return page.getByRole("dialog").locator("[role=option]:not([data-ruler])");
   };
 
   test("Ghajar and Qajar find Iran, Teheran finds it by its capital", async ({ page }) => {
@@ -315,6 +316,15 @@ test.describe("spelling variants in search (L-6) @both", () => {
       await expect(options.first()).toContainText("Iran");
       await page.keyboard.press("Escape");
     }
+  });
+
+  test("a ruler's name adds the country and compares by the reign (SH-3)", async ({ page }) => {
+    await page.goto("/en?year=1919&lanes=uk");
+    await search(page, "Search countries", "Franco");
+    await page.getByRole("dialog").getByRole("option", { name: /Francisco Franco/ }).click();
+    await expect(page.getByRole("dialog")).toBeHidden();
+    await expect.poll(() => page.url()).toContain("year=1939&lanes=uk,spain&anchor=francisco-franco");
+    await expect(lane(page, "spain")).toBeVisible();
   });
 
   test("a spelling that matches nothing says so instead of guessing", async ({ page }) => {
@@ -361,18 +371,6 @@ test.describe("top bar (SH-1) @both", () => {
     await expect(page.getByRole("dialog")).toBeVisible();
   });
 
-  test("the view switch shows the map as coming soon and does nothing", async ({ page }) => {
-    await page.goto("/en?year=1919&lanes=uk");
-    const view = page.getByRole("group", { name: "View" });
-    await expect(view.getByText("Infographic")).toHaveAttribute("aria-current", "page");
-    const map = view.getByRole("button", { name: /^Map/ });
-    await expect(map).toHaveAttribute("aria-disabled", "true");
-    await expect(map).toHaveAccessibleDescription("Coming soon");
-    await map.click({ force: true });
-    await expect(page).toHaveURL(/\/en\?/);
-    await expect(page.getByRole("dialog")).toBeHidden();
-  });
-
   test("links to the repository in a new tab, safely", async ({ page }) => {
     await page.goto("/en?year=1919&lanes=uk");
     const link = page.getByRole("link", { name: /Synchronic on GitHub/ });
@@ -384,8 +382,8 @@ test.describe("top bar (SH-1) @both", () => {
   test("in Persian everything is translated, reads right to left, and fits", async ({ page }) => {
     await page.goto("/fa?year=1919&lanes=uk");
     await expect(page.getByRole("button", { name: "جست‌وجوی کشور" })).toBeVisible();
-    await expect(page.getByRole("group", { name: "نما" }).getByText("اینفوگرافیک")).toBeVisible();
-    await expect(page.getByRole("button", { name: /^نقشه/ })).toHaveAttribute("aria-disabled", "true");
+    await expect(page.getByRole("list", { name: "نما" }).getByRole("link", { name: "اینفوگرافیک" })).toHaveAttribute("aria-current", "page");
+    await expect(page.getByRole("link", { name: "نقشه" })).toBeVisible();
     await expect(page.getByRole("link", { name: /در گیت‌هاب/ })).toBeVisible();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
     expect(overflow).toBe(false);

@@ -1,0 +1,2651 @@
+{
+  "country": {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "fa": "اسپانیا"
+    },
+    "aliases": [
+      "España",
+      "Kingdom of Spain",
+      "پادشاهی اسپانیا"
+    ],
+    "wikidata": "Q29",
+    "sources": [
+      {
+        "title": "Spain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spain"
+      },
+      {
+        "title": "اسپانیا — Wikipedia",
+        "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7"
+      }
+    ]
+  },
+  "states": [
+    {
+      "id": "bourbon-spain",
+      "name": {
+        "en": "Kingdom of Spain",
+        "fa": "پادشاهی اسپانیا"
+      },
+      "localName": "Reino de España",
+      "start": 1700,
+      "end": 1873,
+      "capital": {
+        "en": "Madrid; Seville 1808–1810 and Cádiz from 1810 during the French occupation",
+        "fa": "مادرید؛ در دورهٔ اشغال فرانسه سویل (۱۸۰۸–۱۸۱۰) و از ۱۸۱۰ کادیس"
+      },
+      "system": {
+        "en": "Absolute monarchy; constitutional 1812–1814, 1820–1823 and from 1834",
+        "fa": "پادشاهی مطلقه؛ ۱۸۱۲–۱۸۱۴، ۱۸۲۰–۱۸۲۳ و از ۱۸۳۴ مشروطه"
+      },
+      "wikidata": "Q29",
+      "sources": [
+        {
+          "title": "History of Spain (1700–1808) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_Spain_%281700%E2%80%931808%29"
+        },
+        {
+          "title": "History of Spain (1808–1874) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_Spain_%281808%E2%80%931874%29"
+        },
+        {
+          "title": "Reign of Isabella II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Reign_of_Isabella_II"
+        },
+        {
+          "title": "Supreme Central Junta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Supreme_Central_Junta"
+        }
+      ]
+    },
+    {
+      "id": "bonapartist-spain",
+      "name": {
+        "en": "Bonapartist Spain",
+        "fa": "اسپانیای بناپارتی"
+      },
+      "officialName": {
+        "en": "Kingdom of Spain and the Indies",
+        "fa": "پادشاهی اسپانیا و هند"
+      },
+      "localName": "Reino de España y de las Indias",
+      "start": 1808,
+      "end": 1813,
+      "capital": {
+        "en": "Madrid",
+        "fa": "مادرید"
+      },
+      "system": {
+        "en": "Semi-constitutional monarchy; client state of the French Empire",
+        "fa": "پادشاهی نیمه‌مشروطه؛ دولت وابسته به امپراتوری فرانسه"
+      },
+      "wikidata": "Q1709185",
+      "sources": [
+        {
+          "title": "Spain under Joseph Bonaparte — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain_under_Joseph_Bonaparte"
+        },
+        {
+          "title": "اسپانیا در زمان ژوزف بناپارت — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7_%D8%AF%D8%B1_%D8%B2%D9%85%D8%A7%D9%86_%DA%98%D9%88%D8%B2%D9%81_%D8%A8%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA"
+        }
+      ]
+    },
+    {
+      "id": "first-spanish-republic",
+      "name": {
+        "en": "First Spanish Republic",
+        "fa": "جمهوری اول اسپانیا"
+      },
+      "officialName": {
+        "en": "Spanish Republic",
+        "fa": "جمهوری اسپانیا"
+      },
+      "localName": "República Española",
+      "start": 1873,
+      "end": 1874,
+      "capital": {
+        "en": "Madrid",
+        "fa": "مادرید"
+      },
+      "system": {
+        "en": "Republic",
+        "fa": "جمهوری"
+      },
+      "wikidata": "Q497777",
+      "sources": [
+        {
+          "title": "First Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Spanish_Republic"
+        },
+        {
+          "title": "جمهوری نخست اسپانیا — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D9%86%D8%AE%D8%B3%D8%AA_%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7"
+        }
+      ]
+    },
+    {
+      "id": "restoration-spain",
+      "name": {
+        "en": "Restoration Spain",
+        "fa": "اسپانیای دورهٔ بازگشت بوربون‌ها"
+      },
+      "officialName": {
+        "en": "Kingdom of Spain",
+        "fa": "پادشاهی اسپانیا"
+      },
+      "localName": "Reino de España",
+      "start": 1874,
+      "end": 1931,
+      "capital": {
+        "en": "Madrid",
+        "fa": "مادرید"
+      },
+      "system": {
+        "en": "Constitutional monarchy; military dictatorship 1923–1930",
+        "fa": "پادشاهی مشروطه؛ ۱۹۲۳–۱۹۳۰ دیکتاتوری نظامی"
+      },
+      "wikidata": "Q1044536",
+      "sources": [
+        {
+          "title": "Restoration (Spain) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Restoration_%28Spain%29"
+        },
+        {
+          "title": "استقرار مجدد (اسپانیا) — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1_%D9%85%D8%AC%D8%AF%D8%AF_%28%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7%29"
+        }
+      ]
+    },
+    {
+      "id": "second-spanish-republic",
+      "name": {
+        "en": "Second Spanish Republic",
+        "fa": "جمهوری دوم اسپانیا"
+      },
+      "officialName": {
+        "en": "Spanish Republic",
+        "fa": "جمهوری اسپانیا"
+      },
+      "localName": "República Española",
+      "start": 1931,
+      "end": 1939,
+      "capital": {
+        "en": "Madrid; Valencia from November 1936, Barcelona from October 1937",
+        "fa": "مادرید؛ از نوامبر ۱۹۳۶ والنسیا و از اکتبر ۱۹۳۷ بارسلون"
+      },
+      "system": {
+        "en": "Semi-presidential republic",
+        "fa": "جمهوری نیمه‌ریاستی"
+      },
+      "wikidata": "Q178038",
+      "sources": [
+        {
+          "title": "Second Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_Spanish_Republic"
+        },
+        {
+          "title": "جمهوری دوم اسپانیا — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C_%D8%AF%D9%88%D9%85_%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7"
+        }
+      ]
+    },
+    {
+      "id": "francoist-spain",
+      "name": {
+        "en": "Francoist Spain",
+        "fa": "اسپانیای فرانکو"
+      },
+      "officialName": {
+        "en": "Spanish State",
+        "fa": "دولت اسپانیا"
+      },
+      "localName": "Estado Español",
+      "start": 1936,
+      "end": 1975,
+      "capital": {
+        "en": "Madrid; during the Civil War Salamanca de facto, with the administration in Burgos",
+        "fa": "مادرید؛ در جنگ داخلی عملاً سالامانکا، با دستگاه اداری در بورگوس"
+      },
+      "system": {
+        "en": "One-party dictatorship; nominally a monarchy from 1947",
+        "fa": "دیکتاتوری تک‌حزبی؛ از ۱۹۴۷ اسماً پادشاهی"
+      },
+      "wikidata": "Q13474305",
+      "sources": [
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        },
+        {
+          "title": "اسپانیای فرانکو — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7%DB%8C_%D9%81%D8%B1%D8%A7%D9%86%DA%A9%D9%88"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-of-spain",
+      "name": {
+        "en": "Kingdom of Spain",
+        "fa": "پادشاهی اسپانیا"
+      },
+      "localName": "Reino de España",
+      "start": 1975,
+      "end": null,
+      "capital": {
+        "en": "Madrid",
+        "fa": "مادرید"
+      },
+      "system": {
+        "en": "Parliamentary constitutional monarchy (constitution of 1978)",
+        "fa": "پادشاهی مشروطهٔ پارلمانی (قانون اساسی ۱۹۷۸)"
+      },
+      "wikidata": "Q29",
+      "sources": [
+        {
+          "title": "Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain"
+        },
+        {
+          "title": "Spanish transition to democracy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spanish_transition_to_democracy"
+        },
+        {
+          "title": "اسپانیا — Wikipedia",
+          "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7"
+        }
+      ]
+    }
+  ],
+  "lane": [
+    {
+      "country": "spain",
+      "state": "bourbon-spain",
+      "start": 1789,
+      "end": 1873,
+      "kind": "state",
+      "note": {
+        "en": "From 1808 to 1813 the Supreme Central Junta, then a Regency and the Cortes of Cádiz, governed in the name of the captive Ferdinand VII against Joseph Bonaparte. Isabella II was deposed in 1868; a provisional government and a regency followed, and Amadeo I of the House of Savoy reigned from 1871 to 11 February 1873.",
+        "fa": "از ۱۸۰۸ تا ۱۸۱۳ خونتای عالی مرکزی و سپس شورای نیابت سلطنت و مجلس کادیس به نام فرناندوی هفتم، که در اسارت بود، در برابر ژوزف بناپارت حکومت کردند. ایزابل دوم در ۱۸۶۸ برکنار شد؛ پس از آن دولت موقت و دورهٔ نیابت سلطنت آمد و آمادئوی یکم از خاندان ساووی از ۱۸۷۱ تا ۱۱ فوریهٔ ۱۸۷۳ پادشاه بود."
+      },
+      "sources": [
+        {
+          "title": "History of Spain (1700–1808) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_Spain_%281700%E2%80%931808%29"
+        },
+        {
+          "title": "History of Spain (1808–1874) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_Spain_%281808%E2%80%931874%29"
+        },
+        {
+          "title": "Provisional Government (1868–1871) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Provisional_Government_%281868%E2%80%931871%29"
+        },
+        {
+          "title": "Amadeo I of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Amadeo_I_of_Spain"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "first-spanish-republic",
+      "start": 1873,
+      "end": 1874,
+      "exactStart": "1873-02-11",
+      "exactEnd": "1874-12-29",
+      "kind": "state",
+      "note": {
+        "en": "Proclaimed on 11 February 1873; ended by the pronunciamiento of 29 December 1874.",
+        "fa": "در ۱۱ فوریهٔ ۱۸۷۳ اعلام شد و با کودتای ۲۹ دسامبر ۱۸۷۴ پایان یافت."
+      },
+      "sources": [
+        {
+          "title": "First Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Spanish_Republic"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "restoration-spain",
+      "start": 1874,
+      "end": 1931,
+      "exactStart": "1874-12-29",
+      "exactEnd": "1931-04-14",
+      "kind": "state",
+      "note": {
+        "en": "The Bourbon monarchy, restored on 29 December 1874. Miguel Primo de Rivera ruled as dictator under Alfonso XIII from 1923 to 1930.",
+        "fa": "پادشاهی بوربون‌ها که در ۲۹ دسامبر ۱۸۷۴ بازگشت. میگل پریمو د ریورا از ۱۹۲۳ تا ۱۹۳۰، در پادشاهی آلفونسوی سیزدهم، دیکتاتور بود."
+      },
+      "sources": [
+        {
+          "title": "Restoration (Spain) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Restoration_%28Spain%29"
+        },
+        {
+          "title": "Miguel Primo de Rivera — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "second-spanish-republic",
+      "start": 1931,
+      "end": 1939,
+      "exactStart": "1931-04-14",
+      "exactEnd": "1939-04-01",
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Second Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_Spanish_Republic"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "francoist-spain",
+      "start": 1939,
+      "end": 1975,
+      "exactStart": "1939-04-01",
+      "exactEnd": "1975-11-22",
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "kingdom-of-spain",
+      "start": 1975,
+      "end": null,
+      "exactStart": "1975-11-22",
+      "kind": "state",
+      "sources": [
+        {
+          "title": "Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain"
+        },
+        {
+          "title": "Spanish transition to democracy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spanish_transition_to_democracy"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "bonapartist-spain",
+      "start": 1808,
+      "end": 1813,
+      "exactStart": "1808-05-06",
+      "exactEnd": "1813-12-11",
+      "kind": "rival",
+      "note": {
+        "en": "Napoleon made his brother Joseph king after the abdications of Bayonne. The Bourbon side, under the Central Junta and the Regency, never recognised him.",
+        "fa": "ناپلئون پس از کناره‌گیری‌های بایون برادرش ژوزف را پادشاه کرد. طرفداران بوربون‌ها، به رهبری خونتای مرکزی و شورای نیابت سلطنت، هرگز او را به رسمیت نشناختند."
+      },
+      "label": {
+        "en": "French client state",
+        "fa": "دولت وابسته به فرانسه"
+      },
+      "sources": [
+        {
+          "title": "Spain under Joseph Bonaparte — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain_under_Joseph_Bonaparte"
+        }
+      ]
+    },
+    {
+      "country": "spain",
+      "state": "francoist-spain",
+      "start": 1936,
+      "end": 1939,
+      "exactStart": "1936-10-01",
+      "exactEnd": "1939-04-01",
+      "kind": "rival",
+      "note": {
+        "en": "The Nationalist zone in the Civil War. Francisco Franco became its head of state on 1 October 1936 and held all of Spain from 1 April 1939.",
+        "fa": "منطقهٔ ملی‌گرایان در جنگ داخلی. فرانسیسکو فرانکو در ۱ اکتبر ۱۹۳۶ رئیس کشور آن شد و از ۱ آوریل ۱۹۳۹ سراسر اسپانیا را در دست داشت."
+      },
+      "label": {
+        "en": "Francoist Spain",
+        "fa": "اسپانیای فرانکو"
+      },
+      "sources": [
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        },
+        {
+          "title": "Nationalist zone (Spanish Civil War) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nationalist_zone_%28Spanish_Civil_War%29"
+        }
+      ]
+    }
+  ],
+  "offices": [
+    {
+      "office": "Q3847454",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      }
+    },
+    {
+      "office": "Q58330145",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "state": "first-spanish-republic"
+    }
+  ],
+  "persons": [
+    {
+      "id": "charles-iv",
+      "wikidata": "Q183226",
+      "name": {
+        "en": "Charles IV"
+      },
+      "note": "en: the Wikipedia title is \"Charles IV of Spain\""
+    },
+    {
+      "id": "ferdinand-vii",
+      "wikidata": "Q186256"
+    },
+    {
+      "id": "baldomero-espartero",
+      "wikidata": "Q434529"
+    },
+    {
+      "id": "isabella-ii",
+      "wikidata": "Q183085"
+    },
+    {
+      "id": "francisco-serrano",
+      "wikidata": "Q515741",
+      "name": {
+        "en": "Francisco Serrano"
+      },
+      "note": "en: the Wikipedia title is \"Francisco Serrano, 1st Duke of la Torre\""
+    },
+    {
+      "id": "amadeo-i",
+      "wikidata": "Q32432",
+      "name": {
+        "en": "Amadeo I"
+      },
+      "note": "en: the Wikipedia title is \"Amadeo I of Spain\""
+    },
+    {
+      "id": "joseph-bonaparte",
+      "wikidata": "Q7726"
+    },
+    {
+      "id": "mariano-luis-de-urquijo",
+      "wikidata": "Q3031141"
+    },
+    {
+      "id": "alfonso-xii",
+      "wikidata": "Q32347"
+    },
+    {
+      "id": "alfonso-xiii",
+      "wikidata": "Q18363"
+    },
+    {
+      "id": "niceto-alcala-zamora",
+      "wikidata": "Q313785"
+    },
+    {
+      "id": "manuel-azana",
+      "wikidata": "Q203708"
+    },
+    {
+      "id": "francisco-franco",
+      "wikidata": "Q29179"
+    },
+    {
+      "id": "juan-carlos-i",
+      "wikidata": "Q19943"
+    },
+    {
+      "id": "felipe-vi",
+      "wikidata": "Q191045"
+    },
+    {
+      "id": "victor-damian-saez",
+      "wikidata": "Q5657913"
+    },
+    {
+      "id": "miguel-ricardo-de-alava",
+      "wikidata": "Q451113"
+    },
+    {
+      "id": "leopoldo-odonnell",
+      "wikidata": "Q454265"
+    },
+    {
+      "id": "estanislao-figueras",
+      "wikidata": "Q553120"
+    },
+    {
+      "id": "francesc-pi-i-margall",
+      "wikidata": "Q450271"
+    },
+    {
+      "id": "nicolas-salmeron",
+      "wikidata": "Q742660"
+    },
+    {
+      "id": "emilio-castelar",
+      "wikidata": "Q718209"
+    },
+    {
+      "id": "antonio-canovas-del-castillo",
+      "wikidata": "Q336901"
+    },
+    {
+      "id": "miguel-primo-de-rivera",
+      "wikidata": "Q192894"
+    },
+    {
+      "id": "juan-bautista-aznar-cabanas",
+      "wikidata": "Q673586"
+    },
+    {
+      "id": "juan-negrin",
+      "wikidata": "Q312757"
+    },
+    {
+      "id": "maria-christina-of-the-two-sicilies",
+      "wikidata": "Q230566",
+      "name": {
+        "fa": "ماریا کریستینای دو سیسیل"
+      },
+      "note": "fa: the fa.wikipedia title is only «ماریا کریستینا», which also fits the regent of 1885–1902"
+    },
+    {
+      "id": "maria-christina-of-austria",
+      "wikidata": "Q538125",
+      "name": {
+        "fa": "ماریا کریستینای اتریش"
+      },
+      "note": "fa: the fa.wikipedia title «ماریا کریستینای آستوریاس» says \"of Asturias\"; she was an archduchess of Austria"
+    },
+    {
+      "id": "alvaro-de-figueroa",
+      "wikidata": "Q250975",
+      "name": {
+        "en": "Álvaro de Figueroa, Count of Romanones"
+      },
+      "note": "en: the Wikipedia title is \"Álvaro de Figueroa, 1st Count of Romanones\""
+    },
+    {
+      "id": "angel-de-saavedra",
+      "wikidata": "Q155463",
+      "name": {
+        "en": "Ángel de Saavedra, Duke of Rivas"
+      },
+      "note": "en: the Wikipedia title is \"Ángel de Saavedra, 3rd Duke of Rivas\""
+    },
+    {
+      "id": "antonio-aguilar-y-correa",
+      "wikidata": "Q599528",
+      "name": {
+        "en": "Antonio Aguilar y Correa"
+      },
+      "note": "en: the Wikipedia title is \"Antonio Aguilar y Correa, Marquis of Vega de Armijo\""
+    },
+    {
+      "id": "antonio-gonzalez",
+      "wikidata": "Q477126",
+      "name": {
+        "en": "Antonio González"
+      },
+      "note": "en: the Wikipedia title is \"Antonio González, 1st Marquis of Valdeterrazo\""
+    },
+    {
+      "id": "bernardino-fernandez-de-velasco",
+      "wikidata": "Q822892",
+      "name": {
+        "en": "Bernardino Fernández de Velasco"
+      },
+      "note": "en: the Wikipedia title is \"Bernardino Fernández de Velasco, 14th Duke of Frías\""
+    },
+    {
+      "id": "carlos-martinez-de-irujo-casa-irujo",
+      "wikidata": "Q2834412",
+      "name": {
+        "en": "Carlos Martínez de Irujo, Marquis of Casa Irujo"
+      },
+      "note": "en: the Wikipedia title is \"Carlos Martínez de Irujo, 1st Marquis of Casa Irujo\""
+    },
+    {
+      "id": "carlos-martinez-de-irujo-sotomayor",
+      "wikidata": "Q1043052",
+      "name": {
+        "en": "Carlos Martínez de Irujo, Duke of Sotomayor"
+      },
+      "note": "en: the Wikipedia title is \"Carlos Martínez de Irujo, 2nd Marquess of Casa Irujo\""
+    },
+    {
+      "id": "federico-de-roncali",
+      "wikidata": "Q1243831",
+      "name": {
+        "en": "Federico de Roncali"
+      },
+      "note": "en: the Wikipedia title is \"Federico de Roncali, 1st Count of Alcoy\""
+    },
+    {
+      "id": "francisco-armero",
+      "wikidata": "Q360520",
+      "name": {
+        "en": "Francisco Armero"
+      },
+      "note": "en: the Wikipedia title is \"Francisco Armero, 1st Marquess of Nervión\""
+    },
+    {
+      "id": "jose-gutierrez-de-la-concha",
+      "wikidata": "Q1350692",
+      "name": {
+        "en": "José Gutiérrez de la Concha"
+      },
+      "note": "en: the Wikipedia title is \"José Gutiérrez de la Concha, 1st Marquis of Havana\""
+    },
+    {
+      "id": "jose-malcampo",
+      "wikidata": "Q643252",
+      "name": {
+        "en": "José Malcampo"
+      },
+      "note": "en: the Wikipedia title is \"José Malcampo, 3rd Marquis of San Rafael\""
+    },
+    {
+      "id": "jose-maria-queipo-de-llano",
+      "wikidata": "Q1377208",
+      "name": {
+        "en": "José María Queipo de Llano, Count of Toreno"
+      },
+      "note": "en: the Wikipedia title is \"José María Queipo de Llano, 7th Count of Toreno\""
+    },
+    {
+      "id": "jose-ramon-rodil",
+      "wikidata": "Q1340316",
+      "name": {
+        "en": "José Ramón Rodil"
+      },
+      "note": "en: the Wikipedia title is \"José Ramón Rodil, 1st Marquis of Rodil\""
+    },
+    {
+      "id": "luis-jose-sartorius",
+      "wikidata": "Q659356",
+      "name": {
+        "en": "Luis José Sartorius"
+      },
+      "note": "en: the Wikipedia title is \"Luis José Sartorius, 1st Count of San Luis\""
+    },
+    {
+      "id": "manuel-de-pando",
+      "wikidata": "Q1149737",
+      "name": {
+        "en": "Manuel de Pando, Marquis of Miraflores"
+      },
+      "note": "en: the Wikipedia title is \"Manuel de Pando, 6th Marquis of Miraflores\""
+    },
+    {
+      "id": "manuel-garcia-prieto",
+      "wikidata": "Q562507",
+      "name": {
+        "en": "Manuel García Prieto"
+      },
+      "note": "en: the Wikipedia title is \"Manuel García Prieto, Marquis of Alhucemas\""
+    },
+    {
+      "id": "narciso-heredia",
+      "wikidata": "Q1294646"
+    },
+    {
+      "id": "pedro-de-alcantara-alvarez-de-toledo",
+      "wikidata": "Q1959653",
+      "name": {
+        "en": "Pedro de Alcántara Álvarez de Toledo, Duke of the Infantado"
+      },
+      "note": "en: the Wikipedia title is \"Pedro de Alcántara Álvarez de Toledo, 13th Duke of the Infantado\""
+    },
+    {
+      "id": "serafin-maria-de-sotto",
+      "wikidata": "Q2035566",
+      "name": {
+        "en": "Serafín María de Sotto"
+      },
+      "note": "en: the Wikipedia title is \"Serafín María de Sotto, 3rd Count of Clonard\""
+    },
+    {
+      "id": "praxedes-mateo-sagasta",
+      "wikidata": "Q379779"
+    },
+    {
+      "id": "marcelo-azcarraga",
+      "wikidata": "Q1243898"
+    },
+    {
+      "id": "alejandro-lerroux",
+      "wikidata": "Q451370"
+    },
+    {
+      "id": "joaquin-maria-lopez-y-lopez",
+      "wikidata": "Q1377287"
+    }
+  ],
+  "terms": [
+    {
+      "person": "charles-iv",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1788,
+      "end": 1808,
+      "exactStart": "1788-12-14",
+      "exactEnd": "1808-03-19",
+      "sources": [
+        {
+          "title": "Charles IV of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_IV_of_Spain"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "ferdinand-vii",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1808,
+      "end": 1833,
+      "exactStart": "1808-03-19",
+      "exactEnd": "1833-09-29",
+      "note": {
+        "en": "Abdicated at Bayonne on 6 May 1808 and was held in France until the Treaty of Valençay of 11 December 1813. The Supreme Central Junta (1808–1810) and the Regency (1810–1814) governed in his name and recognised him as king throughout; lists that count two reigns leave these years out.",
+        "fa": "در ۶ مهٔ ۱۸۰۸ در بایون کناره گرفت و تا پیمان والانسه در ۱۱ دسامبر ۱۸۱۳ در فرانسه نگه داشته شد. خونتای عالی مرکزی (۱۸۰۸–۱۸۱۰) و شورای نیابت سلطنت (۱۸۱۰–۱۸۱۴) به نام او حکومت کردند و در تمام این مدت او را پادشاه می‌دانستند؛ فهرست‌هایی که دو دورهٔ پادشاهی برای او می‌شمارند این سال‌ها را کنار می‌گذارند."
+      },
+      "sources": [
+        {
+          "title": "Ferdinand VII — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferdinand_VII"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        },
+        {
+          "title": "Supreme Central Junta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Supreme_Central_Junta"
+        }
+      ]
+    },
+    {
+      "person": "maria-christina-of-the-two-sicilies",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "Queen Regent",
+        "fa": "ملکهٔ نایب‌السلطنه"
+      },
+      "start": 1833,
+      "end": 1840,
+      "exactStart": "1833-09-29",
+      "exactEnd": "1840-10-12",
+      "note": {
+        "en": "Regent for her daughter Isabella II, who was a minor.",
+        "fa": "نایب‌السلطنهٔ دخترش ایزابل دوم که خردسال بود."
+      },
+      "sources": [
+        {
+          "title": "Maria Christina of the Two Sicilies — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maria_Christina_of_the_Two_Sicilies"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "baldomero-espartero",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "Regent",
+        "fa": "نایب‌السلطنه"
+      },
+      "start": 1840,
+      "end": 1843,
+      "exactStart": "1840-10-12",
+      "exactEnd": "1843-07-23",
+      "note": {
+        "en": "Regent for Isabella II, who was a minor; until 10 May 1841 as president of the provisional regency. His infobox dates the regency from 17 October 1840.",
+        "fa": "نایب‌السلطنهٔ ایزابل دوم که خردسال بود؛ تا ۱۰ مهٔ ۱۸۴۱ در مقام رئیس نیابت سلطنت موقت. جعبهٔ اطلاعات مقالهٔ او آغاز نیابت را ۱۷ اکتبر ۱۸۴۰ می‌نویسد."
+      },
+      "sources": [
+        {
+          "title": "Baldomero Espartero — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baldomero_Espartero"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "isabella-ii",
+      "state": "bourbon-spain",
+      "office": "other",
+      "title": {
+        "en": "Queen (minor, under a regency)",
+        "fa": "ملکه (خردسال، زیر نظر نایب‌السلطنه)"
+      },
+      "start": 1833,
+      "end": 1843,
+      "exactStart": "1833-09-29",
+      "exactEnd": "1843-11-10",
+      "sources": [
+        {
+          "title": "Isabella II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isabella_II"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "isabella-ii",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "Queen",
+        "fa": "ملکه"
+      },
+      "start": 1843,
+      "end": 1868,
+      "exactStart": "1843-11-10",
+      "exactEnd": "1868-09-30",
+      "note": {
+        "en": "Queen from 29 September 1833, under regents until she was declared of age and swore the constitution on 10 November 1843.",
+        "fa": "از ۲۹ سپتامبر ۱۸۳۳ ملکه بود، اما تا اعلام بلوغ و سوگند به قانون اساسی در ۱۰ نوامبر ۱۸۴۳ نایب‌السلطنه‌ها به جای او حکومت می‌کردند."
+      },
+      "sources": [
+        {
+          "title": "Isabella II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isabella_II"
+        },
+        {
+          "title": "Reign of Isabella II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Reign_of_Isabella_II"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the Provisional Government",
+        "fa": "رئیس دولت موقت"
+      },
+      "start": 1868,
+      "end": 1869,
+      "exactStart": "1868-10-08",
+      "exactEnd": "1869-06-18",
+      "note": {
+        "en": "There was no monarch after Isabella II was deposed. From 25 February 1869 his title was President of the Executive Power.",
+        "fa": "پس از برکناری ایزابل دوم پادشاهی در کار نبود. عنوان او از ۲۵ فوریهٔ ۱۸۶۹ رئیس قوهٔ مجریه بود."
+      },
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "Regent",
+        "fa": "نایب‌السلطنه"
+      },
+      "start": 1869,
+      "end": 1871,
+      "exactStart": "1869-06-18",
+      "exactEnd": "1871-01-02",
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "amadeo-i",
+      "state": "bourbon-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1871,
+      "end": 1873,
+      "exactStart": "1871-01-02",
+      "exactEnd": "1873-02-11",
+      "note": {
+        "en": "Elected by the Cortes on 16 November 1870, which some sources give as the start of his reign; he took the oath on 2 January 1871, when Serrano's regency ended.",
+        "fa": "کورتس در ۱۶ نوامبر ۱۸۷۰ او را برگزید و برخی منابع همین روز را آغاز پادشاهی او می‌دانند؛ در ۲ ژانویهٔ ۱۸۷۱، هم‌زمان با پایان نیابت سرانو، سوگند خورد."
+      },
+      "sources": [
+        {
+          "title": "Amadeo I of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Amadeo_I_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "joseph-bonaparte",
+      "state": "bonapartist-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1808,
+      "end": 1813,
+      "exactStart": "1808-06-06",
+      "exactEnd": "1813-12-11",
+      "sources": [
+        {
+          "title": "Joseph Bonaparte — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Bonaparte"
+        },
+        {
+          "title": "Spain under Joseph Bonaparte — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain_under_Joseph_Bonaparte"
+        }
+      ]
+    },
+    {
+      "person": "mariano-luis-de-urquijo",
+      "state": "bonapartist-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "First Secretary of State",
+        "fa": "وزیر اول"
+      },
+      "start": 1808,
+      "end": 1813,
+      "exactStart": "1808-07-07",
+      "exactEnd": "1813-06-27",
+      "sources": [
+        {
+          "title": "Mariano Luis de Urquijo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mariano_Luis_de_Urquijo"
+        },
+        {
+          "title": "Spain under Joseph Bonaparte — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain_under_Joseph_Bonaparte"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "first-spanish-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1874,
+      "end": 1874,
+      "exactStart": "1874-01-03",
+      "exactEnd": "1874-12-29",
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "First Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Spanish_Republic"
+        }
+      ]
+    },
+    {
+      "person": "maria-christina-of-austria",
+      "state": "restoration-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "Queen Regent",
+        "fa": "ملکهٔ نایب‌السلطنه"
+      },
+      "start": 1885,
+      "end": 1902,
+      "exactStart": "1885-11-26",
+      "exactEnd": "1902-05-17",
+      "note": {
+        "en": "Regent for her son Alfonso XIII, who was born on 17 May 1886, after the death of his father, and was a minor until 1902.",
+        "fa": "نایب‌السلطنهٔ پسرش آلفونسوی سیزدهم که پس از مرگ پدر، در ۱۷ مهٔ ۱۸۸۶، به دنیا آمد و تا ۱۹۰۲ خردسال بود."
+      },
+      "sources": [
+        {
+          "title": "Maria Christina of Austria — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maria_Christina_of_Austria"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "alfonso-xiii",
+      "state": "restoration-spain",
+      "office": "other",
+      "title": {
+        "en": "King (minor, under a regency)",
+        "fa": "پادشاه (خردسال، زیر نظر نایب‌السلطنه)"
+      },
+      "start": 1886,
+      "end": 1902,
+      "exactStart": "1886-05-17",
+      "exactEnd": "1902-05-17",
+      "sources": [
+        {
+          "title": "Alfonso XIII — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfonso_XIII"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "alfonso-xiii",
+      "state": "restoration-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1902,
+      "end": 1931,
+      "exactStart": "1902-05-17",
+      "exactEnd": "1931-04-14",
+      "note": {
+        "en": "King from his birth on 17 May 1886; his mother was regent until he came of age on 17 May 1902.",
+        "fa": "از هنگام تولد در ۱۷ مهٔ ۱۸۸۶ پادشاه بود؛ تا رسیدن او به سن قانونی در ۱۷ مهٔ ۱۹۰۲ مادرش نایب‌السلطنه بود."
+      },
+      "sources": [
+        {
+          "title": "Alfonso XIII — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfonso_XIII"
+        },
+        {
+          "title": "List of Spanish regents — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Spanish_regents"
+        }
+      ]
+    },
+    {
+      "person": "niceto-alcala-zamora",
+      "state": "second-spanish-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1931,
+      "end": 1936,
+      "exactStart": "1931-12-10",
+      "exactEnd": "1936-04-07",
+      "note": {
+        "en": "The Republic had no president before 10 December 1931; he had led its provisional government from 14 April to 14 October.",
+        "fa": "جمهوری پیش از ۱۰ دسامبر ۱۹۳۱ رئیس‌جمهور نداشت؛ او از ۱۴ آوریل تا ۱۴ اکتبر رئیس دولت موقت آن بود."
+      },
+      "sources": [
+        {
+          "title": "Niceto Alcalá-Zamora — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Niceto_Alcal%C3%A1-Zamora"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "manuel-azana",
+      "state": "second-spanish-republic",
+      "office": "head-of-state",
+      "title": {
+        "en": "President",
+        "fa": "رئیس‌جمهور"
+      },
+      "start": 1936,
+      "end": 1939,
+      "exactStart": "1936-05-10",
+      "exactEnd": "1939-03-03",
+      "note": {
+        "en": "Diego Martínez Barrio was interim president from 7 April to 10 May 1936. Azaña resigned on 3 March 1939, a month before the Republic fell.",
+        "fa": "دیگو مارتینز باریو از ۷ آوریل تا ۱۰ مهٔ ۱۹۳۶ رئیس‌جمهور موقت بود. آزانیا در ۳ مارس ۱۹۳۹، یک ماه پیش از سقوط جمهوری، کناره گرفت."
+      },
+      "sources": [
+        {
+          "title": "Manuel Azaña — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Aza%C3%B1a"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-franco",
+      "state": "francoist-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "Head of State (Caudillo)",
+        "fa": "رئیس کشور (کائودیو)"
+      },
+      "start": 1936,
+      "end": 1975,
+      "exactStart": "1936-10-01",
+      "exactEnd": "1975-11-20",
+      "note": {
+        "en": "After his death a Regency Council under Alejandro Rodríguez de Valcárcel held the office until 22 November 1975.",
+        "fa": "پس از مرگ او شورای نیابت سلطنت به ریاست آلخاندرو رودریگز د والکارسل تا ۲۲ نوامبر ۱۹۷۵ این مقام را بر عهده داشت."
+      },
+      "sources": [
+        {
+          "title": "Francisco Franco — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Franco"
+        },
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "juan-carlos-i",
+      "state": "kingdom-of-spain",
+      "office": "head-of-state",
+      "title": {
+        "en": "King",
+        "fa": "پادشاه"
+      },
+      "start": 1975,
+      "end": 2014,
+      "exactStart": "1975-11-22",
+      "exactEnd": "2014-06-19",
+      "sources": [
+        {
+          "title": "Juan Carlos I — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Juan_Carlos_I"
+        },
+        {
+          "title": "List of heads of state of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "victor-damian-saez",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "First Secretary of State",
+        "fa": "وزیر اول"
+      },
+      "start": 1823,
+      "end": 1823,
+      "exactStart": "1823-11-19",
+      "exactEnd": "1823-12-02",
+      "note": {
+        "en": "In office before; counted from the creation of the Council of Ministers on 19 November 1823.",
+        "fa": "پیش از آن هم در این مقام بود؛ از تأسیس شورای وزیران در ۱۹ نوامبر ۱۸۲۳ به شمار آمده است."
+      },
+      "sources": [
+        {
+          "title": "Víctor Damián Sáez — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/V%C3%ADctor_Dami%C3%A1n_S%C3%A1ez"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "miguel-ricardo-de-alava",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1835,
+      "end": 1835,
+      "exactStart": "1835-09-14",
+      "exactEnd": "1835-09-25",
+      "note": {
+        "en": "Appointed, but he declined and never formally took office; Juan Álvarez Mendizábal acted from 17 September.",
+        "fa": "منصوب شد اما نپذیرفت و رسماً کار را آغاز نکرد؛ خوان آلوارز مندیزابال از ۱۷ سپتامبر عهده‌دار کار بود."
+      },
+      "sources": [
+        {
+          "title": "Miguel Ricardo de Álava — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miguel_Ricardo_de_%C3%81lava"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "leopoldo-odonnell",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1856,
+      "end": 1856,
+      "exactStart": "1856-07-14",
+      "exactEnd": "1856-10-12",
+      "sources": [
+        {
+          "title": "Leopoldo O'Donnell — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopoldo_O'Donnell"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "leopoldo-odonnell",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1858,
+      "end": 1863,
+      "exactStart": "1858-06-30",
+      "exactEnd": "1863-03-02",
+      "sources": [
+        {
+          "title": "Leopoldo O'Donnell — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopoldo_O'Donnell"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "leopoldo-odonnell",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1865,
+      "end": 1866,
+      "exactStart": "1865-06-21",
+      "exactEnd": "1866-07-10",
+      "sources": [
+        {
+          "title": "Leopoldo O'Donnell — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leopoldo_O'Donnell"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Provisional Government",
+        "fa": "رئیس دولت موقت"
+      },
+      "start": 1868,
+      "end": 1869,
+      "exactStart": "1868-10-03",
+      "exactEnd": "1869-06-18",
+      "note": {
+        "en": "From 25 February 1869 his title was President of the Executive Power.",
+        "fa": "عنوان او از ۲۵ فوریهٔ ۱۸۶۹ رئیس قوهٔ مجریه بود."
+      },
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1871,
+      "end": 1871,
+      "exactStart": "1871-01-04",
+      "exactEnd": "1871-07-24",
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1872,
+      "end": 1872,
+      "exactStart": "1872-05-26",
+      "exactEnd": "1872-06-13",
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "estanislao-figueras",
+      "state": "first-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1873,
+      "end": 1873,
+      "exactStart": "1873-02-12",
+      "exactEnd": "1873-06-11",
+      "sources": [
+        {
+          "title": "Estanislao Figueras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Estanislao_Figueras"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francesc-pi-i-margall",
+      "state": "first-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1873,
+      "end": 1873,
+      "exactStart": "1873-06-11",
+      "exactEnd": "1873-07-18",
+      "sources": [
+        {
+          "title": "Francesc Pi i Margall — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francesc_Pi_i_Margall"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "nicolas-salmeron",
+      "state": "first-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1873,
+      "end": 1873,
+      "exactStart": "1873-07-18",
+      "exactEnd": "1873-09-07",
+      "sources": [
+        {
+          "title": "Nicolás Salmerón — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Salmer%C3%B3n"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "emilio-castelar",
+      "state": "first-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1873,
+      "end": 1874,
+      "exactStart": "1873-09-07",
+      "exactEnd": "1874-01-03",
+      "sources": [
+        {
+          "title": "Emilio Castelar — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emilio_Castelar"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-serrano",
+      "state": "first-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Executive Power",
+        "fa": "رئیس قوهٔ مجریه"
+      },
+      "start": 1874,
+      "end": 1874,
+      "exactStart": "1874-01-03",
+      "exactEnd": "1874-02-26",
+      "sources": [
+        {
+          "title": "Francisco Serrano, 1st Duke of la Torre — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Serrano,_1st_Duke_of_la_Torre"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "antonio-canovas-del-castillo",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1874,
+      "end": 1875,
+      "exactStart": "1874-12-31",
+      "exactEnd": "1875-09-12",
+      "note": {
+        "en": "President of the Ministry-Regency until Alfonso XII arrived in January 1875.",
+        "fa": "تا رسیدن آلفونسوی دوازدهم در ژانویهٔ ۱۸۷۵ رئیس وزارت نیابت سلطنت بود."
+      },
+      "sources": [
+        {
+          "title": "Antonio Cánovas del Castillo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "antonio-canovas-del-castillo",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1875,
+      "end": 1879,
+      "exactStart": "1875-12-02",
+      "exactEnd": "1879-03-07",
+      "sources": [
+        {
+          "title": "Antonio Cánovas del Castillo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "antonio-canovas-del-castillo",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1879,
+      "end": 1881,
+      "exactStart": "1879-12-09",
+      "exactEnd": "1881-02-08",
+      "sources": [
+        {
+          "title": "Antonio Cánovas del Castillo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "antonio-canovas-del-castillo",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1884,
+      "end": 1885,
+      "exactStart": "1884-01-18",
+      "exactEnd": "1885-11-27",
+      "sources": [
+        {
+          "title": "Antonio Cánovas del Castillo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "antonio-canovas-del-castillo",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1890,
+      "end": 1892,
+      "exactStart": "1890-07-05",
+      "exactEnd": "1892-12-11",
+      "sources": [
+        {
+          "title": "Antonio Cánovas del Castillo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "antonio-canovas-del-castillo",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1895,
+      "end": 1897,
+      "exactStart": "1895-03-23",
+      "exactEnd": "1897-08-08",
+      "sources": [
+        {
+          "title": "Antonio Cánovas del Castillo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "miguel-primo-de-rivera",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Military Directory",
+        "fa": "رئیس هیئت مدیرهٔ نظامی"
+      },
+      "start": 1923,
+      "end": 1925,
+      "exactStart": "1923-09-15",
+      "exactEnd": "1925-12-03",
+      "sources": [
+        {
+          "title": "Miguel Primo de Rivera — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "miguel-primo-de-rivera",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1925,
+      "end": 1930,
+      "exactStart": "1925-12-03",
+      "exactEnd": "1930-01-30",
+      "note": {
+        "en": "His infobox gives 28 January 1930 as the end; the list of prime ministers gives 30 January.",
+        "fa": "جعبهٔ اطلاعات مقالهٔ او پایان دوره را ۲۸ ژانویهٔ ۱۹۳۰ و فهرست نخست‌وزیران ۳۰ ژانویه می‌نویسد."
+      },
+      "sources": [
+        {
+          "title": "Miguel Primo de Rivera — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "juan-bautista-aznar-cabanas",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1931,
+      "end": 1931,
+      "exactStart": "1931-02-18",
+      "exactEnd": "1931-04-14",
+      "sources": [
+        {
+          "title": "Juan Bautista Aznar-Cabañas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Aznar-Caba%C3%B1as"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "juan-negrin",
+      "state": "second-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1937,
+      "end": 1939,
+      "exactStart": "1937-05-17",
+      "exactEnd": "1939-03-31",
+      "note": {
+        "en": "The National Defence Council deposed him in Madrid on 5 March 1939, which Wikidata gives as the end; both Wikipedia pages give 31 March.",
+        "fa": "شورای دفاع ملی در ۵ مارس ۱۹۳۹ در مادرید او را برکنار کرد و ویکی‌داده همین روز را پایان دوره می‌داند؛ هر دو صفحهٔ ویکی‌پدیا ۳۱ مارس را می‌نویسند."
+      },
+      "sources": [
+        {
+          "title": "Juan Negrín — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Juan_Negr%C3%ADn"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "francisco-franco",
+      "state": "francoist-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "Head of the Government of the State",
+        "fa": "رئیس حکومت دولت"
+      },
+      "start": 1936,
+      "end": 1938,
+      "exactStart": "1936-10-01",
+      "exactEnd": "1938-01-30",
+      "note": {
+        "en": "The decree that raised him to power named him Head of the Government of the State. A Technical State Junta under Fidel Dávila, then Francisco Gómez-Jordana, handled administration and was not a cabinet.",
+        "fa": "فرمانی که او را به قدرت رساند وی را «رئیس حکومت دولت» نامید. خونتای فنی دولت، به ریاست فیدل داویلا و سپس فرانسیسکو گومز خوردانا، امور اداری را می‌گرداند و کابینه نبود."
+      },
+      "sources": [
+        {
+          "title": "Francisco Franco — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Franco"
+        },
+        {
+          "title": "Junta Técnica del Estado — Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Junta_T%C3%A9cnica_del_Estado"
+        }
+      ]
+    },
+    {
+      "person": "francisco-franco",
+      "state": "francoist-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "Prime Minister",
+        "fa": "نخست‌وزیر"
+      },
+      "start": 1938,
+      "end": 1973,
+      "exactStart": "1938-01-30",
+      "exactEnd": "1973-06-09",
+      "note": {
+        "en": "The law of 30 January 1938 joined the presidency of the government to the headship of state.",
+        "fa": "قانون ۳۰ ژانویهٔ ۱۹۳۸ ریاست دولت را به ریاست کشور پیوست."
+      },
+      "sources": [
+        {
+          "title": "Francisco Franco — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Franco"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1871,
+      "end": 1872,
+      "exactStart": "1871-12-21",
+      "exactEnd": "1872-05-26",
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "first-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1874,
+      "end": 1874,
+      "exactStart": "1874-06-29",
+      "exactEnd": "1874-12-31",
+      "note": {
+        "en": "Acted for Juan de Zavala, who led the Northern Army, until 3 September 1874.",
+        "fa": "تا ۳ سپتامبر ۱۸۷۴ به جای خوان د زاوالا، که فرماندهٔ ارتش شمال بود، کار می‌کرد."
+      },
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1881,
+      "end": 1883,
+      "exactStart": "1881-02-08",
+      "exactEnd": "1883-10-13",
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1885,
+      "end": 1890,
+      "exactStart": "1885-11-27",
+      "exactEnd": "1890-07-05",
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1892,
+      "end": 1895,
+      "exactStart": "1892-12-11",
+      "exactEnd": "1895-03-23",
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1897,
+      "end": 1899,
+      "exactStart": "1897-10-04",
+      "exactEnd": "1899-03-04",
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "praxedes-mateo-sagasta",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1901,
+      "end": 1902,
+      "exactStart": "1901-03-06",
+      "exactEnd": "1902-12-06",
+      "sources": [
+        {
+          "title": "Práxedes Mateo Sagasta — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo_Sagasta"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "manuel-garcia-prieto",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1917,
+      "end": 1917,
+      "exactStart": "1917-04-19",
+      "exactEnd": "1917-06-11",
+      "sources": [
+        {
+          "title": "Manuel García Prieto, Marquis of Alhucemas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Garc%C3%ADa_Prieto,_Marquis_of_Alhucemas"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "manuel-garcia-prieto",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1917,
+      "end": 1918,
+      "exactStart": "1917-11-03",
+      "exactEnd": "1918-03-22",
+      "sources": [
+        {
+          "title": "Manuel García Prieto, Marquis of Alhucemas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Garc%C3%ADa_Prieto,_Marquis_of_Alhucemas"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "manuel-garcia-prieto",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1918,
+      "end": 1918,
+      "exactStart": "1918-11-09",
+      "exactEnd": "1918-12-05",
+      "sources": [
+        {
+          "title": "Manuel García Prieto, Marquis of Alhucemas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Garc%C3%ADa_Prieto,_Marquis_of_Alhucemas"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "manuel-garcia-prieto",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1922,
+      "end": 1923,
+      "exactStart": "1922-12-07",
+      "exactEnd": "1923-09-15",
+      "sources": [
+        {
+          "title": "Manuel García Prieto, Marquis of Alhucemas — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Garc%C3%ADa_Prieto,_Marquis_of_Alhucemas"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "marcelo-azcarraga",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1897,
+      "end": 1897,
+      "exactStart": "1897-08-08",
+      "exactEnd": "1897-10-04",
+      "note": {
+        "en": "Acting until 21 August 1897, after the murder of Antonio Cánovas del Castillo.",
+        "fa": "پس از قتل آنتونیو کانوواس دل کاستیو، تا ۲۱ اوت ۱۸۹۷ سرپرست بود."
+      },
+      "sources": [
+        {
+          "title": "Marcelo Azcárraga — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marcelo_Azc%C3%A1rraga"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "marcelo-azcarraga",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1900,
+      "end": 1901,
+      "exactStart": "1900-10-23",
+      "exactEnd": "1901-03-06",
+      "sources": [
+        {
+          "title": "Marcelo Azcárraga — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marcelo_Azc%C3%A1rraga"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "marcelo-azcarraga",
+      "state": "restoration-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1904,
+      "end": 1905,
+      "exactStart": "1904-12-16",
+      "exactEnd": "1905-01-27",
+      "sources": [
+        {
+          "title": "Marcelo Azcárraga — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marcelo_Azc%C3%A1rraga"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "alejandro-lerroux",
+      "state": "second-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1933,
+      "end": 1933,
+      "exactStart": "1933-09-12",
+      "exactEnd": "1933-10-08",
+      "sources": [
+        {
+          "title": "Alejandro Lerroux — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alejandro_Lerroux"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "alejandro-lerroux",
+      "state": "second-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1933,
+      "end": 1934,
+      "exactStart": "1933-12-16",
+      "exactEnd": "1934-04-28",
+      "sources": [
+        {
+          "title": "Alejandro Lerroux — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alejandro_Lerroux"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "alejandro-lerroux",
+      "state": "second-spanish-republic",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1934,
+      "end": 1935,
+      "exactStart": "1934-10-04",
+      "exactEnd": "1935-09-25",
+      "sources": [
+        {
+          "title": "Alejandro Lerroux — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alejandro_Lerroux"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "joaquin-maria-lopez-y-lopez",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1843,
+      "end": 1843,
+      "exactStart": "1843-05-09",
+      "exactEnd": "1843-05-19",
+      "sources": [
+        {
+          "title": "Joaquín María López y López — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Mar%C3%ADa_L%C3%B3pez_y_L%C3%B3pez"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    },
+    {
+      "person": "joaquin-maria-lopez-y-lopez",
+      "state": "bourbon-spain",
+      "office": "head-of-government",
+      "title": {
+        "en": "President of the Council of Ministers",
+        "fa": "رئیس شورای وزیران"
+      },
+      "start": 1843,
+      "end": 1843,
+      "exactStart": "1843-07-23",
+      "exactEnd": "1843-11-20",
+      "sources": [
+        {
+          "title": "Joaquín María López y López — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Mar%C3%ADa_L%C3%B3pez_y_L%C3%B3pez"
+        },
+        {
+          "title": "List of prime ministers of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Spain"
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "person": "niceto-alcala-zamora",
+      "office": "head-of-government",
+      "state": "second-spanish-republic",
+      "title": {
+        "en": "President of the Provisional Government",
+        "fa": "رئیس دولت موقت"
+      }
+    }
+  ],
+  "exclude": [
+    {
+      "wikidata": "Q22338775",
+      "office": "head-of-state",
+      "reason": "Nicolás Salmerón y García, the son, on the First Republic's P35: a wrong statement on Wikidata. The president of 1873 was his father, Nicolás Salmerón y Alonso (Q742660)"
+    },
+    {
+      "wikidata": "Q9014294",
+      "office": "head-of-government",
+      "reason": "R7: José Manuel de Vadillo, acting First Secretary of State, April–May 1823, before the Council of Ministers was created on 19 November 1823"
+    },
+    {
+      "wikidata": "Q2918217",
+      "office": "head-of-government",
+      "reason": "R7: José María Pando, First Secretary of State, May–August 1823, before the Council of Ministers was created"
+    },
+    {
+      "wikidata": "Q6386729",
+      "office": "head-of-government",
+      "reason": "R7: Antonio Vargas Laguna, named First Secretary of State in 1823, before the Council of Ministers was created"
+    },
+    {
+      "wikidata": "Q5941839",
+      "office": "head-of-government",
+      "reason": "R7: José Luyando, acting First Secretary of State in 1823, before the Council of Ministers was created"
+    },
+    {
+      "wikidata": "Q5700292",
+      "office": "head-of-government",
+      "reason": "R3: Antonio de Saavedra, Count of la Alcudia, interim from 20 January to 1 October 1832 (less than a year)"
+    },
+    {
+      "wikidata": "Q360533",
+      "office": "head-of-government",
+      "reason": "R3: Modesto Cortázar, interim from 29 August to 11 September 1840 (less than a year)"
+    },
+    {
+      "wikidata": "Q6122082",
+      "office": "head-of-government",
+      "reason": "R3: Saturnino Calderón Collantes, interim from 7 November 1859 to 30 April 1860 while O'Donnell led the army in Morocco (less than a year)"
+    },
+    {
+      "wikidata": "Q2427046",
+      "office": "head-of-government",
+      "reason": "R3: Pascual Madoz headed the revolutionary junta in Madrid from 30 September to 3 October 1868; the list of prime ministers does not count him"
+    },
+    {
+      "wikidata": "Q1621912",
+      "office": "head-of-government",
+      "reason": "R3: Juan Bautista Topete, interim from 27 December 1870 to 4 January 1871 (less than a year)"
+    },
+    {
+      "wikidata": "Q735252",
+      "office": "head-of-government",
+      "reason": "R3: Gabino Bugallal, acting from 8 to 13 March 1921 after the murder of Eduardo Dato (less than a year)"
+    },
+    {
+      "wikidata": "Q769111",
+      "office": "head-of-government",
+      "reason": "R3: Augusto Barcía Trelles, interim from 10 to 13 May 1936 (less than a year)"
+    },
+    {
+      "wikidata": "Q1118477",
+      "office": "head-of-government",
+      "reason": "Rodolfo Llopis headed the Republican government in exile in 1947, not a government in Spain"
+    },
+    {
+      "wikidata": "Q645325",
+      "office": "head-of-government",
+      "reason": "R3: Torcuato Fernández-Miranda, acting from 20 to 31 December 1973 (less than a year)"
+    },
+    {
+      "wikidata": "Q547426",
+      "office": "head-of-government",
+      "reason": "R3: Fernando de Santiago, acting from 2 to 5 July 1976 (less than a year)"
+    }
+  ],
+  "flags": [
+    {
+      "state": "bourbon-spain",
+      "file": "Flag of Spain (1785–1873, 1875–1931).svg",
+      "start": 1785,
+      "end": 1873,
+      "certainty": "documented",
+      "license": "CC BY-SA 3.0",
+      "attribution": "previous version User:Ignaciogavira; current version HansenBCN, designs from SanchoPanzaXXI",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1785–1873, 1875–1931).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281785%E2%80%931873,_1875%E2%80%931931%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Reign of Isabella II — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Reign_of_Isabella_II"
+        }
+      ]
+    },
+    {
+      "state": "bonapartist-spain",
+      "file": "Bandera de España 1808-1813.svg",
+      "start": 1808,
+      "end": 1813,
+      "certainty": "reconstructed",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Wikimedia Commons contributors",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Bandera de España 1808-1813.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bandera_de_Espa%C3%B1a_1808-1813.svg"
+        },
+        {
+          "title": "Spain under Joseph Bonaparte — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain_under_Joseph_Bonaparte"
+        }
+      ]
+    },
+    {
+      "state": "first-spanish-republic",
+      "file": "Flag of Spain (1873–1874).svg",
+      "start": 1873,
+      "end": 1874,
+      "certainty": "documented",
+      "license": "CC BY-SA 2.5",
+      "attribution": "Ignacio Gavira (original image), B1mbo (modifications)",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1873–1874).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281873%E2%80%931874%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "First Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Spanish_Republic"
+        }
+      ]
+    },
+    {
+      "state": "restoration-spain",
+      "file": "Flag of Spain (1785–1873, 1875–1931).svg",
+      "start": 1874,
+      "end": 1931,
+      "certainty": "documented",
+      "license": "CC BY-SA 3.0",
+      "attribution": "previous version User:Ignaciogavira; current version HansenBCN, designs from SanchoPanzaXXI",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1785–1873, 1875–1931).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281785%E2%80%931873,_1875%E2%80%931931%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Restoration (Spain) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Restoration_%28Spain%29"
+        }
+      ]
+    },
+    {
+      "state": "second-spanish-republic",
+      "file": "Flag of Spain (1931–1939).svg",
+      "start": 1931,
+      "end": 1939,
+      "certainty": "documented",
+      "license": "CC BY-SA 4.0",
+      "attribution": "SanchoPanzaXXI",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1931–1939).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281931%E2%80%931939%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Second Spanish Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_Spanish_Republic"
+        }
+      ]
+    },
+    {
+      "state": "francoist-spain",
+      "file": "Flag of the Bando Nacional (1936–1938).svg",
+      "start": 1936,
+      "end": 1938,
+      "certainty": "documented",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Durero",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of the Bando Nacional (1936–1938).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bando_Nacional_%281936%E2%80%931938%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        }
+      ]
+    },
+    {
+      "state": "francoist-spain",
+      "file": "Flag of Spain (1938–1945).svg",
+      "start": 1938,
+      "end": 1945,
+      "certainty": "documented",
+      "license": "CC BY-SA 4.0",
+      "attribution": "SanchoPanzaXXI",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1938–1945).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281938%E2%80%931945%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        }
+      ]
+    },
+    {
+      "state": "francoist-spain",
+      "file": "Flag of Spain (1945–1977).svg",
+      "start": 1945,
+      "end": 1975,
+      "certainty": "documented",
+      "license": "CC BY-SA 4.0",
+      "attribution": "SanchoPanzaXXI",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1945–1977).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281945%E2%80%931977%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Francoist Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+        }
+      ]
+    },
+    {
+      "state": "kingdom-of-spain",
+      "file": "Flag of Spain (1945–1977).svg",
+      "start": 1975,
+      "end": 1977,
+      "certainty": "documented",
+      "license": "CC BY-SA 4.0",
+      "attribution": "SanchoPanzaXXI",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1945–1977).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281945%E2%80%931977%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        }
+      ]
+    },
+    {
+      "state": "kingdom-of-spain",
+      "file": "Flag of Spain (1977–1981).svg",
+      "start": 1977,
+      "end": 1981,
+      "certainty": "documented",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Miguillen",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain (1977–1981).svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_%281977%E2%80%931981%29.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        }
+      ]
+    },
+    {
+      "state": "kingdom-of-spain",
+      "file": "Flag of Spain.svg",
+      "start": 1981,
+      "end": null,
+      "certainty": "documented",
+      "license": "Public domain",
+      "attribution": "RelShot 263, Echando una mano; earlier version was Pedro A. Gracia Fajardo",
+      "withheld": false,
+      "sources": [
+        {
+          "title": "Flag of Spain.svg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg"
+        },
+        {
+          "title": "Flag of Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+        },
+        {
+          "title": "Spain — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spain"
+        }
+      ]
+    }
+  ],
+  "noFlag": [],
+  "narratives": []
+}

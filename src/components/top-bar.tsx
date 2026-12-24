@@ -14,7 +14,7 @@ export async function TopBar() {
         className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2"
       >
         <div className="flex items-center gap-4">
-          <Link href="/" className="rounded-md text-base font-semibold tracking-tight">
+          <Link href="/" prefetch={false} className="rounded-md text-base font-semibold tracking-tight">
             Synchronic
           </Link>
           <ViewSwitch />

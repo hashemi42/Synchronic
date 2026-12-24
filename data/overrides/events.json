@@ -1,0 +1,177 @@
+{
+  "description": "Corrections to the events that data/raw/events.json brings in by rule (scripts/build-events.ts): what is dropped or fixed, and why.",
+  "drop": {
+    "Q623429": "A period of policy, not an event of the kinds listed.",
+    "Q1993476": "Not an event of the kinds listed.",
+    "Q12199": "A disease; the item's date is that of the first known case.",
+    "Q11694": "Part of the September 11 attacks.",
+    "Q134884640": "The opening of the Twelve-Day War, which is listed.",
+    "Q1413732": "Open since 1947; its wars are listed one by one.",
+    "Q201424": "A concept, not an event.",
+    "Q696251": "On Japan's lane already.",
+    "Q207342": "A test, not an event of the kinds listed.",
+    "Q185729": "A policy; its wars are listed one by one.",
+    "Q911972": "The Battle of Dunkirk is listed.",
+    "Q14665": "Not a war.",
+    "Q95579249": "One killing; the protests it set off are listed."
+  },
+  "fix": {
+    "Q208855": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "massacre"
+    },
+    "Q8628": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "war"
+    },
+    "Q218446": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "massacre"
+    },
+    "Q589673": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q10806": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q10818": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q473845": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q188799": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q906933": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q25980145": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q112123052": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q4670": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q28036573": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q41522095": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q28094271": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q25893254": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q193733": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "attack"
+    },
+    "Q127421251": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "assassination"
+    },
+    "Q1356047": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "massacre"
+    },
+    "Q15224558": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "uprising"
+    },
+    "Q117716414": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "war"
+    },
+    "Q119860532": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "uprising"
+    },
+    "Q33761": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "uprising"
+    },
+    "Q49101": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "war"
+    },
+    "Q138503695": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "war"
+    },
+    "Q15920546": {
+      "why": "Its Wikidata classes map to another kind.",
+      "kind": "war"
+    },
+    "Q11264": {
+      "why": "The item has no end date: Batista fled on 1 January 1959.",
+      "end": 1959
+    },
+    "Q361": {
+      "why": "Checked against its Wikipedia article.",
+      "date": 1914,
+      "end": 1918
+    },
+    "Q189266": {
+      "why": "The item's end is the formal end of the state of war; the fighting ended in 1945.",
+      "end": 1945,
+      "name": {
+        "en": "Eastern Front",
+        "fa": "جبههٔ شرقی جنگ جهانی دوم"
+      }
+    },
+    "Q254106": {
+      "why": "The Persian label says “battle”.",
+      "name": {
+        "en": "Crimean War",
+        "fa": "جنگ کریمه"
+      }
+    },
+    "Q122962941": {
+      "why": "The Persian label names the attack that began it.",
+      "name": {
+        "en": "Gaza War",
+        "fa": "جنگ غزه"
+      }
+    },
+    "Q122976243": {
+      "why": "The Persian label is the attackers' name for it.",
+      "name": {
+        "en": "October 7 attacks",
+        "fa": "حملهٔ ۷ اکتبر"
+      }
+    },
+    "Q81545": {
+      "why": "The Persian label says “revolution” where the English says “civil war”.",
+      "kind": "war",
+      "name": {
+        "en": "Libyan Civil War",
+        "fa": "جنگ داخلی لیبی"
+      }
+    },
+    "Q223085": {
+      "why": "Known in both languages as the Football War.",
+      "name": {
+        "en": "Football War",
+        "fa": "جنگ فوتبال"
+      }
+    }
+  }
+}

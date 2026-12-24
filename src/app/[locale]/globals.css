@@ -65,6 +65,9 @@
 [data-country="japan"] { --hue: 330; }
 [data-country="us"] { --hue: 200; }
 [data-country="italy"] { --hue: 118; }
+[data-country="spain"] { --hue: 68; }
+[data-country="austria"] { --hue: 175; }
+[data-country="greece"] { --hue: 222; }
 
 html {
   background: var(--color-canvas);
@@ -97,6 +100,41 @@ html[lang="fa"] body {
     var(--color-fill) 4px 8px
   );
 }
+
+/*
+ * The map. Sea and land are neutral; only the lanes' lands take their hue: full tint for the state on
+ * the lane, paler beside it, hatched for land it ruled overseas. The --color-lane-* utilities are inline, so the steps are written out.
+ */
+.map-frame { height: 24rem; }
+.map-panel { height: 26rem; }
+@media (min-width: 64rem) {
+  .map-stage { height: clamp(20rem, calc(100svh - 24.5rem), 46rem); }
+  .map-frame, .map-panel { height: auto; }
+}
+.map-sea { background-color: var(--color-fill); }
+.map-sea path { vector-effect: non-scaling-stroke; }
+.map-graticule { fill: none; stroke: var(--color-hairline); stroke-width: 1; }
+.map-land { fill: var(--color-surface); stroke: var(--color-edge); stroke-width: 0.75; }
+.map-state { fill: var(--color-surface); stroke: #b5b5b5; stroke-width: 0.7; stroke-linejoin: round; }
+.map-state[data-role="core"] { fill: oklch(0.8 0.09 var(--hue)); }
+.map-state[data-role="beside"] { fill: oklch(0.88 0.06 var(--hue)); }
+.map-state[data-role="member"] { fill: oklch(0.93 0.04 var(--hue)); }
+.map-hatch-ground { fill: oklch(0.93 0.04 var(--hue)); }
+.map-hatch-line { stroke: oklch(0.75 0.1 var(--hue)); }
+.map-hover { fill: rgb(10 10 10 / 0.07); stroke: var(--color-ink); stroke-width: 1; pointer-events: none; }
+.map-selected { fill: none; stroke: var(--color-ink); stroke-width: 1.75; stroke-linejoin: round; pointer-events: none; }
+.map-today path { fill: none; stroke: oklch(0.4 0.11 var(--hue)); stroke-width: 1.5; stroke-dasharray: 5 3.5; pointer-events: none; }
+.map-name {
+  fill: var(--color-ink-2);
+  stroke: var(--color-surface);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+.map-name-lane { font-weight: 600; fill: var(--color-ink); }
+.map-pin-disc { fill: var(--color-ink); stroke: var(--color-surface); stroke-width: 1.5; }
+.map-pin text { fill: var(--color-surface); font-size: 11px; font-weight: 600; }
+.map-pin-on .map-pin-disc { fill: var(--color-anchor); }
 
 /* A-9 */
 @media (prefers-reduced-motion: reduce) {

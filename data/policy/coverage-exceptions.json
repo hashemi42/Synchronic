@@ -306,6 +306,51 @@
       "end": 1813,
       "reason": "None: the infobox lists only the King and his Viceroy.",
       "source": "https://en.wikipedia.org/wiki/Kingdom_of_Italy_(Napoleonic)"
+    },
+    {
+      "country": "austria",
+      "state": "habsburg-monarchy",
+      "need": "head of government",
+      "start": 1800,
+      "end": 1803,
+      "reason": "None: the office of minister-president was created on 20 March 1848; before it executive power rested with a State Council headed by the emperor himself.",
+      "source": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+    },
+    {
+      "country": "austria",
+      "state": "austrian-empire",
+      "need": "head of government",
+      "start": 1804,
+      "end": 1847,
+      "reason": "None: the office of minister-president was created on 20 March 1848; before it executive power rested with a State Council headed by the emperor himself.",
+      "source": "https://en.wikipedia.org/wiki/List_of_minister-presidents_of_Austria"
+    },
+    {
+      "country": "greece",
+      "state": "hellenic-state",
+      "need": "head of state",
+      "start": 1941,
+      "end": 1943,
+      "reason": "None: the infobox lists only a prime minister and the German plenipotentiaries. The collaborationist government declared the monarchy ended, and the king was in exile.",
+      "source": "https://en.wikipedia.org/wiki/Hellenic_State_(1941%E2%80%931944)"
+    },
+    {
+      "country": "greece",
+      "state": "septinsular-republic",
+      "need": "head of government",
+      "start": 1800,
+      "end": 1806,
+      "reason": "None of its own: the infobox lists only the Prince. The Senate was the executive authority, and its president was the head of state.",
+      "source": "https://en.wikipedia.org/wiki/Septinsular_Republic"
+    },
+    {
+      "country": "spain",
+      "state": "bourbon-spain",
+      "need": "head of government",
+      "start": 1800,
+      "end": 1822,
+      "reason": "None: the Council of Ministers was created on 19 November 1823; before it the First Secretary of State was the minister for foreign affairs and led no cabinet.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Spain"
     }
   ]
 }

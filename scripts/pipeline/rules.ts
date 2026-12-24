@@ -72,6 +72,28 @@ export const RULES: Record<string, Rule> = {
   Q25174735: only("kingdom-of-sardinia", T.pm, 1848),
   Q25160174: only("kingdom-of-italy", T.pm, 1861),
   Q796897: only("italian-republic", T.pm, 1946),
+  // Austria: the office of minister-president was created in March 1848 (R7); it stood empty from
+  // 1852 to 1867, when a chairman of the Ministers' Conference took its place. From 1867 it is the
+  // Austrian half's. The chancellor was called State Chancellor until November 1920.
+  Q15902790: (y) =>
+    y < 1848
+      ? null
+      : {
+          state: null,
+          title:
+            y >= 1852 && y < 1867
+              ? { en: "Chairman of the Ministers' Conference", fa: "رئیس کنفرانس وزیران" }
+              : { en: "Minister-President", fa: "نخست‌وزیر" },
+        },
+  Q1006398: byDate((y) => (y < 1920 ? { en: "State Chancellor", fa: "صدراعظم کشور" } : { en: "Federal Chancellor", fa: "صدراعظم فدرال" })),
+  // Spain: the Council of Ministers was created on 19 November 1823 (R7). In 1874 the First Republic
+  // still held the lane, though that year is also the first of the Restoration.
+  Q2417901: only("bourbon-spain", { en: "First Secretary of State", fa: "وزیر اول" }, 1823, 1834),
+  Q16020745: (y) => (y < 1940 ? { state: y === 1874 ? "first-spanish-republic" : null, title: T.presidentCouncil } : null),
+  Q844587: byDate((y) => (y < 1940 ? T.presidentCouncil : T.pm)),
+  // Greece: the item also covers the revolutionary executives of 1822-1832, whose heads have other
+  // titles and are curated; the cabinets under the kingdom begin in 1833.
+  Q4377230: (y) => (y >= 1833 ? { state: null, title: T.pm } : null),
 };
 
 /** Statements on Wikidata that are wrong for this purpose, with the reason. */
@@ -87,5 +109,6 @@ export const EXCLUDE: Record<string, string> = {
 /** Single statements to leave out, as "person:start-end", with the reason (docs/data-rules.md). */
 export const EXCLUDE_TERMS: Record<string, string> = {
   "Q23530:2020-2020": "Dmitry Medvedev resigned on 15 January 2020; this is only his caretaker day, already inside his 2012–2020 term",
+  "Q64168538:2025-2025": "R3: Alexander Schallenberg was acting Chancellor of Austria from 10 January to 3 March 2025, less than a year; his term of 2021 stays",
   "Q4082839:2020-2020": "R3: Andrey Belousov was acting prime minister for a few weeks in 2020, less than a year",
 };

@@ -14,7 +14,7 @@ export type CountrySummary = {
   /** Names of every state that stood on the land, their capitals and the labels of `ruled-by` periods, for search. */
   stateNames: string[];
   mainline: { name: Localized | null; note: Localized | null; start: number; end: number | null; kind: LaneKind }[];
-  reigns: { name: Localized; title: Localized; start: number; end: number | null }[];
+  reigns: { person: string; name: Localized; title: Localized; start: number; end: number | null }[];
   /** Today's flag, shown only in the Add-country dialog (AC-5). */
   flag: Flag | null;
 };
@@ -42,7 +42,7 @@ export function summarize(file: CountryFile, today: number): CountrySummary {
     })),
     reigns: model.reigns
       .filter((r) => r.start !== r.end)
-      .map((r) => ({ name: model.persons.get(r.person)!.name, title: r.title, start: r.start, end: r.end })),
+      .map((r) => ({ person: r.person, name: model.persons.get(r.person)!.name, title: r.title, start: r.start, end: r.end })),
     flag: last ? flagFor(file, last, today) : null,
   };
 }

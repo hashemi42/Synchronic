@@ -220,15 +220,28 @@ export const Relation = z
   })
   .refine((r) => r.start === undefined || startBeforeEnd({ start: r.start, end: r.end }), startBeforeEndMessage);
 
+/** Kinds of events, mapped from Wikidata classes in scripts/build-events.ts. */
+export const EventKind = z.enum(["revolution", "coup", "uprising", "war", "battle", "treaty", "massacre", "attack", "assassination", "disaster"]);
+export type EventKind = z.infer<typeof EventKind>;
+
+/** An event on the map (MA-6), chosen by rule: scripts/build-events.ts. */
 export const HistoricalEvent = z.strictObject({
   id: Id,
-  date: Year,
-  place: z.strictObject({ lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180) }).optional(),
-  states: z.array(Id).min(1),
   name: Localized,
-  wikidata: WikidataId.optional(),
+  kind: EventKind,
+  date: Year,
+  /** The last year of an event of several years; it counts in that year too. */
+  end: Year.optional(),
+  /** Countries of the chart that it touched; empty when none of them did. */
+  countries: z.array(Id),
+  /** Null: no single place. Required, so that no event skips the question. */
+  place: z.strictObject({ lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180) }).nullable(),
+  /** 1 is the most widely covered: bands of the number of Wikipedia editions. */
+  tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  wikidata: WikidataId,
   ...sourced,
 });
+export const EventsFile = z.strictObject({ events: z.array(HistoricalEvent) });
 
 export const Narrative = z.strictObject({
   country: Id,

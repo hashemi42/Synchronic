@@ -1,0 +1,153 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+
+/** The map view, MA-1…MA-8. */
+const map = (page: Page) => page.locator("[data-map]:visible");
+const state = (page: Page, id: string) => map(page).locator(`[data-feature="${id}"]`);
+const panel = (page: Page) => page.getByRole("tabpanel");
+
+async function open(page: Page, url: string) {
+  await page.goto(url);
+  await expect(map(page).locator("[data-feature]").first()).toBeAttached();
+}
+
+/** Clicks a state at the spot of its name, which always lies on its own land. */
+async function clickState(page: Page, name: string, options: { modifiers?: "Shift"[] } = {}) {
+  const box = (await map(page).locator("text", { hasText: name }).first().boundingBox())!;
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  if (options.modifiers) await page.keyboard.down("Shift");
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  if (options.modifiers) await page.keyboard.up("Shift");
+}
+
+test.describe("map @both", () => {
+  test("the view switch keeps the comparison both ways, and so does the language", async ({ page }) => {
+    await page.goto("/en?year=1914&lanes=uk,germany");
+    await page.getByRole("list", { name: "View" }).getByRole("link", { name: "Map" }).click();
+    await expect(page).toHaveURL(/\/en\/map\?.*year=1914/);
+    await expect(page).toHaveURL(/lanes=uk(,|%2C)germany/);
+    await expect(state(page, "german-empire")).toHaveAttribute("data-role", "core");
+    await expect(page.getByRole("list", { name: "View" }).getByRole("link", { name: "Map" })).toHaveAttribute("aria-current", "page");
+    await page.getByRole("link", { name: /فارسی/ }).click();
+    await expect(page).toHaveURL(/\/fa\/map\?.*year=1914/);
+    await page.getByRole("list", { name: "نما" }).getByRole("link", { name: "اینفوگرافیک" }).click();
+    await expect(page).toHaveURL(/\/fa\?.*year=1914/);
+    await expect(page.locator("[data-lane-id]:visible")).toHaveCount(2);
+  });
+
+  test("draws the snapshot nearest to the year, and says which", async ({ page }) => {
+    await open(page, "/en/map?year=1919&lanes=iran,uk");
+    await expect(map(page)).toHaveAttribute("data-snapshot", "1920");
+    await expect(page.getByLabel("Borders of")).toHaveValue("1920");
+    await page.getByLabel("Borders of").selectOption("1871");
+    await expect(page).toHaveURL(/year=1871/);
+    await expect(map(page)).toHaveAttribute("data-snapshot", "1871");
+  });
+
+  test("names the year's ruler, not the snapshot's", async ({ page }) => {
+    // The snapshot is 1942; Truman followed Roosevelt in 1945.
+    await open(page, "/en/map?year=1945&lanes=us");
+    await expect(map(page)).toHaveAttribute("data-snapshot", "1942");
+    await expect(panel(page)).toContainText("Harry S. Truman");
+  });
+
+  test("the tabs move by arrow key and show the other lanes and the sources", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=uk,germany");
+    await page.getByRole("tab", { name: "Politics" }).focus();
+    await page.keyboard.press("ArrowRight");
+    await expect(page.getByRole("tab", { name: "Meanwhile" })).toBeFocused();
+    await expect(panel(page)).toContainText("George V");
+    await expect(panel(page)).toContainText("Wilhelm II");
+    await page.keyboard.press("End");
+    await expect(panel(page)).toContainText("Cliopatria");
+    await expect(panel(page).getByRole("link", { name: "CC BY 4.0" })).toHaveAttribute("href", /creativecommons\.org/);
+  });
+
+  test("events have the same numbers in the list and on the map", async ({ page }) => {
+    await open(page, "/en/map?year=1919&lanes=uk,germany");
+    await page.getByRole("tab", { name: "Events" }).click();
+    const first = panel(page).getByRole("listitem").first().getByRole("button");
+    await expect(first).toContainText("1");
+    await first.click();
+    await expect(first).toHaveAttribute("aria-pressed", "true");
+    await expect(map(page).locator(".map-pin-on text")).toHaveText("1");
+  });
+
+  test("every state is in the list, and choosing one opens it", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=uk");
+    await panel(page).getByText(/^All \d+ states/).click();
+    const count = await map(page).locator("[data-feature]").count();
+    await expect(panel(page).getByRole("listitem")).toHaveCount(count);
+    await panel(page).getByRole("button", { name: "Austria-Hungary" }).click();
+    await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("Austria-Hungary");
+    await panel(page).getByRole("button", { name: "Add Austria as a lane" }).click();
+    await expect(page).toHaveURL(/austria/);
+    await expect(state(page, "austria-hungary")).toHaveAttribute("data-role", "core");
+  });
+
+  test("land a lane ruled overseas is hatched, and disputed land is nobody's", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=uk");
+    await expect(state(page, "british-raj")).toHaveAttribute("data-role", "dependency");
+    await open(page, "/en/map?year=2024&lanes=russia,iran");
+    await expect(map(page).locator('[data-role="disputed"]')).toHaveCount(1);
+    await expect(map(page).locator('[data-role="disputed"]')).not.toHaveAttribute("data-country", /./);
+  });
+
+  test("today's borders are drawn on request", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=turkey");
+    await page.getByLabel("Today's borders").check();
+    await expect(map(page).locator(".map-today path")).toHaveCount(1);
+  });
+
+  test("a year with no state of its own keeps the panel on the country", async ({ page }) => {
+    await open(page, "/en/map?year=1942&lanes=austria");
+    await expect(panel(page)).not.toBeEmpty();
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Austria in 1942");
+  });
+
+  for (const locale of ["en", "fa"] as const)
+    test(`${locale}: fits the window, hydrates cleanly and passes axe in every tab`, async ({ page }) => {
+      const errors: string[] = [];
+      page.on("pageerror", (e) => errors.push(e.message));
+      page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+      await open(page, `/${locale}/map?year=1919&lanes=iran,uk,russia,turkey`);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)).toBe(false);
+      for (const tab of await page.getByRole("tab").all()) {
+        await tab.click();
+        await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+        const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+        expect(violations.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
+      }
+      expect(errors).toEqual([]);
+    });
+});
+
+test.describe("map with a mouse and keyboard", () => {
+  test("hover names the state and its ruler; click opens it; Shift + click adds its lane", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=germany");
+    await clickState(page, "France");
+    await expect(page.locator("[data-map-tooltip]")).toContainText("Raymond Poincaré");
+    await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("Third Republic");
+    await clickState(page, "France", { modifiers: ["Shift"] });
+    await expect(page).toHaveURL(/germany(,|%2C)france/);
+  });
+
+  test("a drag pans and selects nothing; the keyboard pans and zooms", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=germany");
+    const matrix = () => map(page).locator("svg[data-map-surface] > g").first().getAttribute("transform");
+    const before = await matrix();
+    const box = (await map(page).boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await page.mouse.down();
+    await page.mouse.move(box.x + box.width / 2 - 80, box.y + box.height / 2 - 40, { steps: 5 });
+    await page.mouse.up();
+    const panned = await matrix();
+    expect(panned).not.toBe(before);
+    await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("German Empire");
+    await map(page).focus();
+    await page.keyboard.press("ArrowRight");
+    expect(await matrix()).not.toBe(panned);
+    await page.keyboard.press("0");
+    await expect.poll(matrix).toBe(before);
+  });
+});

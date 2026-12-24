@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getAllCountryFiles, getPresets } from "./data/load";
-import { buildSearchIndex, fold, searchCountries, sound } from "./search";
+import { buildRulerIndex, buildSearchIndex, fold, searchCountries, searchRulers, sound } from "./search";
 import { summarize } from "./data/summary";
 
 const files = getAllCountryFiles();
@@ -21,7 +21,7 @@ describe("searchCountries", () => {
 
   it("matches aliases and historical states", () => {
     expect(find("persia")).toContain("iran");
-    expect(find("ottoman")).toEqual(["turkey"]);
+    expect(find("ottoman")).toEqual(["turkey", "greece"]); // "Ottoman Greece" comes second
     expect(find("قاجار")).toEqual(["iran"]);
     expect(find("soviet")).toEqual(["russia"]);
   });
@@ -95,5 +95,27 @@ describe("presets", () => {
     expect(presets.length).toBeGreaterThan(0);
     for (const id of [...presets.flatMap((p) => p.countries), ...Object.keys(oftenCompared), ...Object.values(oftenCompared).flat()])
       expect(ids.has(id), id).toBe(true);
+  });
+});
+
+describe("searchRulers (SH-3)", () => {
+  const rulers = buildRulerIndex(files.map((f) => summarize(f, 2026)));
+  const who = (q: string) => searchRulers(rulers, q).map((r) => `${r.country}:${r.person}`);
+
+  it("finds a ruler in either language, by any word of the name", () => {
+    expect(who("Francisco Fr")).toEqual(["spain:francisco-franco"]);
+    expect(who("احمدشاه")).toEqual(["iran:ahmad-shah-qajar"]);
+    expect(who("Metternich")).toEqual([]); // a minister, not a head of state
+  });
+
+  it("lists a ruler once per country, with every reign", () => {
+    expect(searchRulers(rulers, "Franz Joseph I").filter((r) => r.country === "austria").map((r) => r.reigns)).toEqual([[{ start: 1848, end: 1867 }, { start: 1867, end: 1916 }]]);
+    expect(who("Victoria")).toEqual(expect.arrayContaining(["uk:victoria", "india:victoria"]));
+  });
+
+  it("offers a likeness in sound only when nothing is spelled that way", () => {
+    expect(who("Nasser al Din")).toEqual(["iran:naser-al-din-shah-qajar"]);
+    expect(who("a")).toEqual([]);
+    expect(who("Xyzzy")).toEqual([]);
   });
 });

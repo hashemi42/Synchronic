@@ -3,10 +3,11 @@
 /**
  * Timeline state in the URL (SH-2): ?year=1919&lanes=iran,uk,russia&anchor=ahmad-shah-qajar&from=1900&to=1950
  *
- * A small store rather than `useSearchParams`, so pages stay fully static:
- * the server renders the defaults and the browser adopts the URL on hydration.
- * The store updates on every change; the URL is written at most every 250 ms,
- * because browsers rate-limit history.replaceState while a slider is dragged.
+ * A small store rather than `useSearchParams`. The page reads the query on the server and renders
+ * that comparison (the first paint of a shared link is the comparison it names); the browser
+ * adopts the URL on hydration and owns it from then on. The store updates on every change; the
+ * URL is written at most every 250 ms, because browsers rate-limit history.replaceState while a
+ * slider is dragged.
  */
 import { useSyncExternalStore } from "react";
 import { isFullRange, RANGE } from "./time";
@@ -68,7 +69,6 @@ function subscribe(listener: () => void) {
 }
 
 const getSnapshot = () => (state ??= read());
-const getServerSnapshot = () => DEFAULTS;
 
 export function setTimelineState(patch: Partial<TimelineState>) {
   const current = getSnapshot();
@@ -82,6 +82,11 @@ export function setTimelineState(patch: Partial<TimelineState>) {
   writeTimer ??= setTimeout(write, WRITE_DELAY);
 }
 
-export function useTimelineState(): TimelineState {
-  return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+/**
+ * The comparison in the URL. `fromServer` is the state the server read from the same URL: the server
+ * renders it, and hydration starts from it, so the first paint and the hydrated page agree. Without
+ * it (the top bar, outside the page) the server renders the defaults.
+ */
+export function useTimelineState(fromServer: TimelineState = DEFAULTS): TimelineState {
+  return useSyncExternalStore(subscribe, getSnapshot, () => fromServer);
 }

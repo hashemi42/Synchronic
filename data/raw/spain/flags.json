@@ -1,0 +1,15 @@
+{
+"query": "commons imageinfo: Bandera de España 1808-1813.svg | Flag of Spain (1785–1873, 1875–1931).svg | Flag of Spain (1873–1874).svg | Flag of Spain (1931–1939).svg | Flag of Spain (1938–1945).svg | Flag of Spain (1945–1977).svg | Flag of Spain (1977–1981).svg | Flag of Spain.svg | Flag of the Bando Nacional (1936–1938).svg",
+"fetchedAt": "2026-12-24T12:58:08.390Z",
+"rows": [
+{"file":"Bandera de España 1808-1813.svg","sha1":"b8f30079a73ee29b4b3e37905500cc0ef51914ba","mime":"image/svg+xml","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","attribution":"This SVG coat of arms includes elements from this coat of arms:"},
+{"file":"Flag of Spain (1785–1873, 1875–1931).svg","sha1":"b5c58dbc522b00211e16b7e6b73124d6522fac47","mime":"image/svg+xml","license":"CC BY-SA 3.0","licenseUrl":"http://creativecommons.org/licenses/by-sa/3.0/","attribution":"previous version User:Ignaciogavira ; current version HansenBCN, designs from SanchoPanzaXXI"},
+{"file":"Flag of Spain (1873–1874).svg","sha1":"0341cbab627cbdda1977ebfd339260eca5b84ff7","mime":"image/svg+xml","license":"CC BY-SA 2.5","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.5","attribution":"Ignacio Gavira (original image), B1mbo (modifications)"},
+{"file":"Flag of Spain (1931–1939).svg","sha1":"40ff4b1b06fbe90ea54098588b571e00659f358f","mime":"image/svg+xml","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"SanchoPanzaXXI"},
+{"file":"Flag of Spain (1938–1945).svg","sha1":"62904589014933743a70e0771d3a1ce8e975e2f1","mime":"image/svg+xml","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"SanchoPanzaXXI"},
+{"file":"Flag of Spain (1945–1977).svg","sha1":"9d8084da1b8f87e0ecf987dba66fa35af8b3b22e","mime":"image/svg+xml","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"SanchoPanzaXXI"},
+{"file":"Flag of Spain (1977–1981).svg","sha1":"de2f68697e91ebcc9e5383a9188c49823ef13734","mime":"image/svg+xml","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"Miguillen"},
+{"file":"Flag of Spain.svg","sha1":"74282630c92cd0c990c0c32f09352a1ad927a342","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"RelShot 263, Echando una mano; earlier version was Pedro A. Gracia Fajardo, escudo de Manual de Imagen Institucional de la Administración General del Estado"},
+{"file":"Flag of the Bando Nacional (1936–1938).svg","sha1":"1695d829413ebef7897d2c6182b932aaa23b7cd1","mime":"image/svg+xml","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"Durero"}
+]
+}

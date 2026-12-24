@@ -1,0 +1,12 @@
+{
+"query": "commons imageinfo: Banner of the Holy Roman Emperor with haloes (1430-1806).svg | Flag of Austria (1230–1934, 1945–2000).svg | Flag of Austria (2000–2018).svg | Flag of Austria.svg | Flag of the Habsburg Monarchy.svg | State flag of Austria (1934–1938).svg",
+"fetchedAt": "2026-12-24T12:57:06.374Z",
+"rows": [
+{"file":"Banner of the Holy Roman Emperor with haloes (1430-1806).svg","sha1":"d2f3d0bb900f561438ab204c3721ee3935d0dd87","mime":"image/svg+xml","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","attribution":"David Liuzzo, eagle by N3MO"},
+{"file":"Flag of Austria (1230–1934, 1945–2000).svg","sha1":"d75f70bc1469eca61089007d3fde246d50487849","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"SpinnerLaserzthe2nd"},
+{"file":"Flag of Austria (2000–2018).svg","sha1":"4bae14ed757a39edfc15f84299e49a1761982950","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"Informationsdienst des BM für Landesverteidigung"},
+{"file":"Flag of Austria.svg","sha1":"6183e2da9a0264dc227387294332895f1da4b9bf","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"Bundesministerium für Landesverteidigung"},
+{"file":"Flag of the Habsburg Monarchy.svg","sha1":"fd234d9f9091a4e1ee357a8deebf3b406f24e8c9","mime":"image/svg+xml","license":"Public domain","licenseUrl":"","attribution":"ThrashedParanoid and Peregrine981."},
+{"file":"State flag of Austria (1934–1938).svg","sha1":"fc776fbccfe7d764598441fc8a57a1674e51429c","mime":"image/svg+xml","license":"CC BY-SA 3.0","licenseUrl":"http://creativecommons.org/licenses/by-sa/3.0/","attribution":"User:R-41 for flag with coat of arms. Original uploader of the coat of arms was David Liuzzo at de.wikipedia"}
+]
+}
