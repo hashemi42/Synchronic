@@ -107,14 +107,14 @@ html[lang="fa"] body {
  */
 .map-full { position: relative; flex: 1; min-height: 24rem; overflow: hidden; }
 /* On the map page the top bar floats over the sea: only its controls are drawn. */
-body:has(.map-full) .top-bar { position: absolute; inset: 0 0 auto; z-index: 30; border: 0; background: none; pointer-events: none; }
-body:has(.map-full) .top-bar nav { max-width: none; flex-wrap: nowrap; padding-block: 0.75rem; }
-body:has(.map-full) .top-bar nav > div { pointer-events: auto; }
-body:has(.map-full) .top-bar :is(ul, button) { border-color: transparent; background: var(--color-surface); box-shadow: var(--shadow-float); }
-body:has(.map-full) .top-bar-logo { padding: 0.4375rem 0.875rem; border-radius: 999px; background: var(--color-surface); box-shadow: var(--shadow-float); }
-body:has(.map-full) .top-bar-github { display: none; }
+.top-bar-floating { position: absolute; inset: 0 0 auto; z-index: 30; pointer-events: none; }
+.top-bar-floating nav { max-width: none; flex-wrap: nowrap; padding-block: 0.75rem; }
+.top-bar-floating nav > div { pointer-events: auto; }
+.top-bar-floating :is(ul, button) { border-color: transparent; background: var(--color-surface); box-shadow: var(--shadow-float); }
+.top-bar-floating .top-bar-logo { padding: 0.4375rem 0.875rem; border-radius: 999px; background: var(--color-surface); box-shadow: var(--shadow-float); }
+.top-bar-floating .top-bar-github { display: none; }
 @media (max-width: 40rem) {
-  body:has(.map-full) .top-bar-logo { display: none; }
+  .top-bar-floating .top-bar-logo { display: none; }
 }
 .map-sea { background-color: var(--color-fill); }
 .map-sea path { vector-effect: non-scaling-stroke; }

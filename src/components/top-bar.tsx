@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { LanguageSwitch } from "@/components/language-switch";
 import { GithubLink, SearchTrigger, ViewSwitch } from "@/components/top-bar-actions";
+import { TopBarShell } from "@/components/top-bar-shell";
 import { Link } from "@/i18n/navigation";
 
 /** SH-1: logo, view switch, search, language switch and the GitHub link. */
@@ -8,7 +9,7 @@ export async function TopBar() {
   const t = await getTranslations("shell");
 
   return (
-    <header className="top-bar border-b border-hairline bg-surface">
+    <TopBarShell>
       <nav
         aria-label={t("primaryNav")}
         className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2"
@@ -27,6 +28,6 @@ export async function TopBar() {
           </span>
         </div>
       </nav>
-    </header>
+    </TopBarShell>
   );
 }

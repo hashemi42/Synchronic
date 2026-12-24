@@ -60,6 +60,27 @@ test.describe("map @both", () => {
     await expect(page.locator("[data-lane-id]:visible")).toHaveCount(2);
   });
 
+  test("the bar is white over the chart and floats over the map, also after moving between them", async ({ page }) => {
+    const bar = page.getByRole("banner");
+    const onChart = async () => {
+      await expect(page.getByRole("heading", { level: 1, name: "World history, side by side" })).toBeVisible();
+      await expect(bar).toHaveCSS("background-color", "rgb(255, 255, 255)");
+      const heading = (await page.getByRole("heading", { level: 1, name: "World history, side by side" }).boundingBox())!;
+      const box = (await bar.boundingBox())!;
+      expect(heading.y).toBeGreaterThanOrEqual(box.y + box.height);
+    };
+    const view = page.getByRole("list", { name: "View" });
+    await open(page, "/en/map?year=1914&lanes=uk,germany");
+    await expect(bar).toHaveCSS("position", "absolute");
+    await view.getByRole("link", { name: "Infographic" }).click();
+    await onChart();
+    await view.getByRole("link", { name: "Map" }).click();
+    await expect(bar).toHaveCSS("position", "absolute");
+    expect((await map(page).boundingBox())!.y).toBe(0);
+    await page.goBack();
+    await onChart();
+  });
+
   test("draws the snapshot nearest to the year, and says which", async ({ page }) => {
     await open(page, "/en/map?year=1919&lanes=iran,uk");
     await expect(map(page)).toHaveAttribute("data-snapshot", "1920");
