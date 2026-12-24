@@ -6,7 +6,7 @@ import { Segmented } from "@/components/segmented";
 import type { CalendarLocale } from "@/lib/calendar";
 import type { CountryFile, Presets, WorldPeriod } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
-import { followYear, panWindow, RANGE, stepYear, zoomWindow, type Range, type Step } from "@/lib/time";
+import { clampYear, followYear, panWindow, RANGE, stepYear, zoomWindow, type Range, type Step } from "@/lib/time";
 import { setTimelineState, useTimelineState, type TimelineState } from "@/lib/url-state";
 import { AddCountry } from "./add-country";
 import { Lane } from "./lane";
@@ -44,7 +44,9 @@ export function Timeline({
   presets: Presets;
 }) {
   const t = useTranslations();
-  const { year, lanes: laneIds, anchor: anchorId, view: zoom } = useTimelineState(initialState);
+  const { year: anyYear, lanes: laneIds, anchor: anchorId, view: zoom } = useTimelineState(initialState);
+  // The map's years go back further than the chart's.
+  const year = clampYear(anyYear);
   const view = zoom ?? RANGE;
   const [step, setStep] = useState<Step>("year");
   const [mode, setMode] = useState<Mode>("year");

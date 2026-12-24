@@ -14,6 +14,8 @@ export type ComparisonWords = {
   present: string;
   ce: string;
   more: (n: number) => string;
+  /** The map before the chart's first year, when no lane has a ruler on record. */
+  world: string;
 };
 
 export const COMPARISON_WORDS: Record<CalendarLocale, ComparisonWords> = {
@@ -25,6 +27,7 @@ export const COMPARISON_WORDS: Record<CalendarLocale, ComparisonWords> = {
     present: "today",
     ce: "CE",
     more: (n) => `+${n} more`,
+    world: "The world",
   },
   fa: {
     in: "در",
@@ -34,6 +37,7 @@ export const COMPARISON_WORDS: Record<CalendarLocale, ComparisonWords> = {
     present: "اکنون",
     ce: "م",
     more: (n) => `+${n.toLocaleString("fa-IR")} کشور دیگر`,
+    world: "جهان",
   },
 };
 
@@ -52,7 +56,7 @@ export function countryList(names: string[], locale: CalendarLocale): string {
 /** The year a title writes: "1919"; in Persian the Solar Hijri year with the Gregorian one after it. */
 export function titleYear(year: number, locale: CalendarLocale): { primary: string; secondary: string | null; text: string } {
   const sh = locale === "fa" ? solarHijriYear(year) : null;
-  const primary = sh !== null ? displayYear(year, locale) : formatYear(year, locale);
+  const primary = displayYear(year, locale);
   const secondary = sh !== null ? `${formatYear(year, locale)} ${COMPARISON_WORDS[locale].ce}` : null;
   return { primary, secondary, text: secondary ? `${primary} (${secondary})` : primary };
 }

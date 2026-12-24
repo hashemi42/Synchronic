@@ -94,10 +94,23 @@ export function headlineYear(year: number, locale: CalendarLocale): Headline {
  * text where there is room. Data, URLs and positions on the tracks stay Gregorian throughout.
  */
 
-/** A year in the UI's primary calendar. */
+const ERA = { en: { bce: "BCE", ce: "CE" }, fa: { bce: "پ.م", ce: "م" } } as const;
+
+/**
+ * The era a year has to be written with: always before the Common Era, and in the centuries where a
+ * bare number would be misread. In Persian those are the years before the Hijra, which are Gregorian.
+ */
+export function eraMark(year: number, locale: CalendarLocale): string | null {
+  if (year < 0) return ERA[locale].bce;
+  return year < (locale === "fa" ? 623 : 1000) ? ERA[locale].ce : null;
+}
+
+/** A year in the UI's primary calendar: "1919", "۱۲۹۸", "500 BCE". */
 export function displayYear(year: number, locale: CalendarLocale): string {
   const sh = locale === "fa" ? solarHijriYear(year) : null;
-  return sh === null ? formatYear(year, locale) : formatNumber(sh, locale);
+  if (sh !== null) return formatNumber(sh, locale);
+  const era = eraMark(year, locale);
+  return era ? `${formatYear(year, locale)} ${era}` : formatYear(year, locale);
 }
 
 export type YearSpan = { start: number; end: number | null };

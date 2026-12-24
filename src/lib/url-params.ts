@@ -3,9 +3,9 @@
  * which needs it for link previews (NF-6).
  */
 import { DEFAULT_LANES } from "./defaults";
-import { clampYear, DEFAULT_YEAR, isFullRange, MIN_SPAN, RANGE, type Range } from "./time";
+import { clampYear, DEFAULT_YEAR, isFullRange, MAP_RANGE, MIN_SPAN, RANGE, type Range } from "./time";
 
-/** `view` is the zoomed time window (IN-10); null shows the whole range. */
+/** `year` is within the map's range; the chart shows the nearest year of its own. `view` is the zoomed time window (IN-10); null shows the whole range. */
 export type TimelineState = { year: number; lanes: string[]; anchor: string | null; view: Range | null };
 
 export const DEFAULTS: TimelineState = { year: DEFAULT_YEAR, lanes: DEFAULT_LANES, anchor: null, view: null };
@@ -20,7 +20,7 @@ export function parseTimelineParams(params: URLSearchParams): TimelineState {
   const zoomed =
     params.has("from") && params.has("to") && to - from + 1 >= MIN_SPAN && !isFullRange({ from, to }, RANGE);
   return {
-    year: params.has("year") && Number.isInteger(year) && year !== 0 ? clampYear(year) : DEFAULTS.year,
+    year: params.has("year") && Number.isInteger(year) && year !== 0 ? clampYear(year, MAP_RANGE) : DEFAULTS.year,
     lanes: params.has("lanes")
       ? [...new Set((params.get("lanes") ?? "").split(",").filter((id) => ID.test(id)))]
       : DEFAULTS.lanes,

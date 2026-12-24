@@ -14,7 +14,7 @@
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { geoArea } from "d3-geo";
-import { feature, merge } from "topojson-client";
+import { feature, merge, neighbors } from "topojson-client";
 import { topology } from "topojson-server";
 import { filter, filterWeight, presimplify, simplify, sphericalTriangleArea } from "topojson-simplify";
 import type { Feature, FeatureCollection, MultiPolygon, Polygon, Position } from "geojson";
@@ -22,7 +22,9 @@ import type { GeometryCollection, MultiPolygon as TopoMultiPolygon, Polygon as T
 import { isBeside } from "../src/lib/data/kinds";
 import { covers } from "../src/lib/data/query";
 import type { CountryFile, Localized } from "../src/lib/data/schema";
+import { LANE_HUES } from "../src/lib/lane-colors";
 import type { BorderProperties } from "../src/lib/map/topology";
+import { RANGE } from "../src/lib/time";
 import { toPath } from "./map-projection";
 
 /** The library's own types disagree on what a triangle is. */
@@ -153,12 +155,15 @@ async function main() {
       }
       if (l.member?.includes(p.Name) && year <= (l.memberUntil ?? Infinity)) return { country, state: null, role: "member" };
     }
-    return dependencyOf ? { country: dependencyOf, state: null, role: "dependency" } : none;
+    // Before 1600 what the dataset puts under a crown is its fiefs at home, not land overseas.
+    return dependencyOf ? { country: dependencyOf, state: null, role: year < 1600 ? "member" : "dependency" } : none;
   };
 
   await rm(out, { recursive: true, force: true });
   await mkdir(out, { recursive: true });
   const summary: string[] = [];
+  /** The tint a state got in an earlier snapshot: it keeps it while no neighbour has the same. */
+  const tints = new Map<string, number>();
 
   for (const year of overrides.years) {
     const now = (features as SourceFeature[]).filter(({ properties: p }) => p.Type === "POLITY" && !p.Name.startsWith("(") && p.FromYear <= year && year <= p.ToYear);
@@ -225,6 +230,32 @@ async function main() {
       const g = topo.objects[key];
       return { type: g.type, id: `${key.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`, arcs: g.arcs, properties };
     });
+    // A house and its realm, or two shogunates, can share an old snapshot: the larger is the country's.
+    const held = new Set<string>();
+    for (const { properties: p } of year < RANGE.from ? geometries : []) {
+      if (p.role !== "core") continue;
+      if (held.has(p.country!)) Object.assign(p, { country: null, state: null, role: undefined });
+      else held.add(p.country!);
+    }
+    // Before the chart begins, most land belongs to no lane and much of it to no state on record, so
+    // every state is tinted: a hue its neighbours do not have.
+    if (year < RANGE.from) {
+      const beside = neighbors(geometries as never);
+      const hues = Object.values(LANE_HUES);
+      const taken = geometries.map((g) => (g.properties.country ? LANE_HUES[g.properties.country] : undefined));
+      const apart = (a: number, b: number) => Math.min(Math.abs(a - b), 360 - Math.abs(a - b));
+      geometries.forEach((g, i) => {
+        if (taken[i] !== undefined) return;
+        const near = beside[i].map((j) => taken[j]).filter((h) => h !== undefined);
+        const room = (h: number) => Math.min(120, ...near.map((n) => apart(h, n)));
+        const before = tints.get(ranked[i]);
+        const used = (h: number) => taken.filter((x) => x === h).length;
+        const hue = before !== undefined && room(before) >= 20 ? before : hues.toSorted((a, b) => Math.min(room(b), 40) - Math.min(room(a), 40) || used(a) - used(b))[0];
+        taken[i] = hue;
+        tints.set(ranked[i], hue);
+        g.properties.hue = hue;
+      });
+    }
     const ids = geometries.map((g) => g.id);
     const twice = ids.filter((id, i) => ids.indexOf(id) !== i);
     if (twice.length) throw new Error(`${year}: feature id used twice: ${twice}`);

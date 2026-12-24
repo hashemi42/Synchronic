@@ -120,6 +120,8 @@ html[lang="fa"] body {
 .map-sea path { vector-effect: non-scaling-stroke; }
 .map-land { fill: var(--color-surface); stroke: var(--color-edge); stroke-width: 0.75; }
 .map-state { fill: var(--color-surface); stroke: #b5b5b5; stroke-width: 0.7; stroke-linejoin: round; }
+/* Before the chart begins every state is tinted, a pale hue of its own; bare land is land with no state on record. */
+.map-state[data-tint] { fill: oklch(0.91 0.045 var(--hue)); }
 .map-state[data-role="core"] { fill: oklch(0.8 0.09 var(--hue)); }
 .map-state[data-role="beside"] { fill: oklch(0.88 0.06 var(--hue)); }
 .map-state[data-role="member"] { fill: oklch(0.93 0.04 var(--hue)); }

@@ -1,6 +1,32 @@
 {
   "description": "How the border dataset (Cliopatria) is read: the years kept, its polities' names in both languages, which of them are states of our lanes, and corrections. Read by `pnpm data:borders`.",
   "years": [
+    -500,
+    -400,
+    -323,
+    -200,
+    -100,
+    1,
+    117,
+    200,
+    300,
+    400,
+    500,
+    565,
+    650,
+    750,
+    850,
+    950,
+    1000,
+    1100,
+    1200,
+    1279,
+    1350,
+    1400,
+    1500,
+    1600,
+    1700,
+    1750,
     1789,
     1800,
     1812,
@@ -95,6 +121,11 @@
   "links": {
     "iran": {
       "core": [
+        "Achaemenid Empire",
+        "Parthian Empire",
+        "Sasanian Empire",
+        "Safavid Dynasty",
+        "Afsharid Iran",
         "Qajar Dynasty",
         "Pahlavi Dynasty",
         "Islamic Republic of Iran"
@@ -105,6 +136,8 @@
     },
     "uk": {
       "core": [
+        "Kingdom of England",
+        "Norman England",
         "Kingdom of Great Britain",
         "United Kingdom"
       ],
@@ -115,6 +148,8 @@
     },
     "russia": {
       "core": [
+        "Grand Principality of Moscow",
+        "Tsardom of Russia",
         "Russian Empire",
         "Republics of the Soviet Union",
         "Union of Soviet Socialist Republics",
@@ -220,6 +255,12 @@
     },
     "china": {
       "core": [
+        "Han Dynasty",
+        "Tang Dynasty",
+        "Northern Song",
+        "Southern Song",
+        "Yuan Dynasty",
+        "Ming Dynasty",
         "Qing Dynasty",
         "Republic of China#Q13426199",
         "Kuomintang",
@@ -242,6 +283,12 @@
     },
     "japan": {
       "core": [
+        "Asuka Japan",
+        "Nara Japan",
+        "Heian Japan",
+        "Kamakura Shogunate",
+        "Ashikaga Shogunate",
+        "Warring States Japan",
         "Tokugawa Shogunate",
         "Empire of Japan",
         "Japan"
@@ -284,6 +331,7 @@
     },
     "austria": {
       "core": [
+        "House of Habsburg",
         "Habsburg Monarchy",
         "Austrian Empire",
         "Hungarian Nationalists",
@@ -294,6 +342,7 @@
     },
     "greece": {
       "core": [
+        "Greek City-States",
         "First Hellenic Republic",
         "Kingdom of Greece",
         "Second Hellenic Republic",
@@ -306,6 +355,40 @@
     }
   },
   "names": {
+    "Abbasid Caliphate": {
+      "en": "Abbasid Caliphate",
+      "fa": "خلافت عباسی",
+      "wikidata": "Q12536"
+    },
+    "Abbasid Caliphate/Buyid Dynasty": {
+      "en": "Abbasid Caliphate and Buyids",
+      "fa": "خلافت عباسی و آل بویه",
+      "wikidata": "Q12536",
+      "by": "curated"
+    },
+    "Achaean League": {
+      "en": "Achaean League",
+      "fa": "اتحادیهٔ آخایی",
+      "wikidata": "Q244796",
+      "by": "curated"
+    },
+    "Achaemenid Empire": {
+      "en": "Achaemenid Empire",
+      "fa": "شاهنشاهی هخامنشی",
+      "wikidata": "Q389688"
+    },
+    "Adal Sultanate": {
+      "en": "Adal Sultanate",
+      "fa": "سلطان‌نشین عدل",
+      "wikidata": "Q2365048",
+      "by": "curated"
+    },
+    "Aetolian League": {
+      "en": "Aetolian League",
+      "fa": "اتحادیهٔ اتولی",
+      "wikidata": "Q245273",
+      "by": "curated"
+    },
     "Afghanistan": {
       "en": "Afghanistan",
       "fa": "افغانستان",
@@ -317,10 +400,67 @@
       "wikidata": "Q42759",
       "by": "curated"
     },
+    "Afsharid Iran": {
+      "en": "Afsharid Iran",
+      "fa": "ایران افشاری",
+      "wikidata": "Q63149558",
+      "by": "curated"
+    },
+    "Aghlabid Dynasty": {
+      "en": "Aghlabid Dynasty",
+      "fa": "اغلبیان",
+      "wikidata": "Q207600",
+      "by": "curated"
+    },
+    "Ahi Republic": {
+      "en": "Ahi Republic",
+      "fa": "جمهوری اخیان",
+      "wikidata": "Q400290",
+      "by": "curated"
+    },
+    "Ahmadnagar Sultanate": {
+      "en": "Ahmadnagar Sultanate",
+      "fa": "نظام‌شاهیان احمدنگر",
+      "wikidata": "Q400998"
+    },
     "Albania": {
       "en": "Albania",
       "fa": "آلبانی",
       "wikidata": "Q222"
+    },
+    "Albanian Principalities": {
+      "en": "Albanian Principalities",
+      "fa": "شاهزاده‌نشین‌های آلبانی",
+      "wikidata": "Q2658979"
+    },
+    "Almohad Caliphate": {
+      "en": "Almohad Caliphate",
+      "fa": "موحدان",
+      "wikidata": "Q199688",
+      "by": "curated"
+    },
+    "Almoravid Dynasty": {
+      "en": "Almoravid Dynasty",
+      "fa": "مرابطان",
+      "wikidata": "Q75613"
+    },
+    "Alodia": {
+      "en": "Alodia",
+      "fa": "پادشاهی علوه",
+      "wikidata": "Q449639",
+      "by": "curated"
+    },
+    "Angevin Empire": {
+      "en": "Angevin Empire",
+      "fa": "امپراتوری آنژوی",
+      "wikidata": "Q538677",
+      "by": "curated"
+    },
+    "Anglo-Saxon England": {
+      "en": "Anglo-Saxon England",
+      "fa": "انگلستان آنگلوساکسون",
+      "wikidata": "Q784963",
+      "by": "curated"
     },
     "Anti-Kuomintang Coalition": {
       "en": "Anti-Kuomintang Coalition",
@@ -328,10 +468,33 @@
       "wikidata": "Q717809",
       "by": "curated"
     },
+    "Antigonid Macedonia": {
+      "en": "Antigonid Macedonia",
+      "fa": "مقدونیهٔ آنتیگونی",
+      "wikidata": "Q237325",
+      "by": "curated"
+    },
     "Antigua and Barbuda": {
       "en": "Antigua and Barbuda",
       "fa": "آنتیگوآ و باربودا",
       "wikidata": "Q781"
+    },
+    "Anurādhapura": {
+      "en": "Anurādhapura",
+      "fa": "آنورادهاپورا",
+      "wikidata": "Q5724",
+      "by": "curated"
+    },
+    "Aq Qoyunlu": {
+      "en": "Aq Qoyunlu",
+      "fa": "آق‌قویونلو",
+      "wikidata": "Q555994"
+    },
+    "Aquitaine": {
+      "en": "Aquitaine",
+      "fa": "آکیتن",
+      "wikidata": "Q1179",
+      "by": "curated"
     },
     "Arab Republic of Egypt": {
       "en": "Egypt",
@@ -350,6 +513,11 @@
       "wikidata": "Q414",
       "by": "curated"
     },
+    "Armenian Kingdom of Cilicia": {
+      "en": "Armenian Kingdom of Cilicia",
+      "fa": "پادشاهی ارمنی کیلیکیه",
+      "wikidata": "Q335088"
+    },
     "Aruba": {
       "en": "Aruba",
       "fa": "آروبا",
@@ -359,6 +527,34 @@
       "en": "Ashanti Empire",
       "fa": "امپراتوری آسانته",
       "wikidata": "Q722071"
+    },
+    "Ashikaga Shogunate": {
+      "en": "Ashikaga Shogunate",
+      "fa": "شوگون‌سالاری آشی‌کاگا",
+      "wikidata": "Q1154406"
+    },
+    "Astrakhan Khanate": {
+      "en": "Astrakhan Khanate",
+      "fa": "خانات آستراخان",
+      "wikidata": "Q210163"
+    },
+    "Asuka Japan": {
+      "en": "Asuka Japan",
+      "fa": "ژاپن آسوکا",
+      "wikidata": "Q210688",
+      "by": "curated"
+    },
+    "Athenian Coalition": {
+      "en": "Athenian Coalition",
+      "fa": "آتن و متحدان",
+      "wikidata": "Q844930",
+      "by": "curated"
+    },
+    "Atropatene": {
+      "en": "Atropatene",
+      "fa": "آتورپاتکان",
+      "wikidata": "Q260437",
+      "by": "curated"
     },
     "Austria-Hungary": {
       "en": "Austria-Hungary",
@@ -370,10 +566,61 @@
       "fa": "امپراتوری اتریش",
       "wikidata": "Q131964"
     },
+    "Ava Kingdom": {
+      "en": "Ava Kingdom",
+      "fa": "پادشاهی آوا",
+      "wikidata": "Q2500952",
+      "by": "curated"
+    },
+    "Avar Khaganate": {
+      "en": "Avar Khaganate",
+      "fa": "خاقانات آوار",
+      "wikidata": "Q28411",
+      "by": "curated"
+    },
+    "Ayutthaya Kingdom": {
+      "en": "Ayutthaya Kingdom",
+      "fa": "پادشاهی آیوتایا",
+      "wikidata": "Q841364"
+    },
+    "Ayyubid Sultanate": {
+      "en": "Ayyubid Sultanate",
+      "fa": "ایوبیان",
+      "wikidata": "Q180114"
+    },
+    "Aztec Triple Alliance": {
+      "en": "Aztec Triple Alliance",
+      "fa": "امپراتوری آزتک",
+      "wikidata": "Q2608489"
+    },
+    "Baekje": {
+      "en": "Baekje",
+      "fa": "بکجه",
+      "wikidata": "Q28428",
+      "by": "curated"
+    },
+    "Bagratid Armenia": {
+      "en": "Bagratid Armenia",
+      "fa": "ارمنستان باگراتونی",
+      "wikidata": "Q2622868",
+      "by": "curated"
+    },
+    "Bahmani Sultanate": {
+      "en": "Bahmani Sultanate",
+      "fa": "بهمنیان دکن",
+      "wikidata": "Q374521",
+      "by": "curated"
+    },
     "Bahrain": {
       "en": "Bahrain",
       "fa": "بحرین",
       "wikidata": "Q17061755",
+      "by": "curated"
+    },
+    "Balhae": {
+      "en": "Balhae",
+      "fa": "بالهه",
+      "wikidata": "Q28322",
       "by": "curated"
     },
     "Balinese Kingdom": {
@@ -388,6 +635,12 @@
       "wikidata": "Q762084",
       "by": "curated"
     },
+    "Banate of Bosnia": {
+      "en": "Banate of Bosnia",
+      "fa": "بان‌نشین بوسنی",
+      "wikidata": "Q3627069",
+      "by": "curated"
+    },
     "Bani Khalid Emirate": {
       "en": "Bani Khalid Emirate",
       "fa": "امارت بنیخالد",
@@ -398,10 +651,22 @@
       "fa": "باربادوس",
       "wikidata": "Q244"
     },
+    "Barghawata Conference": {
+      "en": "Barghawata",
+      "fa": "برغواطه",
+      "wikidata": "Q7903",
+      "by": "curated"
+    },
     "Batavian Republic": {
       "en": "Batavian Republic",
       "fa": "جمهوری باتاو",
       "wikidata": "Q188553"
+    },
+    "Bavarians": {
+      "en": "Bavarians",
+      "fa": "باواریایی‌ها",
+      "wikidata": "Q13048507",
+      "by": "curated"
     },
     "Belgian Congo": {
       "en": "Belgian Congo",
@@ -413,15 +678,81 @@
       "fa": "بلیز",
       "wikidata": "Q242"
     },
+    "Berar Sultanate": {
+      "en": "Berar Sultanate",
+      "fa": "عمادشاهیان",
+      "wikidata": "Q818666"
+    },
     "Bessarabia": {
       "en": "Bessarabia",
       "fa": "بسارابیا",
       "wikidata": "Q174994"
     },
+    "Beylik of Aydin": {
+      "en": "Beylik of Aydin",
+      "fa": "بیگ‌نشین آیدین",
+      "wikidata": "Q717112",
+      "by": "curated"
+    },
+    "Beylik of Dulkadir": {
+      "en": "Beylik of Dulkadir",
+      "fa": "ذوالقادریان",
+      "wikidata": "Q1264808"
+    },
+    "Beylik of Isfendiyar": {
+      "en": "Beylik of Isfendiyar",
+      "fa": "بیگ‌نشین اسفندیار",
+      "wikidata": "Q2096678",
+      "by": "curated"
+    },
+    "Beylik of Karaman": {
+      "en": "Beylik of Karaman",
+      "fa": "قرامانیان",
+      "wikidata": "Q1469100"
+    },
+    "Beylik of Menteshe": {
+      "en": "Beylik of Menteshe",
+      "fa": "بیگ‌نشین منتشه",
+      "wikidata": "Q1400572",
+      "by": "curated"
+    },
+    "Beylik of Saruhan": {
+      "en": "Beylik of Saruhan",
+      "fa": "بیگ‌نشین صاروخان",
+      "wikidata": "Q1968654",
+      "by": "curated"
+    },
+    "Beylik of Teke": {
+      "en": "Beylik of Teke",
+      "fa": "بیگ‌نشین تکه",
+      "wikidata": "Q373988",
+      "by": "curated"
+    },
     "Beylik of Tunis": {
       "en": "Beylik of Tunis",
       "fa": "بیگنشین تونس",
       "wikidata": "Q4899891"
+    },
+    "Bidar Sultanate": {
+      "en": "Bidar Sultanate",
+      "fa": "بریدشاهیان",
+      "wikidata": "Q669317"
+    },
+    "Bijapur Sultanate": {
+      "en": "Bijapur Sultanate",
+      "fa": "عادل‌شاهیان",
+      "wikidata": "Q83821"
+    },
+    "Blambangan Kingdom": {
+      "en": "Blambangan Kingdom",
+      "fa": "پادشاهی بلامبانگان",
+      "wikidata": "Q287996",
+      "by": "curated"
+    },
+    "Blue Horde": {
+      "en": "Blue Horde",
+      "fa": "اردوی آبی",
+      "wikidata": "Q644979"
     },
     "Bolivia": {
       "en": "Bolivia",
@@ -444,10 +775,21 @@
       "fa": "بازگشت بوربونها به سلطنت فرانسه",
       "wikidata": "Q207162"
     },
+    "Brandenburg-Prussia": {
+      "en": "Brandenburg-Prussia",
+      "fa": "براندنبورگ-پروس",
+      "wikidata": "Q157367"
+    },
     "Brazilian Republic": {
       "en": "Brazil",
       "fa": "برزیل",
       "wikidata": "Q155",
+      "by": "curated"
+    },
+    "Breton Kingdoms": {
+      "en": "Breton Kingdoms",
+      "fa": "پادشاهی‌های برتون",
+      "wikidata": "Q309197",
       "by": "curated"
     },
     "British Africa": {
@@ -502,6 +844,18 @@
       "fa": "راج بریتانیا",
       "wikidata": "Q129286"
     },
+    "Brythons": {
+      "en": "Brythons",
+      "fa": "بریتون‌ها",
+      "wikidata": "Q849967",
+      "by": "curated"
+    },
+    "Burgundian Kingdom": {
+      "en": "Burgundian Kingdom",
+      "fa": "پادشاهی بورگوندها",
+      "wikidata": "Q13590051",
+      "by": "curated"
+    },
     "Burkina Faso": {
       "en": "Burkina Faso",
       "fa": "بورکینافاسو",
@@ -512,6 +866,33 @@
       "fa": "برمه",
       "wikidata": "Q836",
       "by": "curated"
+    },
+    "Buyid Dynasty": {
+      "en": "Buyid Dynasty",
+      "fa": "آل بویه",
+      "wikidata": "Q273874"
+    },
+    "Byeonhan confederacy": {
+      "en": "Byeonhan confederacy",
+      "fa": "اتحادیهٔ بیون‌هان",
+      "wikidata": "Q1378584",
+      "by": "curated"
+    },
+    "Byzantine Empire": {
+      "en": "Byzantine Empire",
+      "fa": "امپراتوری بیزانس",
+      "wikidata": "Q12544"
+    },
+    "Cai": {
+      "en": "State of Cai",
+      "fa": "دولت تسای",
+      "wikidata": "Q1025803",
+      "by": "curated"
+    },
+    "Caliphate of Córdoba": {
+      "en": "Caliphate of Córdoba",
+      "fa": "خلافت قرطبه",
+      "wikidata": "Q171740"
     },
     "Cambodia": {
       "en": "Cambodia",
@@ -524,10 +905,44 @@
       "fa": "کانادا",
       "wikidata": "Q16"
     },
+    "Cao": {
+      "en": "State of Cao",
+      "fa": "دولت تسائو",
+      "wikidata": "Q284964",
+      "by": "curated"
+    },
+    "Capetian House of Anjou": {
+      "en": "Capetian House of Anjou",
+      "fa": "دودمان کاپتی آنژو",
+      "wikidata": "Q939200"
+    },
     "Carnatic Sultanate": {
       "en": "Carnatic Sultanate",
       "fa": "کارناتیک",
       "wikidata": "Q3277580",
+      "by": "curated"
+    },
+    "Carthage": {
+      "en": "Carthage",
+      "fa": "کارتاژ",
+      "wikidata": "Q2429397",
+      "by": "curated"
+    },
+    "Catalan Company": {
+      "en": "Catalan Company",
+      "fa": "کمپانی کاتالان",
+      "wikidata": "Q1501196",
+      "by": "curated"
+    },
+    "Caucasian Albania": {
+      "en": "Caucasian Albania",
+      "fa": "آلبانیای قفقاز",
+      "wikidata": "Q177076"
+    },
+    "Caucasian Iberia": {
+      "en": "Caucasian Iberia",
+      "fa": "ایبریای قفقاز",
+      "wikidata": "Q19083",
       "by": "curated"
     },
     "Caucasian Imamate": {
@@ -547,10 +962,80 @@
       "wikidata": "Q5062192",
       "by": "curated"
     },
+    "Ceylon kingdoms": {
+      "en": "Ceylon kingdoms",
+      "fa": "پادشاهی‌های سیلان",
+      "wikidata": "Q6806847",
+      "by": "curated"
+    },
+    "Chagatai Khanate": {
+      "en": "Chagatai Khanate",
+      "fa": "خانات چغتای",
+      "wikidata": "Q487829"
+    },
+    "Chalukya Dynasty": {
+      "en": "Chalukya Dynasty",
+      "fa": "دودمان چالوکیا",
+      "wikidata": "Q1395011",
+      "by": "curated"
+    },
+    "Chandela Kingdom": {
+      "en": "Chandela Kingdom",
+      "fa": "پادشاهی چندیله",
+      "wikidata": "Q2039087",
+      "by": "curated"
+    },
+    "Chandra Dynasty": {
+      "en": "Chandra Dynasty",
+      "fa": "دودمان چاندرا",
+      "wikidata": "Q5032034",
+      "by": "curated"
+    },
+    "Chauhan Dynasty": {
+      "en": "Chauhan Dynasty",
+      "fa": "دودمان چوهان",
+      "wikidata": "Q1068371",
+      "by": "curated"
+    },
+    "Chaulukya Dynasty": {
+      "en": "Chaulukya Dynasty",
+      "fa": "دودمان چاولوکیا",
+      "wikidata": "Q18211496",
+      "by": "curated"
+    },
     "Chechen Republic": {
       "en": "Chechen Republic",
       "fa": "چچن",
       "wikidata": "Q5187"
+    },
+    "Chen": {
+      "en": "State of Chen",
+      "fa": "دولت چن",
+      "wikidata": "Q1069690",
+      "by": "curated"
+    },
+    "Chen Dynasty": {
+      "en": "Chen Dynasty",
+      "fa": "دودمان چن",
+      "wikidata": "Q62454"
+    },
+    "Chenla": {
+      "en": "Chenla",
+      "fa": "چنلا",
+      "wikidata": "Q1057118",
+      "by": "curated"
+    },
+    "Chimor": {
+      "en": "Chimor",
+      "fa": "چیمور",
+      "wikidata": "Q581741",
+      "by": "curated"
+    },
+    "Chimu Empire": {
+      "en": "Chimu Empire",
+      "fa": "امپراتوری چیمو",
+      "wikidata": "Q581741",
+      "by": "curated"
     },
     "Chinese Communists": {
       "en": "Chinese Communist areas",
@@ -558,10 +1043,49 @@
       "wikidata": "Q17427",
       "by": "curated"
     },
+    "Chobanids": {
+      "en": "Chobanids",
+      "fa": "چوپانیان",
+      "wikidata": "Q1089675"
+    },
+    "Chola Empire": {
+      "en": "Chola Empire",
+      "fa": "امپراتوری چولا",
+      "wikidata": "Q6806806",
+      "by": "curated"
+    },
+    "Chu": {
+      "en": "State of Chu",
+      "fa": "دولت چو",
+      "wikidata": "Q504759",
+      "by": "curated"
+    },
+    "Chámpa": {
+      "en": "Chámpa",
+      "fa": "چامپا",
+      "wikidata": "Q216786"
+    },
+    "Chüzan": {
+      "en": "Chūzan",
+      "fa": "چوزان",
+      "wikidata": "Q55521",
+      "by": "curated"
+    },
+    "Cimmerian Bosporus": {
+      "en": "Cimmerian Bosporus",
+      "fa": "پادشاهی بسفور",
+      "wikidata": "Q321371"
+    },
     "Cispadane Republic": {
       "en": "Cispadane Republic",
       "fa": "جمهوری سیسپادان",
       "wikidata": "Q463289",
+      "by": "curated"
+    },
+    "Classic Veracruz Culture": {
+      "en": "Classic Veracruz Culture",
+      "fa": "فرهنگ کلاسیک وراکروز",
+      "wikidata": "Q2379418",
       "by": "curated"
     },
     "Colony of Natal": {
@@ -585,6 +1109,12 @@
       "en": "The Bahamas",
       "fa": "باهاما",
       "wikidata": "Q778",
+      "by": "curated"
+    },
+    "Commune of the Zealots": {
+      "en": "Commune of the Zealots",
+      "fa": "کمون زیلوت‌ها",
+      "wikidata": "Q2631829",
       "by": "curated"
     },
     "Communist Cuba": {
@@ -621,15 +1151,255 @@
       "fa": "کنفدراسیون راین",
       "wikidata": "Q154741"
     },
+    "County of Ampuria": {
+      "en": "County of Ampuria",
+      "fa": "کنت‌نشین آمپوریاس",
+      "wikidata": "Q1541699",
+      "by": "curated"
+    },
+    "County of Anjou": {
+      "en": "County of Anjou",
+      "fa": "کنت‌نشین آنژو",
+      "wikidata": "Q2991084",
+      "by": "curated"
+    },
+    "County of Aragon": {
+      "en": "County of Aragon",
+      "fa": "کنت‌نشین آراگون",
+      "wikidata": "Q1235737",
+      "by": "curated"
+    },
+    "County of Armagnac": {
+      "en": "County of Armagnac",
+      "fa": "کنت‌نشین آرمانیاک",
+      "wikidata": "Q1411349",
+      "by": "curated"
+    },
+    "County of Artois": {
+      "en": "County of Artois",
+      "fa": "کنت‌نشین آرتوا",
+      "wikidata": "Q778266",
+      "by": "curated"
+    },
+    "County of Auvergne": {
+      "en": "County of Auvergne",
+      "fa": "کنت‌نشین اوورنی",
+      "wikidata": "Q3136880",
+      "by": "curated"
+    },
+    "County of Barcelona": {
+      "en": "County of Barcelona",
+      "fa": "کنت‌نشین بارسلون",
+      "wikidata": "Q1233672",
+      "by": "curated"
+    },
+    "County of Berga": {
+      "en": "County of Berga",
+      "fa": "کنت‌نشین برگا",
+      "wikidata": "Q15487",
+      "by": "curated"
+    },
+    "County of Besalú": {
+      "en": "County of Besalú",
+      "fa": "کنت‌نشین بسالو",
+      "wikidata": "Q1541642",
+      "by": "curated"
+    },
+    "County of Blôis": {
+      "en": "County of Blois",
+      "fa": "کنت‌نشین بلوا",
+      "wikidata": "Q19336869",
+      "by": "curated"
+    },
+    "County of Boulogne": {
+      "en": "County of Boulogne",
+      "fa": "کنت‌نشین بولونی",
+      "wikidata": "Q1431527",
+      "by": "curated"
+    },
+    "County of Brabant": {
+      "en": "County of Brabant",
+      "fa": "دوک‌نشین برابانت",
+      "wikidata": "Q159856",
+      "by": "curated"
+    },
+    "County of Béarn": {
+      "en": "County of Béarn",
+      "fa": "کنت‌نشین بئارن",
+      "wikidata": "Q213763",
+      "by": "curated"
+    },
+    "County of Champagne": {
+      "en": "County of Champagne",
+      "fa": "کنت‌نشین شامپانی",
+      "wikidata": "Q546266",
+      "by": "curated"
+    },
+    "County of Edessa": {
+      "en": "County of Edessa",
+      "fa": "کنت‌نشین ادسا",
+      "wikidata": "Q232806"
+    },
+    "County of Flanders": {
+      "en": "County of Flanders",
+      "fa": "کنت‌نشین فلاندرز",
+      "wikidata": "Q157070"
+    },
+    "County of Foix": {
+      "en": "County of Foix",
+      "fa": "کنت‌نشین فوا",
+      "wikidata": "Q1481436",
+      "by": "curated"
+    },
+    "County of Holland": {
+      "en": "County of Holland",
+      "fa": "کنت‌نشین هلند",
+      "wikidata": "Q762943"
+    },
+    "County of Maine": {
+      "en": "County of Maine",
+      "fa": "کنت‌نشین مِن",
+      "wikidata": "Q732738",
+      "by": "curated"
+    },
+    "County of Nevers": {
+      "en": "County of Nevers",
+      "fa": "کنت‌نشین نور",
+      "wikidata": "Q2070440",
+      "by": "curated"
+    },
+    "County of Osona": {
+      "en": "County of Osona",
+      "fa": "کنت‌نشین اوسونا",
+      "wikidata": "Q1541779",
+      "by": "curated"
+    },
+    "County of Pallars": {
+      "en": "County of Pallars",
+      "fa": "کنت‌نشین پالارس",
+      "wikidata": "Q1541787",
+      "by": "curated"
+    },
+    "County of Pallars Jussà": {
+      "en": "County of Pallars Jussà",
+      "fa": "کنت‌نشین پالارس ژوسا",
+      "wikidata": "Q12723",
+      "by": "curated"
+    },
+    "County of Pallars Sobirà": {
+      "en": "County of Pallars Sobirà",
+      "fa": "کنت‌نشین پالارس سوبیرا",
+      "wikidata": "Q12719",
+      "by": "curated"
+    },
+    "County of Périgord": {
+      "en": "County of Périgord",
+      "fa": "کنت‌نشین پریگور",
+      "wikidata": "Q1947408",
+      "by": "curated"
+    },
+    "County of Ribagorza": {
+      "en": "County of Ribagorza",
+      "fa": "کنت‌نشین ریباگورسا",
+      "wikidata": "Q1297894",
+      "by": "curated"
+    },
+    "County of Rosellón": {
+      "en": "County of Rosellón",
+      "fa": "کنت‌نشین روسیون",
+      "wikidata": "Q13522657",
+      "by": "curated"
+    },
+    "County of Rouergue": {
+      "en": "County of Rouergue",
+      "fa": "کنت‌نشین روئرگ",
+      "wikidata": "Q590016",
+      "by": "curated"
+    },
+    "County of Savoy": {
+      "en": "County of Savoy",
+      "fa": "کنت‌نشین ساووا",
+      "wikidata": "Q1232887",
+      "by": "curated"
+    },
+    "County of Toulouse": {
+      "en": "County of Toulouse",
+      "fa": "کنت‌نشین تولوز",
+      "wikidata": "Q1334322"
+    },
+    "County of Touraine": {
+      "en": "County of Touraine",
+      "fa": "کنت‌نشین تورن",
+      "wikidata": "Q605051",
+      "by": "curated"
+    },
+    "County of Tripoli": {
+      "en": "County of Tripoli",
+      "fa": "کنت‌نشین طرابلس",
+      "wikidata": "Q272033"
+    },
+    "County of Urgell": {
+      "en": "County of Urgell",
+      "fa": "کنت‌نشین اورخل",
+      "wikidata": "Q1514510",
+      "by": "curated"
+    },
+    "County of Vermandois": {
+      "en": "County of Vermandois",
+      "fa": "کنت‌نشین ورماندوا",
+      "wikidata": "Q26385",
+      "by": "curated"
+    },
+    "County of Vexin": {
+      "en": "County of Vexin",
+      "fa": "کنت‌نشین وکسن",
+      "wikidata": "Q1476089",
+      "by": "curated"
+    },
     "Cretan State": {
       "en": "Cretan State",
       "fa": "دولت کرت",
       "wikidata": "Q72785"
     },
+    "Crimean Khanate": {
+      "en": "Crimean Khanate",
+      "fa": "خانات کریمه",
+      "wikidata": "Q160440"
+    },
+    "Crown of Aragon": {
+      "en": "Crown of Aragon",
+      "fa": "تاج آراگون",
+      "wikidata": "Q204920",
+      "by": "curated"
+    },
+    "Crown of Castile": {
+      "en": "Crown of Castile",
+      "fa": "تاج کاستیل",
+      "wikidata": "Q217196",
+      "by": "curated"
+    },
     "Curaçao": {
       "en": "Curaçao",
       "fa": "کوراسائو",
       "wikidata": "Q25279"
+    },
+    "Cuzco": {
+      "en": "Cuzco",
+      "fa": "کوسکو",
+      "wikidata": "Q2314963",
+      "by": "curated"
+    },
+    "Cyprus Condominium": {
+      "en": "Cyprus Condominium",
+      "fa": "قبرس (حاکمیت مشترک)",
+      "wikidata": "Q229",
+      "by": "curated"
+    },
+    "Cyrenaica": {
+      "en": "Cyrenaica",
+      "fa": "برقه",
+      "wikidata": "Q165198",
+      "by": "curated"
     },
     "Czech Republic": {
       "en": "Czech Republic",
@@ -642,11 +1412,16 @@
       "fa": "چکسلواکی",
       "wikidata": "Q33946"
     },
-    "Đại Việt": {
-      "en": "Đại Việt",
-      "fa": "دای ویت",
-      "wikidata": "Q430309",
+    "Dabuyid Dynasty": {
+      "en": "Dabuyid Dynasty",
+      "fa": "گاوبارگان",
+      "wikidata": "Q2816439",
       "by": "curated"
+    },
+    "Danelaw": {
+      "en": "Danelaw",
+      "fa": "دانلا",
+      "wikidata": "Q339271"
     },
     "Danish Gold Coast": {
       "en": "Danish Gold Coast",
@@ -660,22 +1435,44 @@
       "wikidata": "Q912382",
       "by": "curated"
     },
+    "Danishmendids": {
+      "en": "Danishmendids",
+      "fa": "دانشمندیان",
+      "wikidata": "Q846670"
+    },
+    "Dauphiné": {
+      "en": "Dauphiné",
+      "fa": "دوفینه",
+      "wikidata": "Q19955992",
+      "by": "curated"
+    },
+    "Dayuan": {
+      "en": "Dayuan",
+      "fa": "دایوان",
+      "wikidata": "Q1179260"
+    },
+    "Demak Sultanate": {
+      "en": "Demak Sultanate",
+      "fa": "سلطان‌نشین دماک",
+      "wikidata": "Q49322",
+      "by": "curated"
+    },
     "Democratic People's Republic of Korea": {
       "en": "North Korea",
       "fa": "کرهٔ شمالی",
       "wikidata": "Q423",
       "by": "curated"
     },
-    "Democratic Republic of the Congo": {
-      "en": "Democratic Republic of the Congo",
-      "fa": "جمهوری دموکراتیک کنگو",
-      "wikidata": "Q974"
-    },
     "Democratic Republic of Vietnam": {
       "en": "North Vietnam",
       "fa": "ویتنام شمالی",
       "wikidata": "Q172640",
       "by": "curated"
+    },
+    "Democratic Republic of the Congo": {
+      "en": "Democratic Republic of the Congo",
+      "fa": "جمهوری دموکراتیک کنگو",
+      "wikidata": "Q974"
     },
     "Denmark": {
       "en": "Denmark",
@@ -687,35 +1484,157 @@
       "fa": "دانمارک-نروژ",
       "wikidata": "Q62651"
     },
+    "Despotate of Arta": {
+      "en": "Despotate of Arta",
+      "fa": "دسپوت‌نشین آرتا",
+      "wikidata": "Q2331954",
+      "by": "curated"
+    },
+    "Despotate of Epirus": {
+      "en": "Despotate of Epirus",
+      "fa": "دسپوت‌نشین اپیروس",
+      "wikidata": "Q187684",
+      "by": "curated"
+    },
+    "Despotate of Vidin": {
+      "en": "Despotate of Vidin",
+      "fa": "دسپوت‌نشین ویدین",
+      "wikidata": "Q927154",
+      "by": "curated"
+    },
     "Dominican Republic": {
       "en": "Dominican Republic",
       "fa": "جمهوری دومینیکن",
       "wikidata": "Q786"
+    },
+    "Don Cossacks": {
+      "en": "Don Cossacks",
+      "fa": "کازاک‌های دن",
+      "wikidata": "Q1057292"
+    },
+    "Dong-okjeo": {
+      "en": "Dong-okjeo",
+      "fa": "اوکجوی شرقی",
+      "wikidata": "Q713393",
+      "by": "curated"
+    },
+    "Dongye": {
+      "en": "Dongye",
+      "fa": "دونگ‌یه",
+      "wikidata": "Q713397",
+      "by": "curated"
+    },
+    "Duchies of Poland": {
+      "en": "Duchies of Poland",
+      "fa": "دوک‌نشین‌های لهستان",
+      "wikidata": "Q2984183",
+      "by": "curated"
     },
     "Duchy of Anhalt": {
       "en": "Duchy of Anhalt",
       "fa": "دوکنشین آنهالت",
       "wikidata": "Q16550783"
     },
+    "Duchy of Aquitaine": {
+      "en": "Duchy of Aquitaine",
+      "fa": "دوک‌نشین آکیتن",
+      "wikidata": "Q7703611"
+    },
+    "Duchy of Athens": {
+      "en": "Duchy of Athens",
+      "fa": "دوک‌نشین آتن",
+      "wikidata": "Q334714"
+    },
     "Duchy of Bavaria": {
       "en": "Duchy of Bavaria",
       "fa": "دوکنشین بایرن",
       "wikidata": "Q47261"
+    },
+    "Duchy of Benevento": {
+      "en": "Duchy of Benevento",
+      "fa": "دوک‌نشین بنونتو",
+      "wikidata": "Q267816"
+    },
+    "Duchy of Bohemia": {
+      "en": "Duchy of Bohemia",
+      "fa": "دوک‌نشین بوهمیا",
+      "wikidata": "Q2162698",
+      "by": "curated"
+    },
+    "Duchy of Brittany": {
+      "en": "Duchy of Brittany",
+      "fa": "دوک‌نشین برتانی",
+      "wikidata": "Q71747",
+      "by": "curated"
     },
     "Duchy of Brunswick": {
       "en": "Duchy of Brunswick",
       "fa": "دوکنشین براونشوایگ",
       "wikidata": "Q326029"
     },
+    "Duchy of Burgundy": {
+      "en": "Duchy of Burgundy",
+      "fa": "دوک‌نشین بورگونی",
+      "wikidata": "Q4712",
+      "by": "curated"
+    },
     "Duchy of Courland": {
       "en": "Duchy of Courland",
       "fa": "دوکنشین کورلند و سمیگالیا",
       "wikidata": "Q156038"
     },
+    "Duchy of Croatia": {
+      "en": "Duchy of Croatia",
+      "fa": "دوک‌نشین کرواسی",
+      "wikidata": "Q2576305"
+    },
+    "Duchy of Gascony": {
+      "en": "Duchy of Gascony",
+      "fa": "دوک‌نشین گاسکونی",
+      "wikidata": "Q2295939"
+    },
+    "Duchy of Greater Poland": {
+      "en": "Duchy of Greater Poland",
+      "fa": "دوک‌نشین لهستان بزرگ",
+      "wikidata": "Q1515009"
+    },
+    "Duchy of Głogów": {
+      "en": "Duchy of Głogów",
+      "fa": "دوک‌نشین گلوگاو",
+      "wikidata": "Q684501"
+    },
     "Duchy of Holstein": {
       "en": "Duchy of Holstein",
       "fa": "دوکنشین هولشتاین",
       "wikidata": "Q704288"
+    },
+    "Duchy of Jawor": {
+      "en": "Duchy of Jawor",
+      "fa": "دوک‌نشین یاور",
+      "wikidata": "Q561204",
+      "by": "curated"
+    },
+    "Duchy of Kuyavia": {
+      "en": "Duchy of Kuyavia",
+      "fa": "دوک‌نشین کویاویا",
+      "wikidata": "Q11750543",
+      "by": "curated"
+    },
+    "Duchy of Legnica": {
+      "en": "Duchy of Legnica",
+      "fa": "دوک‌نشین لیگنیتس",
+      "wikidata": "Q570740"
+    },
+    "Duchy of Lorraine": {
+      "en": "Duchy of Lorraine",
+      "fa": "دوک‌نشین لورن",
+      "wikidata": "Q155019"
+    },
+    "Duchy of Masovia": {
+      "en": "Duchy of Masovia",
+      "fa": "دوک‌نشین مازوویا",
+      "wikidata": "Q2361927",
+      "by": "curated"
     },
     "Duchy of Mecklenburg": {
       "en": "Duchy of Mecklenburg",
@@ -723,20 +1642,41 @@
       "wikidata": "Q2751106",
       "by": "curated"
     },
+    "Duchy of Milan": {
+      "en": "Duchy of Milan",
+      "fa": "دوک‌نشین میلان",
+      "wikidata": "Q153529"
+    },
     "Duchy of Modena and Reggio": {
       "en": "Duchy of Modena and Reggio",
       "fa": "دوکنشین مودنا و رجیو",
       "wikidata": "Q252580"
+    },
+    "Duchy of Naples": {
+      "en": "Duchy of Naples",
+      "fa": "دوک‌نشین ناپل",
+      "wikidata": "Q1051600"
     },
     "Duchy of Nassau": {
       "en": "Duchy of Nassau",
       "fa": "دوکنشین ناسائو",
       "wikidata": "Q836680"
     },
+    "Duchy of Normandy": {
+      "en": "Duchy of Normandy",
+      "fa": "دوک‌نشین نورماندی",
+      "wikidata": "Q842091"
+    },
     "Duchy of Oldenburg": {
       "en": "Duchy of Oldenburg",
       "fa": "دوکنشین اولدنبورگ",
       "wikidata": "Q697084"
+    },
+    "Duchy of Opole": {
+      "en": "Duchy of Opole",
+      "fa": "دوک‌نشین اوپوله",
+      "wikidata": "Q661980",
+      "by": "curated"
     },
     "Duchy of Parma and Piacenza": {
       "en": "Duchy of Parma and Piacenza",
@@ -744,10 +1684,56 @@
       "wikidata": "Q165040",
       "by": "curated"
     },
+    "Duchy of Prussia": {
+      "en": "Duchy of Prussia",
+      "fa": "دوک‌نشین پروس",
+      "wikidata": "Q153091"
+    },
+    "Duchy of Sandomierz": {
+      "en": "Duchy of Sandomierz",
+      "fa": "دوک‌نشین ساندومیش",
+      "wikidata": "Q16933165",
+      "by": "curated"
+    },
+    "Duchy of Savoy": {
+      "en": "Duchy of Savoy",
+      "fa": "دوک‌نشین ساووا",
+      "wikidata": "Q426025",
+      "by": "curated"
+    },
+    "Duchy of Silesia": {
+      "en": "Duchy of Silesia",
+      "fa": "دوک‌نشین سیلزی",
+      "wikidata": "Q568638",
+      "by": "curated"
+    },
+    "Duchy of Styria": {
+      "en": "Duchy of Styria",
+      "fa": "دوک‌نشین اشتایرمارک",
+      "wikidata": "Q580447",
+      "by": "curated"
+    },
+    "Duchy of Thuringia": {
+      "en": "Duchy of Thuringia",
+      "fa": "دوک‌نشین تورینگن",
+      "wikidata": "Q5311389",
+      "by": "curated"
+    },
     "Duchy of Warsaw": {
       "en": "Duchy of Warsaw",
       "fa": "دوکنشین ورشو",
       "wikidata": "Q152115"
+    },
+    "Duchy of Wrocław": {
+      "en": "Duchy of Wrocław",
+      "fa": "دوک‌نشین وروتسواف",
+      "wikidata": "Q325725",
+      "by": "curated"
+    },
+    "Duchy of the Archipelago": {
+      "en": "Duchy of the Archipelago",
+      "fa": "دوک‌نشین مجمع‌الجزایر",
+      "wikidata": "Q777981"
     },
     "Durrani Dynasty": {
       "en": "Durrani Dynasty",
@@ -792,10 +1778,62 @@
       "fa": "جمهوری هلند",
       "wikidata": "Q170072"
     },
+    "Dzungar Khanate": {
+      "en": "Dzungar Khanate",
+      "fa": "خانات جونغار",
+      "wikidata": "Q1923401"
+    },
+    "Dál Riata": {
+      "en": "Dál Riata",
+      "fa": "دال ریادا",
+      "wikidata": "Q111471"
+    },
+    "Earldom of Desmond": {
+      "en": "Earldom of Desmond",
+      "fa": "ارل‌نشین دزموند",
+      "wikidata": "Q2991012",
+      "by": "curated"
+    },
+    "Early Balinese Kingdoms": {
+      "en": "Early Balinese Kingdoms",
+      "fa": "پادشاهی‌های نخستین بالی",
+      "wikidata": "Q12491027",
+      "by": "curated"
+    },
+    "Early Cheras": {
+      "en": "Early Cheras",
+      "fa": "چرای نخستین",
+      "wikidata": "Q877155",
+      "by": "curated"
+    },
+    "Early Cholas": {
+      "en": "Early Cholas",
+      "fa": "چولای نخستین",
+      "wikidata": "Q3532146",
+      "by": "curated"
+    },
+    "Early Lý Dynasty": {
+      "en": "Early Lý Dynasty",
+      "fa": "دودمان لی نخستین",
+      "wikidata": "Q2441129",
+      "by": "curated"
+    },
+    "Early Pandyas": {
+      "en": "Early Pandyas",
+      "fa": "پاندیای نخستین",
+      "wikidata": "Q3532152",
+      "by": "curated"
+    },
     "East Africa Protectorate": {
       "en": "East Africa Protectorate",
       "fa": "تحت‌الحمایهٔ آفریقای شرقی",
       "wikidata": "Q876185",
+      "by": "curated"
+    },
+    "East Franks": {
+      "en": "East Franks",
+      "fa": "فرانک شرقی",
+      "wikidata": "Q153080",
       "by": "curated"
     },
     "East Timor": {
@@ -809,10 +1847,46 @@
       "wikidata": "Q10988528",
       "by": "curated"
     },
-    "Éire": {
-      "en": "Ireland",
-      "fa": "ایرلند",
-      "wikidata": "Q5306909",
+    "Eastern Ganga Kingdom": {
+      "en": "Eastern Ganga Kingdom",
+      "fa": "پادشاهی گنگای شرقی",
+      "wikidata": "Q250515",
+      "by": "curated"
+    },
+    "Eastern Kara-Khanids": {
+      "en": "Eastern Kara-Khanids",
+      "fa": "قراخانیان شرقی",
+      "wikidata": "Q494354",
+      "by": "curated"
+    },
+    "Eastern Kushans": {
+      "en": "Eastern Kushans",
+      "fa": "کوشانیان شرقی",
+      "wikidata": "Q25979",
+      "by": "curated"
+    },
+    "Eastern Moghulistan": {
+      "en": "Eastern Moghulistan",
+      "fa": "مغولستان شرقی (تورفان)",
+      "wikidata": "Q15953263",
+      "by": "curated"
+    },
+    "Eastern Roman Empire": {
+      "en": "Eastern Roman Empire",
+      "fa": "امپراتوری روم شرقی",
+      "wikidata": "Q12544",
+      "by": "curated"
+    },
+    "Eastern Zhou": {
+      "en": "Eastern Zhou",
+      "fa": "ژوی شرقی",
+      "wikidata": "Q307066",
+      "by": "curated"
+    },
+    "Electorate of Brandenburg": {
+      "en": "Electorate of Brandenburg",
+      "fa": "امیرنشین گزینندهٔ براندنبورگ",
+      "wikidata": "Q148499",
       "by": "curated"
     },
     "Electorate of Hanover": {
@@ -830,6 +1904,12 @@
       "fa": "انتخابگرنشین ساکسونی",
       "wikidata": "Q156199"
     },
+    "Electorate of Trier": {
+      "en": "Electorate of Trier",
+      "fa": "امیرنشین گزینندهٔ تریر",
+      "wikidata": "Q1794352",
+      "by": "curated"
+    },
     "Emirate of Afghanistan": {
       "en": "Emirate of Afghanistan",
       "fa": "امارت افغانستان",
@@ -846,11 +1926,26 @@
       "fa": "امارت بخارا",
       "wikidata": "Q746558"
     },
+    "Emirate of Crete": {
+      "en": "Emirate of Crete",
+      "fa": "امارت کرت",
+      "wikidata": "Q603771"
+    },
+    "Emirate of Córdoba": {
+      "en": "Emirate of Córdoba",
+      "fa": "امارت قرطبه",
+      "wikidata": "Q1337854"
+    },
     "Emirate of Diriyah": {
       "en": "Emirate of Diriyah",
       "fa": "امارت درعیه",
       "wikidata": "Q146871",
       "by": "curated"
+    },
+    "Emirate of Granada": {
+      "en": "Emirate of Granada",
+      "fa": "امارت غرناطه",
+      "wikidata": "Q238445"
     },
     "Emirate of Jabal Shammar": {
       "en": "Emirate of Jabal Shammar",
@@ -868,6 +1963,18 @@
       "fa": "امیرنشین نجد",
       "wikidata": "Q146862"
     },
+    "Emirate of Nekor": {
+      "en": "Emirate of Nekor",
+      "fa": "امارت نکور",
+      "wikidata": "Q1709337",
+      "by": "curated"
+    },
+    "Emirate of Sicily": {
+      "en": "Emirate of Sicily",
+      "fa": "امارت سیسیل",
+      "wikidata": "Q118780154",
+      "by": "curated"
+    },
     "Empire of Brazil": {
       "en": "Empire of Brazil",
       "fa": "امپراتوری برزیل",
@@ -877,6 +1984,23 @@
       "en": "Empire of Japan",
       "fa": "امپراتوری ژاپن",
       "wikidata": "Q188712"
+    },
+    "Empire of Kanem": {
+      "en": "Empire of Kanem",
+      "fa": "امپراتوری کانم",
+      "wikidata": "Q1139762",
+      "by": "curated"
+    },
+    "Empire of Trebizond": {
+      "en": "Empire of Trebizond",
+      "fa": "امپراتوری ترابوزان",
+      "wikidata": "Q178913"
+    },
+    "English Colonial Empire": {
+      "en": "English Colonial Empire",
+      "fa": "مستعمرات انگلستان",
+      "wikidata": "Q617219",
+      "by": "curated"
     },
     "Equatorial Guinea": {
       "en": "Equatorial Guinea",
@@ -908,6 +2032,18 @@
       "en": "Ethiopian Empire",
       "fa": "امپراتوری اتیوپی",
       "wikidata": "Q207521"
+    },
+    "Etruscans": {
+      "en": "Etruscans",
+      "fa": "اتروسک‌ها",
+      "wikidata": "Q17161",
+      "by": "curated"
+    },
+    "Fatimid Caliphate": {
+      "en": "Fatimid Caliphate",
+      "fa": "خلافت فاطمی",
+      "wikidata": "Q160307",
+      "by": "curated"
     },
     "Federal League": {
       "en": "Federal League",
@@ -954,16 +2090,28 @@
       "fa": "فدراسیون مالایا",
       "wikidata": "Q1479726"
     },
-    "First French colonial empire": {
-      "en": "French colonies",
-      "fa": "مستعمرات فرانسه",
-      "wikidata": "Q179023",
+    "Fihrids": {
+      "en": "Fihrids",
+      "fa": "فهریان",
+      "wikidata": "Q5448100",
+      "by": "curated"
+    },
+    "First Bulgarian Empire": {
+      "en": "First Bulgarian Empire",
+      "fa": "امپراتوری نخست بلغارستان",
+      "wikidata": "Q203817",
       "by": "curated"
     },
     "First French Empire": {
       "en": "First French Empire",
       "fa": "امپراتوری اول فرانسه",
       "wikidata": "Q71084"
+    },
+    "First French colonial empire": {
+      "en": "French colonies",
+      "fa": "مستعمرات فرانسه",
+      "wikidata": "Q179023",
+      "by": "curated"
     },
     "First Hellenic Republic": {
       "en": "First Hellenic Republic",
@@ -1012,6 +2160,12 @@
       "en": "Free City of Lübeck",
       "fa": "شهر آزاد لوبک",
       "wikidata": "Q950240",
+      "by": "curated"
+    },
+    "Free County of Burgundy": {
+      "en": "Free County of Burgundy",
+      "fa": "کنت‌نشین آزاد بورگونی",
+      "wikidata": "Q642314",
       "by": "curated"
     },
     "Free French": {
@@ -1089,6 +2243,12 @@
       "fa": "جمهوری سوم فرانسه",
       "wikidata": "Q70802"
     },
+    "Funan": {
+      "en": "Funan",
+      "fa": "فونان",
+      "wikidata": "Q867782",
+      "by": "curated"
+    },
     "Funj Sultanate": {
       "en": "Funj Sultanate",
       "fa": "پادشاهی فنج",
@@ -1098,6 +2258,29 @@
       "en": "Gabon",
       "fa": "گابن",
       "wikidata": "Q1000"
+    },
+    "Gahadavala Dynasty": {
+      "en": "Gahadavala Dynasty",
+      "fa": "دودمان گاهاداوالا",
+      "wikidata": "Q1147823",
+      "by": "curated"
+    },
+    "Galatia": {
+      "en": "Galatia",
+      "fa": "گالاتیا",
+      "wikidata": "Q26847"
+    },
+    "Galuh Kingdom": {
+      "en": "Galuh Kingdom",
+      "fa": "پادشاهی گالو",
+      "wikidata": "Q5519387",
+      "by": "curated"
+    },
+    "Ganzhou Kingdom": {
+      "en": "Ganzhou Kingdom",
+      "fa": "پادشاهی اویغور گانژو",
+      "wikidata": "Q1000124",
+      "by": "curated"
     },
     "Gaza/Hamas": {
       "en": "Gaza Strip",
@@ -1131,6 +2314,18 @@
       "fa": "امپراتوری آلمان",
       "wikidata": "Q43287"
     },
+    "Germiyanids": {
+      "en": "Germiyanids",
+      "fa": "گرمیانیان",
+      "wikidata": "Q1324889",
+      "by": "curated"
+    },
+    "Ghana Empire": {
+      "en": "Ghana Empire",
+      "fa": "امپراتوری غنا",
+      "wikidata": "Q206789",
+      "by": "curated"
+    },
     "Ghana#Q117": {
       "en": "Ghana",
       "fa": "غنا",
@@ -1142,6 +2337,90 @@
       "fa": "غنا",
       "wikidata": "Q5555325",
       "by": "curated"
+    },
+    "Ghassanids": {
+      "en": "Ghassanids",
+      "fa": "غسانیان",
+      "wikidata": "Q733668"
+    },
+    "Ghaznavid Empire": {
+      "en": "Ghaznavid Empire",
+      "fa": "غزنویان",
+      "wikidata": "Q249578"
+    },
+    "Ghurid Dynasty": {
+      "en": "Ghurid Dynasty",
+      "fa": "غوریان",
+      "wikidata": "Q199443",
+      "by": "curated"
+    },
+    "Giudicato of Arborea": {
+      "en": "Giudicato of Arborea",
+      "fa": "قاضی‌نشین آربورئا",
+      "wikidata": "Q1241847",
+      "by": "curated"
+    },
+    "Giudicato of Cagliari": {
+      "en": "Giudicato of Cagliari",
+      "fa": "قاضی‌نشین کالیاری",
+      "wikidata": "Q2297073",
+      "by": "curated"
+    },
+    "Giudicato of Gallura": {
+      "en": "Giudicato of Gallura",
+      "fa": "قاضی‌نشین گالورا",
+      "wikidata": "Q2723760",
+      "by": "curated"
+    },
+    "Giudicato of Logudoro": {
+      "en": "Giudicato of Logudoro",
+      "fa": "قاضی‌نشین لوگودورو",
+      "wikidata": "Q1761381",
+      "by": "curated"
+    },
+    "Goguryeo": {
+      "en": "Goguryeo",
+      "fa": "گوگوریو",
+      "wikidata": "Q28370",
+      "by": "curated"
+    },
+    "Gojoseon": {
+      "en": "Gojoseon",
+      "fa": "گوجوسان",
+      "wikidata": "Q28405",
+      "by": "curated"
+    },
+    "Golconda Sultanate": {
+      "en": "Golconda Sultanate",
+      "fa": "سلطان‌نشین گلکنده",
+      "wikidata": "Q19805959"
+    },
+    "Golden Horde": {
+      "en": "Golden Horde",
+      "fa": "اردوی زرین",
+      "wikidata": "Q79965"
+    },
+    "Gorkha Kingdom": {
+      "en": "Gorkha Kingdom",
+      "fa": "پادشاهی گورکا",
+      "wikidata": "Q3332217",
+      "by": "curated"
+    },
+    "Goryeo": {
+      "en": "Goryeo",
+      "fa": "گوریو",
+      "wikidata": "Q28208"
+    },
+    "Gothia": {
+      "en": "Gothia",
+      "fa": "گوتیا",
+      "wikidata": "Q173082",
+      "by": "curated"
+    },
+    "Goths": {
+      "en": "Goths",
+      "fa": "گوت‌ها",
+      "wikidata": "Q42193"
     },
     "Gran Colombia": {
       "en": "Gran Colombia",
@@ -1168,6 +2447,17 @@
       "fa": "دوکنشین بزرگ هسن",
       "wikidata": "Q20135"
     },
+    "Grand Duchy of Kraków": {
+      "en": "Grand Duchy of Kraków",
+      "fa": "دوک‌نشین بزرگ کراکوف",
+      "wikidata": "Q688918",
+      "by": "curated"
+    },
+    "Grand Duchy of Lithuania": {
+      "en": "Grand Duchy of Lithuania",
+      "fa": "دوک‌نشین بزرگ لیتوانی",
+      "wikidata": "Q49683"
+    },
     "Grand Duchy of Saxe-Weimar-Eisenach": {
       "en": "Grand Duchy of Saxe-Weimar-Eisenach",
       "fa": "دوکنشین بزرگ زاکسن-وایمار-آیزناخ",
@@ -1183,16 +2473,57 @@
       "fa": "دوکنشین بزرگ وورتسبورگ",
       "wikidata": "Q698089"
     },
+    "Grand Principality of Moscow": {
+      "en": "Grand Principality of Moscow",
+      "fa": "شاهزاده‌نشین بزرگ مسکو",
+      "wikidata": "Q170770"
+    },
+    "Grand Principality of Serbia": {
+      "en": "Grand Principality of Serbia",
+      "fa": "شاهزاده‌نشین بزرگ صربستان",
+      "wikidata": "Q1311990",
+      "by": "curated"
+    },
+    "Great Jin": {
+      "en": "Great Jin",
+      "fa": "دودمان جین",
+      "wikidata": "Q5066",
+      "by": "curated"
+    },
     "Great Mongol State": {
       "en": "Bogd Khanate of Mongolia",
       "fa": "مغولستان بوغد خان",
       "wikidata": "Q2475921",
       "by": "curated"
     },
+    "Great Moravia": {
+      "en": "Great Moravia",
+      "fa": "موراویای بزرگ",
+      "wikidata": "Q193152",
+      "by": "curated"
+    },
+    "Great Seljuk Empire": {
+      "en": "Great Seljuk Empire",
+      "fa": "امپراتوری سلجوقی",
+      "wikidata": "Q3708094",
+      "by": "curated"
+    },
     "Great Socialist People's Libyan Arab Jamahiriya": {
       "en": "Libya",
       "fa": "لیبی",
       "wikidata": "Q4843701",
+      "by": "curated"
+    },
+    "Greco-Bactrian Kingdom": {
+      "en": "Greco-Bactrian Kingdom",
+      "fa": "دولت یونانی بلخ",
+      "wikidata": "Q488880",
+      "by": "curated"
+    },
+    "Greek City-States": {
+      "en": "Greek city-states",
+      "fa": "دولت‌شهرهای یونان",
+      "wikidata": "Q148837",
       "by": "curated"
     },
     "Greek junta": {
@@ -1226,6 +2557,17 @@
       "fa": "گینه",
       "wikidata": "Q1006"
     },
+    "Gupta Empire": {
+      "en": "Gupta Empire",
+      "fa": "امپراتوری گوپتا",
+      "wikidata": "Q11774"
+    },
+    "Gurjara-Pratihara Dynasty": {
+      "en": "Gurjara-Pratihara Dynasty",
+      "fa": "دودمان گورجارا-پراتیهارا",
+      "wikidata": "Q5324",
+      "by": "curated"
+    },
     "Guyana#Q5622720": {
       "en": "Guyana",
       "fa": "گویان",
@@ -1238,15 +2580,112 @@
       "wikidata": "Q734",
       "by": "curated"
     },
+    "Göktürk Khaganate": {
+      "en": "Göktürk Khaganate",
+      "fa": "خاقانات گوک‌ترک",
+      "wikidata": "Q15146034",
+      "by": "curated"
+    },
     "Habsburg Monarchy": {
       "en": "Habsburg Monarchy",
       "fa": "پادشاهی هابسبورگ",
       "wikidata": "Q153136"
     },
+    "Hadhramaut": {
+      "en": "Hadhramaut",
+      "fa": "حضرموت",
+      "wikidata": "Q369778",
+      "by": "curated"
+    },
+    "Hafsid Dynasty": {
+      "en": "Hafsid Dynasty",
+      "fa": "حفصیان",
+      "wikidata": "Q752662"
+    },
+    "Halych-Volhynia occupation": {
+      "en": "Galicia-Volhynia",
+      "fa": "هالیچ-ولهینیا",
+      "wikidata": "Q239502",
+      "by": "curated"
+    },
+    "Hamdanid Emirates": {
+      "en": "Hamdanid Emirates",
+      "fa": "حمدانیان",
+      "wikidata": "Q837187",
+      "by": "curated"
+    },
+    "Hammadid Dynasty": {
+      "en": "Hammadid Dynasty",
+      "fa": "حمادیان",
+      "wikidata": "Q588672"
+    },
+    "Han": {
+      "en": "State of Han",
+      "fa": "دولت هان",
+      "wikidata": "Q1574130",
+      "by": "curated"
+    },
+    "Han Dynasty": {
+      "en": "Han Dynasty",
+      "fa": "دودمان هان",
+      "wikidata": "Q7209"
+    },
+    "Hanthawaddy Kingdom": {
+      "en": "Hanthawaddy Kingdom",
+      "fa": "پادشاهی هانتاوادی",
+      "wikidata": "Q1572529",
+      "by": "curated"
+    },
+    "Haripuñjaya": {
+      "en": "Haripuñjaya",
+      "fa": "هاریپونجایا",
+      "wikidata": "Q255931",
+      "by": "curated"
+    },
+    "Harsha's Empire": {
+      "en": "Harsha's Empire",
+      "fa": "امپراتوری هارشا",
+      "wikidata": "Q216895",
+      "by": "curated"
+    },
+    "Haudenosaunee": {
+      "en": "Haudenosaunee",
+      "fa": "هودنوشونی (ایروکوا)",
+      "wikidata": "Q68518",
+      "by": "curated"
+    },
+    "Heian Japan": {
+      "en": "Heian Japan",
+      "fa": "ژاپن هیان",
+      "wikidata": "Q193292",
+      "by": "curated"
+    },
     "Helvetic Republic": {
       "en": "Helvetic Republic",
       "fa": "جمهوری هلوتی",
       "wikidata": "Q206696"
+    },
+    "Hephthalites": {
+      "en": "Hephthalites",
+      "fa": "هپتالیان",
+      "wikidata": "Q26576"
+    },
+    "Himyarite Kingdom": {
+      "en": "Himyarite Kingdom",
+      "fa": "پادشاهی حمیر",
+      "wikidata": "Q289577",
+      "by": "curated"
+    },
+    "Hokuzan": {
+      "en": "Hokuzan",
+      "fa": "هوکوزان",
+      "wikidata": "Q55523",
+      "by": "curated"
+    },
+    "Holy Roman Empire": {
+      "en": "Holy Roman Empire",
+      "fa": "امپراتوری مقدس روم",
+      "wikidata": "Q12548"
     },
     "Holy Roman Empire Minor States": {
       "en": "Minor states of the Holy Roman Empire",
@@ -1259,10 +2698,69 @@
       "fa": "هندوراس",
       "wikidata": "Q783"
     },
+    "House of Anjou-Sicily": {
+      "en": "House of Anjou-Sicily",
+      "fa": "آنژوی سیسیل",
+      "wikidata": "Q939200",
+      "by": "curated"
+    },
+    "House of Ascania": {
+      "en": "House of Ascania",
+      "fa": "دودمان آسکانیا",
+      "wikidata": "Q168352"
+    },
+    "House of Bourbon": {
+      "en": "House of Bourbon",
+      "fa": "دودمان بوربون",
+      "wikidata": "Q58389"
+    },
+    "House of Habsburg": {
+      "en": "House of Habsburg",
+      "fa": "دودمان هابسبورگ",
+      "wikidata": "Q65968"
+    },
+    "House of Jagiellon": {
+      "en": "House of Jagiellon",
+      "fa": "خاندان یاگیلون",
+      "wikidata": "Q194355"
+    },
     "House of Khalifa": {
       "en": "Bahrain",
       "fa": "بحرین",
       "wikidata": "Q1158126",
+      "by": "curated"
+    },
+    "House of Luxembourg": {
+      "en": "House of Luxembourg",
+      "fa": "خاندان لوکزامبورگ",
+      "wikidata": "Q122293"
+    },
+    "House of Savoy": {
+      "en": "House of Savoy",
+      "fa": "خاندان ساووا",
+      "wikidata": "Q200229",
+      "by": "curated"
+    },
+    "House of Tocco": {
+      "en": "House of Tocco",
+      "fa": "خاندان توکو",
+      "wikidata": "Q149846",
+      "by": "curated"
+    },
+    "House of Valois-Anjou": {
+      "en": "House of Valois-Anjou",
+      "fa": "خاندان والوآ-آنژو",
+      "wikidata": "Q1716871"
+    },
+    "House of Wittelsbach": {
+      "en": "House of Wittelsbach",
+      "fa": "خاندان ویتلسباخ",
+      "wikidata": "Q131621"
+    },
+    "Hoysala Kingdom": {
+      "en": "Hoysala Kingdom",
+      "fa": "پادشاهی هویسالا",
+      "wikidata": "Q466581",
       "by": "curated"
     },
     "Hungarian Nationalists": {
@@ -1281,10 +2779,45 @@
       "fa": "مجارستان",
       "wikidata": "Q28"
     },
+    "Hunnic Empire": {
+      "en": "Hunnic Empire",
+      "fa": "امپراتوری هون",
+      "wikidata": "Q45813",
+      "by": "curated"
+    },
+    "Huns": {
+      "en": "Huns",
+      "fa": "هون‌ها",
+      "wikidata": "Q45813",
+      "by": "curated"
+    },
     "Hyderabad State": {
       "en": "Hyderabad State",
       "fa": "ایالت حیدرآباد",
       "wikidata": "Q1240096"
+    },
+    "Iberian Union": {
+      "en": "Iberian Union",
+      "fa": "اتحادیهٔ ایبری",
+      "wikidata": "Q377350",
+      "by": "curated"
+    },
+    "Icelandic Commonwealth": {
+      "en": "Icelandic Commonwealth",
+      "fa": "همسود ایسلند",
+      "wikidata": "Q62389",
+      "by": "curated"
+    },
+    "Idrisids": {
+      "en": "Idrisids",
+      "fa": "ادریسیان",
+      "wikidata": "Q431575"
+    },
+    "Ifat Sultanate": {
+      "en": "Ifat Sultanate",
+      "fa": "سلطان‌نشین ایفات",
+      "wikidata": "Q157727",
+      "by": "curated"
     },
     "Imamate of Oman": {
       "en": "Imamate of Oman",
@@ -1297,10 +2830,44 @@
       "wikidata": "Q85816686",
       "by": "curated"
     },
+    "Inca Empire": {
+      "en": "Inca Empire",
+      "fa": "امپراتوری اینکا",
+      "wikidata": "Q28573"
+    },
     "Independent State of Croatia": {
       "en": "Independent State of Croatia",
       "fa": "دولت مستقل کرواسی",
       "wikidata": "Q153128"
+    },
+    "Indo-Greeks": {
+      "en": "Indo-Greeks",
+      "fa": "هندویونانیان",
+      "wikidata": "Q215643",
+      "by": "curated"
+    },
+    "Indo-Parthians": {
+      "en": "Indo-Parthians",
+      "fa": "هندوپارتیان",
+      "wikidata": "Q1255614",
+      "by": "curated"
+    },
+    "Indo-Sasanian Empire": {
+      "en": "Indo-Sasanian Empire",
+      "fa": "ساسانیان هند",
+      "wikidata": "Q1661685",
+      "by": "curated"
+    },
+    "Indo-Scythians": {
+      "en": "Indo-Scythians",
+      "fa": "هندوسکاها",
+      "wikidata": "Q240123",
+      "by": "curated"
+    },
+    "Injuids": {
+      "en": "Injuids",
+      "fa": "آل اینجو",
+      "wikidata": "Q1067513"
     },
     "Iraqi Republic": {
       "en": "Iraq",
@@ -1325,26 +2892,241 @@
       "wikidata": "Q843",
       "by": "curated"
     },
+    "Isle of Man": {
+      "en": "Isle of Man",
+      "fa": "جزیرهٔ مَن",
+      "wikidata": "Q9676",
+      "by": "curated"
+    },
     "Italian Africa": {
       "en": "Italian Africa",
       "fa": "آفریقای ایتالیا",
       "wikidata": "Q926295",
       "by": "curated"
     },
+    "Itza Mayans": {
+      "en": "Itza Mayans",
+      "fa": "مایاهای ایتزا",
+      "wikidata": "Q606377",
+      "by": "curated"
+    },
+    "Jabrids": {
+      "en": "Jabrids",
+      "fa": "جبریان",
+      "wikidata": "Q4116181",
+      "by": "curated"
+    },
+    "Jaemtland": {
+      "en": "Jaemtland",
+      "fa": "یمتلاند",
+      "wikidata": "Q211661",
+      "by": "curated"
+    },
+    "Jaffna kingdom": {
+      "en": "Jaffna kingdom",
+      "fa": "پادشاهی جافنا",
+      "wikidata": "Q1311219",
+      "by": "curated"
+    },
+    "Jalayirid Sultanate": {
+      "en": "Jalayirid Sultanate",
+      "fa": "جلایریان",
+      "wikidata": "Q866716"
+    },
     "Jamaica": {
       "en": "Jamaica",
       "fa": "جامائیکا",
       "wikidata": "Q766"
+    },
+    "Janapada of Avanti": {
+      "en": "Avanti",
+      "fa": "اونتی",
+      "wikidata": "Q4827705",
+      "by": "curated"
+    },
+    "Janapada of Aśmaka": {
+      "en": "Aśmaka",
+      "fa": "اشمکه",
+      "wikidata": "Q1194906",
+      "by": "curated"
+    },
+    "Janapada of Cedī": {
+      "en": "Cedī",
+      "fa": "چدی",
+      "wikidata": "Q124207979",
+      "by": "curated"
+    },
+    "Janapada of Kosala": {
+      "en": "Kosala",
+      "fa": "کوسله",
+      "wikidata": "Q756854",
+      "by": "curated"
+    },
+    "Janapada of Kuru": {
+      "en": "Kuru",
+      "fa": "کورو",
+      "wikidata": "Q1068408",
+      "by": "curated"
+    },
+    "Janapada of Kāśī": {
+      "en": "Kāśī",
+      "fa": "کاشی (هند)",
+      "wikidata": "Q12660335",
+      "by": "curated"
+    },
+    "Janapada of Malla": {
+      "en": "Malla",
+      "fa": "ملّه",
+      "wikidata": "Q1376303",
+      "by": "curated"
+    },
+    "Janapada of Matsya": {
+      "en": "Matsya",
+      "fa": "متسیه",
+      "wikidata": "Q2665398",
+      "by": "curated"
+    },
+    "Janapada of Pañcāla": {
+      "en": "Pañcāla",
+      "fa": "پانچاله",
+      "wikidata": "Q558603",
+      "by": "curated"
+    },
+    "Janapada of Surasena": {
+      "en": "Surasena",
+      "fa": "شورسنه",
+      "wikidata": "Q1330149",
+      "by": "curated"
+    },
+    "Janapada of Vajji": {
+      "en": "Vajji",
+      "fa": "وجی",
+      "wikidata": "Q605199",
+      "by": "curated"
+    },
+    "Janapada of Vatsa": {
+      "en": "Vatsa",
+      "fa": "وتسه",
+      "wikidata": "Q1331184",
+      "by": "curated"
     },
     "Japan": {
       "en": "Japan",
       "fa": "ژاپن",
       "wikidata": "Q17"
     },
+    "Jarwanid Dynasty": {
+      "en": "Jarwanid Dynasty",
+      "fa": "جروانیان",
+      "wikidata": "Q13639109",
+      "by": "curated"
+    },
+    "Jaunpur Sultanate": {
+      "en": "Jaunpur Sultanate",
+      "fa": "سلطان‌نشین جونپور",
+      "wikidata": "Q167134",
+      "by": "curated"
+    },
+    "Jesuit Reducciones": {
+      "en": "Jesuit Reducciones",
+      "fa": "آبادی‌های یسوعی",
+      "wikidata": "Q465960",
+      "by": "curated"
+    },
+    "Jin": {
+      "en": "State of Jin",
+      "fa": "دولت جین",
+      "wikidata": "Q912043",
+      "by": "curated"
+    },
+    "Jingnan": {
+      "en": "Jingnan",
+      "fa": "جینگ‌نان",
+      "wikidata": "Q1325075",
+      "by": "curated"
+    },
+    "Jinhan": {
+      "en": "Jinhan",
+      "fa": "اتحادیهٔ جین‌هان",
+      "wikidata": "Q701273",
+      "by": "curated"
+    },
     "Joseon": {
       "en": "Joseon",
       "fa": "پادشاهی چوسان",
       "wikidata": "Q28179"
+    },
+    "Judea": {
+      "en": "Judea",
+      "fa": "یهودیه",
+      "wikidata": "Q104028"
+    },
+    "Kadamba Empire": {
+      "en": "Kadamba Empire",
+      "fa": "دودمان کادامبا",
+      "wikidata": "Q1479952",
+      "by": "curated"
+    },
+    "Kakatiya Dynasty": {
+      "en": "Kakatiya Dynasty",
+      "fa": "دودمان کاکاتیا",
+      "wikidata": "Q2086556",
+      "by": "curated"
+    },
+    "Kalabhra Dynasty": {
+      "en": "Kalabhra Dynasty",
+      "fa": "دودمان کالابهرا",
+      "wikidata": "Q2572901",
+      "by": "curated"
+    },
+    "Kalinga": {
+      "en": "Kalinga",
+      "fa": "کالینگا",
+      "wikidata": "Q1150706"
+    },
+    "Kalmar Union": {
+      "en": "Kalmar Union",
+      "fa": "اتحادیهٔ کالمار",
+      "wikidata": "Q62623",
+      "by": "curated"
+    },
+    "Kalmyk Khanate": {
+      "en": "Kalmyk Khanate",
+      "fa": "خانات کالمیک",
+      "wikidata": "Q4210248"
+    },
+    "Kamakura Shogunate": {
+      "en": "Kamakura Shogunate",
+      "fa": "شوگون‌سالاری کاماکورا",
+      "wikidata": "Q736839"
+    },
+    "Kamarupa Kingdom": {
+      "en": "Kamarupa Kingdom",
+      "fa": "پادشاهی کاماروپا",
+      "wikidata": "Q1194765",
+      "by": "curated"
+    },
+    "Kannauj-Varman Dynasty": {
+      "en": "Kannauj-Varman Dynasty",
+      "fa": "دودمان وارمان قنوج",
+      "wikidata": "Q104880990",
+      "by": "curated"
+    },
+    "Kapisa": {
+      "en": "Kapisa",
+      "fa": "کاپیسا",
+      "wikidata": "Q6412614",
+      "by": "curated"
+    },
+    "Kara-Khanids": {
+      "en": "Kara-Khanids",
+      "fa": "قراخانیان",
+      "wikidata": "Q494354"
+    },
+    "Kara-Khitans": {
+      "en": "Kara-Khitans",
+      "fa": "قراختاییان",
+      "wikidata": "Q862304"
     },
     "Karamanli Dynasty": {
       "en": "Karamanli Tripolitania",
@@ -1352,10 +3134,44 @@
       "wikidata": "Q1929987",
       "by": "curated"
     },
+    "Karkota Dynasty": {
+      "en": "Karkota Dynasty",
+      "fa": "دودمان کارکوتا",
+      "wikidata": "Q466433",
+      "by": "curated"
+    },
+    "Kartids": {
+      "en": "Kartids",
+      "fa": "آل کرت",
+      "wikidata": "Q1734616",
+      "by": "curated"
+    },
+    "Kashmir": {
+      "en": "Kashmir",
+      "fa": "کشمیر",
+      "wikidata": "Q43100"
+    },
     "Kashmir and Jammu": {
       "en": "Kashmir and Jammu",
       "fa": "جامو و کشمیر",
       "wikidata": "Q2571484"
+    },
+    "Kashmiri Sultanate": {
+      "en": "Kashmiri Sultanate",
+      "fa": "سلطان‌نشین کشمیر",
+      "wikidata": "Q123027565",
+      "by": "curated"
+    },
+    "Kathmandu": {
+      "en": "Kathmandu",
+      "fa": "کاتماندو",
+      "wikidata": "Q3037"
+    },
+    "Kaya confederacy": {
+      "en": "Gaya confederacy",
+      "fa": "اتحادیهٔ گایا",
+      "wikidata": "Q28084",
+      "by": "curated"
     },
     "Kazakh Khanate": {
       "en": "Kazakh Khanate",
@@ -1373,10 +3189,26 @@
       "wikidata": "Q213467",
       "by": "curated"
     },
+    "Kediri Kingdom": {
+      "en": "Kediri Kingdom",
+      "fa": "پادشاهی کدیری",
+      "wikidata": "Q756895"
+    },
     "Kelantan": {
       "en": "Kelantan",
       "fa": "کلانتان",
       "wikidata": "Q185944"
+    },
+    "Khanate of Bukhara": {
+      "en": "Khanate of Bukhara",
+      "fa": "خانات بخارا",
+      "wikidata": "Q577668",
+      "by": "curated"
+    },
+    "Khanate of Kazan": {
+      "en": "Khanate of Kazan",
+      "fa": "خانات قازان",
+      "wikidata": "Q186537"
     },
     "Khanate of Khiva": {
       "en": "Khanate of Khiva",
@@ -1388,20 +3220,105 @@
       "fa": "خانات خوقند",
       "wikidata": "Q696241"
     },
+    "Khanate of Sibir": {
+      "en": "Khanate of Sibir",
+      "fa": "خانات سیبیر",
+      "wikidata": "Q190513",
+      "by": "curated"
+    },
     "Khanates of the Caucasus": {
       "en": "Khanates of the Caucasus",
       "fa": "خانات قفقاز",
       "wikidata": "Q406684"
+    },
+    "Khazaria": {
+      "en": "Khazaria",
+      "fa": "خزرستان",
+      "wikidata": "Q173282",
+      "by": "curated"
     },
     "Khedivate of Egypt": {
       "en": "Khedivate of Egypt",
       "fa": "خدیونشین مصر",
       "wikidata": "Q127861"
     },
+    "Khmer Empire": {
+      "en": "Khmer Empire",
+      "fa": "امپراتوری خمر",
+      "wikidata": "Q201705",
+      "by": "curated"
+    },
+    "Khwarezmid Dynasty": {
+      "en": "Khwarezmid Dynasty",
+      "fa": "خوارزمشاهیان",
+      "wikidata": "Q486918",
+      "by": "curated"
+    },
+    "Kidarites": {
+      "en": "Kidarites",
+      "fa": "کیداریان",
+      "wikidata": "Q26996"
+    },
+    "Kievan Rus'": {
+      "en": "Kievan Rus'",
+      "fa": "روس کی‌یف",
+      "wikidata": "Q1108445",
+      "by": "curated"
+    },
+    "Kimek-Kipchak confederation": {
+      "en": "Kimek-Kipchak confederation",
+      "fa": "اتحادیهٔ کیمک-قبچاق",
+      "wikidata": "Q2477776",
+      "by": "curated"
+    },
+    "Kingdom of Adiabene": {
+      "en": "Kingdom of Adiabene",
+      "fa": "پادشاهی آدیابن",
+      "wikidata": "Q149747",
+      "by": "curated"
+    },
     "Kingdom of Afghanistan": {
       "en": "Kingdom of Afghanistan",
       "fa": "پادشاهی افغانستان",
       "wikidata": "Q1138904"
+    },
+    "Kingdom of Alamannia": {
+      "en": "Kingdom of Alamannia",
+      "fa": "پادشاهی آلامان",
+      "wikidata": "Q2208978",
+      "by": "curated"
+    },
+    "Kingdom of Alba": {
+      "en": "Kingdom of Alba",
+      "fa": "پادشاهی آلبا",
+      "wikidata": "Q1991742"
+    },
+    "Kingdom of Aragon": {
+      "en": "Kingdom of Aragon",
+      "fa": "پادشاهی آراگون",
+      "wikidata": "Q199442"
+    },
+    "Kingdom of Arles": {
+      "en": "Kingdom of Arles",
+      "fa": "پادشاهی آرل",
+      "wikidata": "Q3271735"
+    },
+    "Kingdom of Armenia": {
+      "en": "Kingdom of Armenia",
+      "fa": "پادشاهی ارمنستان",
+      "wikidata": "Q208404",
+      "by": "curated"
+    },
+    "Kingdom of Asturias": {
+      "en": "Kingdom of Asturias",
+      "fa": "پادشاهی آستوریاس",
+      "wikidata": "Q231392"
+    },
+    "Kingdom of Axum": {
+      "en": "Kingdom of Aksum",
+      "fa": "پادشاهی اکسوم",
+      "wikidata": "Q139377",
+      "by": "curated"
     },
     "Kingdom of Bahrain": {
       "en": "Bahrain",
@@ -1420,10 +3337,45 @@
       "wikidata": "Q31",
       "by": "curated"
     },
+    "Kingdom of Bernicia": {
+      "en": "Kingdom of Bernicia",
+      "fa": "پادشاهی برنیکیا",
+      "wikidata": "Q623751",
+      "by": "curated"
+    },
     "Kingdom of Bhutan": {
       "en": "Bhutan",
       "fa": "بوتان",
       "wikidata": "Q917",
+      "by": "curated"
+    },
+    "Kingdom of Bithynia": {
+      "en": "Kingdom of Bithynia",
+      "fa": "پادشاهی بیتینیا",
+      "wikidata": "Q3762571",
+      "by": "curated"
+    },
+    "Kingdom of Bohemia": {
+      "en": "Kingdom of Bohemia",
+      "fa": "پادشاهی بوهمیا",
+      "wikidata": "Q42585",
+      "by": "curated"
+    },
+    "Kingdom of Bosnia": {
+      "en": "Kingdom of Bosnia",
+      "fa": "پادشاهی بوسنی",
+      "wikidata": "Q2980623"
+    },
+    "Kingdom of Brittany": {
+      "en": "Kingdom of Brittany",
+      "fa": "پادشاهی برتانی",
+      "wikidata": "Q771193",
+      "by": "curated"
+    },
+    "Kingdom of Brycheiniog": {
+      "en": "Kingdom of Brycheiniog",
+      "fa": "پادشاهی برخینیوگ",
+      "wikidata": "Q954585",
       "by": "curated"
     },
     "Kingdom of Bulgaria": {
@@ -1443,16 +3395,100 @@
       "wikidata": "Q424",
       "by": "curated"
     },
+    "Kingdom of Cappadocia": {
+      "en": "Kingdom of Cappadocia",
+      "fa": "پادشاهی کاپادوسیه",
+      "wikidata": "Q29654286"
+    },
+    "Kingdom of Castile": {
+      "en": "Kingdom of Castile",
+      "fa": "پادشاهی کاستیل",
+      "wikidata": "Q179293",
+      "by": "curated"
+    },
     "Kingdom of Champasak": {
       "en": "Kingdom of Champasak",
       "fa": "پادشاهی چامپاساک",
       "wikidata": "Q1062415",
       "by": "curated"
     },
+    "Kingdom of Commagene": {
+      "en": "Kingdom of Commagene",
+      "fa": "پادشاهی کوماژن",
+      "wikidata": "Q332137",
+      "by": "curated"
+    },
+    "Kingdom of Croatia": {
+      "en": "Kingdom of Croatia",
+      "fa": "پادشاهی کرواسی",
+      "wikidata": "Q858841"
+    },
+    "Kingdom of Cyprus": {
+      "en": "Kingdom of Cyprus",
+      "fa": "پادشاهی قبرس",
+      "wikidata": "Q213638"
+    },
+    "Kingdom of Dali": {
+      "en": "Kingdom of Dali",
+      "fa": "پادشاهی دالی",
+      "wikidata": "Q26472"
+    },
+    "Kingdom of Dambadeniya": {
+      "en": "Kingdom of Dambadeniya",
+      "fa": "پادشاهی دامبادنیا",
+      "wikidata": "Q3136869",
+      "by": "curated"
+    },
+    "Kingdom of Deheubarth": {
+      "en": "Kingdom of Deheubarth",
+      "fa": "پادشاهی دهیبارث",
+      "wikidata": "Q837136",
+      "by": "curated"
+    },
+    "Kingdom of Deira": {
+      "en": "Kingdom of Deira",
+      "fa": "پادشاهی دیرا",
+      "wikidata": "Q506008",
+      "by": "curated"
+    },
+    "Kingdom of Denmark": {
+      "en": "Kingdom of Denmark",
+      "fa": "پادشاهی دانمارک",
+      "wikidata": "Q756617",
+      "by": "curated"
+    },
+    "Kingdom of Duklja": {
+      "en": "Kingdom of Duklja",
+      "fa": "پادشاهی دوکلیا",
+      "wikidata": "Q1252942",
+      "by": "curated"
+    },
+    "Kingdom of Dumnonia": {
+      "en": "Kingdom of Dumnonia",
+      "fa": "پادشاهی دومنونیا",
+      "wikidata": "Q313136",
+      "by": "curated"
+    },
+    "Kingdom of East Anglia": {
+      "en": "Kingdom of East Anglia",
+      "fa": "پادشاهی آنگلیای شرقی",
+      "wikidata": "Q837998"
+    },
     "Kingdom of Egypt": {
       "en": "Kingdom of Egypt",
       "fa": "پادشاهی مصر",
       "wikidata": "Q124943"
+    },
+    "Kingdom of England": {
+      "en": "Kingdom of England",
+      "fa": "پادشاهی انگلستان",
+      "wikidata": "Q179876",
+      "by": "curated"
+    },
+    "Kingdom of Essex": {
+      "en": "Kingdom of Essex",
+      "fa": "پادشاهی اسکس",
+      "wikidata": "Q110888"
     },
     "Kingdom of Fiji": {
       "en": "Kingdom of Fiji",
@@ -1464,6 +3500,35 @@
       "en": "Kingdom of France",
       "fa": "پادشاهی فرانسه",
       "wikidata": "Q70972"
+    },
+    "Kingdom of Galicia-Volhynia": {
+      "en": "Kingdom of Galicia-Volhynia",
+      "fa": "پادشاهی هالیچ-ولهینیا",
+      "wikidata": "Q239502",
+      "by": "curated"
+    },
+    "Kingdom of Gampola": {
+      "en": "Kingdom of Gampola",
+      "fa": "پادشاهی گامپولا",
+      "wikidata": "Q6412581",
+      "by": "curated"
+    },
+    "Kingdom of Georgia": {
+      "en": "Kingdom of Georgia",
+      "fa": "پادشاهی گرجستان",
+      "wikidata": "Q154667",
+      "by": "curated"
+    },
+    "Kingdom of Germany": {
+      "en": "Kingdom of Germany",
+      "fa": "پادشاهی آلمان",
+      "wikidata": "Q175211"
+    },
+    "Kingdom of Gordyene": {
+      "en": "Kingdom of Gordyene",
+      "fa": "پادشاهی کردوئن",
+      "wikidata": "Q29237",
+      "by": "curated"
     },
     "Kingdom of Great Britain": {
       "en": "Kingdom of Great Britain",
@@ -1479,6 +3544,17 @@
       "en": "Kingdom of Greece",
       "fa": "پادشاهی یونان",
       "wikidata": "Q209065"
+    },
+    "Kingdom of Gwent": {
+      "en": "Kingdom of Gwent",
+      "fa": "پادشاهی گوئنت",
+      "wikidata": "Q2594661"
+    },
+    "Kingdom of Gwynedd": {
+      "en": "Kingdom of Gwynedd",
+      "fa": "پادشاهی گوئنِد",
+      "wikidata": "Q816814",
+      "by": "curated"
     },
     "Kingdom of Hanover": {
       "en": "Kingdom of Hanover",
@@ -1532,11 +3608,32 @@
       "fa": "پادشاهی ناپلئونی ایتالیا",
       "wikidata": "Q223936"
     },
+    "Kingdom of Janggala": {
+      "en": "Kingdom of Janggala",
+      "fa": "پادشاهی جانگالا",
+      "wikidata": "Q13093931",
+      "by": "curated"
+    },
+    "Kingdom of Jerusalem": {
+      "en": "Kingdom of Jerusalem",
+      "fa": "پادشاهی اورشلیم",
+      "wikidata": "Q55502"
+    },
     "Kingdom of Jordan": {
       "en": "Jordan",
       "fa": "اردن",
       "wikidata": "Q810",
       "by": "curated"
+    },
+    "Kingdom of Kakheti": {
+      "en": "Kingdom of Kakheti",
+      "fa": "پادشاهی کاختی",
+      "wikidata": "Q1209822"
+    },
+    "Kingdom of Kartli": {
+      "en": "Kingdom of Kartli",
+      "fa": "پادشاهی کارتلی",
+      "wikidata": "Q195972"
     },
     "Kingdom of Kartli-Kakheti": {
       "en": "Kingdom of Kartli-Kakheti",
@@ -1544,15 +3641,60 @@
       "wikidata": "Q282475",
       "by": "curated"
     },
+    "Kingdom of Kent": {
+      "en": "Kingdom of Kent",
+      "fa": "پادشاهی کنت",
+      "wikidata": "Q328818"
+    },
+    "Kingdom of Khotan": {
+      "en": "Kingdom of Khotan",
+      "fa": "پادشاهی ختن",
+      "wikidata": "Q914898",
+      "by": "curated"
+    },
+    "Kingdom of Kongo": {
+      "en": "Kingdom of Kongo",
+      "fa": "پادشاهی کنگو",
+      "wikidata": "Q796583"
+    },
+    "Kingdom of Kotte": {
+      "en": "Kingdom of Kotte",
+      "fa": "پادشاهی کوته",
+      "wikidata": "Q1589163",
+      "by": "curated"
+    },
+    "Kingdom of Kush": {
+      "en": "Kingdom of Kush",
+      "fa": "پادشاهی کوش",
+      "wikidata": "Q241790",
+      "by": "curated"
+    },
     "Kingdom of Laos": {
       "en": "Kingdom of Laos",
       "fa": "پادشاهی لائوس",
       "wikidata": "Q870055"
     },
+    "Kingdom of Lazica": {
+      "en": "Kingdom of Lazica",
+      "fa": "پادشاهی لازیکا",
+      "wikidata": "Q136884",
+      "by": "curated"
+    },
+    "Kingdom of León": {
+      "en": "Kingdom of León",
+      "fa": "پادشاهی لئون",
+      "wikidata": "Q175276"
+    },
     "Kingdom of Libya": {
       "en": "Kingdom of Libya",
       "fa": "پادشاهی لیبی",
       "wikidata": "Q31454"
+    },
+    "Kingdom of Lindsey": {
+      "en": "Kingdom of Lindsey",
+      "fa": "پادشاهی لیندزی",
+      "wikidata": "Q886986",
+      "by": "curated"
     },
     "Kingdom of Luang Phrabang": {
       "en": "Kingdom of Luang Phrabang",
@@ -1566,6 +3708,29 @@
       "wikidata": "Q1796223",
       "by": "curated"
     },
+    "Kingdom of Lysimachus": {
+      "en": "Kingdom of Lysimachus",
+      "fa": "قلمرو لوسیماخوس",
+      "wikidata": "Q32133",
+      "by": "curated"
+    },
+    "Kingdom of Majorca": {
+      "en": "Kingdom of Majorca",
+      "fa": "پادشاهی مایورکا",
+      "wikidata": "Q836676"
+    },
+    "Kingdom of Mann": {
+      "en": "Kingdom of Mann",
+      "fa": "پادشاهی مان",
+      "wikidata": "Q459188",
+      "by": "curated"
+    },
+    "Kingdom of Mercia": {
+      "en": "Kingdom of Mercia",
+      "fa": "پادشاهی مرسیا",
+      "wikidata": "Q105092",
+      "by": "curated"
+    },
     "Kingdom of Monaco": {
       "en": "Monaco",
       "fa": "موناکو",
@@ -1576,6 +3741,18 @@
       "en": "Kingdom of Montenegro",
       "fa": "پادشاهی مونتهنگرو",
       "wikidata": "Q386496"
+    },
+    "Kingdom of Morgannwg": {
+      "en": "Kingdom of Morgannwg",
+      "fa": "پادشاهی مورگانوگ",
+      "wikidata": "Q13131807",
+      "by": "curated"
+    },
+    "Kingdom of Mrauk U": {
+      "en": "Kingdom of Mrauk U",
+      "fa": "پادشاهی مراوک‌او",
+      "wikidata": "Q10791211",
+      "by": "curated"
     },
     "Kingdom of Mysore": {
       "en": "Kingdom of Mysore",
@@ -1592,10 +3769,20 @@
       "fa": "پادشاهی ناپلئونی ناپل",
       "wikidata": "Q48779892"
     },
+    "Kingdom of Navarre": {
+      "en": "Kingdom of Navarre",
+      "fa": "پادشاهی ناوار",
+      "wikidata": "Q200262"
+    },
     "Kingdom of Nepal": {
       "en": "Kingdom of Nepal",
       "fa": "پادشاهی نپال",
       "wikidata": "Q1078602"
+    },
+    "Kingdom of Northumbria": {
+      "en": "Kingdom of Northumbria",
+      "fa": "پادشاهی نورثامبریا",
+      "wikidata": "Q107299"
     },
     "Kingdom of Norway": {
       "en": "Norway",
@@ -1603,10 +3790,75 @@
       "wikidata": "Q20",
       "by": "curated"
     },
+    "Kingdom of Numidia": {
+      "en": "Kingdom of Numidia",
+      "fa": "پادشاهی نومیدیا",
+      "wikidata": "Q156173",
+      "by": "curated"
+    },
+    "Kingdom of Osroene": {
+      "en": "Kingdom of Osroene",
+      "fa": "پادشاهی اسروئن",
+      "wikidata": "Q237234",
+      "by": "curated"
+    },
+    "Kingdom of Pamplona": {
+      "en": "Kingdom of Pamplona",
+      "fa": "پادشاهی پامپلونا",
+      "wikidata": "Q200262",
+      "by": "curated"
+    },
+    "Kingdom of Pergamon": {
+      "en": "Kingdom of Pergamon",
+      "fa": "پادشاهی پرگامون",
+      "wikidata": "Q2022162",
+      "by": "curated"
+    },
+    "Kingdom of Pinya": {
+      "en": "Kingdom of Pinya",
+      "fa": "پادشاهی پینیا",
+      "wikidata": "Q3446213",
+      "by": "curated"
+    },
+    "Kingdom of Poland": {
+      "en": "Kingdom of Poland",
+      "fa": "پادشاهی لهستان",
+      "wikidata": "Q8890160",
+      "by": "curated"
+    },
+    "Kingdom of Polonnaruwa": {
+      "en": "Kingdom of Polonnaruwa",
+      "fa": "پادشاهی پولوناروا",
+      "wikidata": "Q3167772",
+      "by": "curated"
+    },
+    "Kingdom of Pontus": {
+      "en": "Kingdom of Pontus",
+      "fa": "پادشاهی پنتوس",
+      "wikidata": "Q7380487"
+    },
     "Kingdom of Portugal": {
       "en": "Kingdom of Portugal",
       "fa": "پادشاهی پرتغال",
       "wikidata": "Q45670"
+    },
+    "Kingdom of Powys": {
+      "en": "Kingdom of Powys",
+      "fa": "پادشاهی پاویس",
+      "wikidata": "Q769782",
+      "by": "curated"
+    },
+    "Kingdom of Powys Fadog": {
+      "en": "Kingdom of Powys Fadog",
+      "fa": "پاویس وادوگ",
+      "wikidata": "Q2564694",
+      "by": "curated"
+    },
+    "Kingdom of Powys Wenwynwyn": {
+      "en": "Kingdom of Powys Wenwynwyn",
+      "fa": "پاویس ونوینوین",
+      "wikidata": "Q2670639",
+      "by": "curated"
     },
     "Kingdom of Prussia": {
       "en": "Kingdom of Prussia",
@@ -1640,10 +3892,30 @@
       "fa": "پادشاهی ساکسونی",
       "wikidata": "Q153015"
     },
+    "Kingdom of Scotland": {
+      "en": "Kingdom of Scotland",
+      "fa": "پادشاهی اسکاتلند",
+      "wikidata": "Q230791"
+    },
     "Kingdom of Serbia": {
       "en": "Kingdom of Serbia",
       "fa": "پادشاهی صربستان",
       "wikidata": "Q241748"
+    },
+    "Kingdom of Sicily": {
+      "en": "Kingdom of Sicily",
+      "fa": "پادشاهی سیسیل",
+      "wikidata": "Q188586"
+    },
+    "Kingdom of Singapura": {
+      "en": "Kingdom of Singapura",
+      "fa": "پادشاهی سنگاپور",
+      "wikidata": "Q27842"
+    },
+    "Kingdom of Sophene": {
+      "en": "Kingdom of Sophene",
+      "fa": "پادشاهی سوفن",
+      "wikidata": "Q2626105"
     },
     "Kingdom of Spain#Q1044536": {
       "en": "Kingdom of Spain",
@@ -1659,6 +3931,17 @@
       "en": "Kingdom of Spain",
       "fa": "اسپانیا",
       "wikidata": "Q29"
+    },
+    "Kingdom of Sussex": {
+      "en": "Kingdom of Sussex",
+      "fa": "پادشاهی ساسکس",
+      "wikidata": "Q676184"
+    },
+    "Kingdom of Sweden": {
+      "en": "Kingdom of Sweden",
+      "fa": "پادشاهی سوئد",
+      "wikidata": "Q2267264",
+      "by": "curated"
     },
     "Kingdom of Sweden#Q3300409": {
       "en": "Sweden",
@@ -1678,15 +3961,27 @@
       "wikidata": "Q869",
       "by": "curated"
     },
-    "Kingdom of the Two Sicilies": {
-      "en": "Kingdom of the Two Sicilies",
-      "fa": "پادشاهی دو سیسیل",
-      "wikidata": "Q180393"
+    "Kingdom of Thuringia": {
+      "en": "Kingdom of Thuringia",
+      "fa": "پادشاهی تورینگن",
+      "wikidata": "Q268562",
+      "by": "curated"
+    },
+    "Kingdom of Vaspurakan": {
+      "en": "Kingdom of Vaspurakan",
+      "fa": "پادشاهی واسپوراکان",
+      "wikidata": "Q5228183"
     },
     "Kingdom of Vientiane": {
       "en": "Kingdom of Vientiane",
       "fa": "پادشاهی وینتیان",
       "wikidata": "Q1141632",
+      "by": "curated"
+    },
+    "Kingdom of Wessex": {
+      "en": "Kingdom of Wessex",
+      "fa": "پادشاهی وسکس",
+      "wikidata": "Q105313",
       "by": "curated"
     },
     "Kingdom of Westphalia": {
@@ -1709,6 +4004,52 @@
       "fa": "پادشاهی یوگسلاوی",
       "wikidata": "Q191077"
     },
+    "Kingdom of the Franks": {
+      "en": "Kingdom of the Franks",
+      "fa": "پادشاهی فرانک‌ها",
+      "wikidata": "Q146246",
+      "by": "curated"
+    },
+    "Kingdom of the Gepids": {
+      "en": "Kingdom of the Gepids",
+      "fa": "پادشاهی گپیدها",
+      "wikidata": "Q201706",
+      "by": "curated"
+    },
+    "Kingdom of the Iberians": {
+      "en": "Kingdom of the Iberians",
+      "fa": "پادشاهی ایبریان",
+      "wikidata": "Q154816",
+      "by": "curated"
+    },
+    "Kingdom of the Isles": {
+      "en": "Kingdom of the Isles",
+      "fa": "پادشاهی جزایر",
+      "wikidata": "Q459188",
+      "by": "curated"
+    },
+    "Kingdom of the Lombards": {
+      "en": "Kingdom of the Lombards",
+      "fa": "پادشاهی لومباردها",
+      "wikidata": "Q854415",
+      "by": "curated"
+    },
+    "Kingdom of the Suebi": {
+      "en": "Kingdom of the Suebi",
+      "fa": "پادشاهی سوئبی",
+      "wikidata": "Q1048918"
+    },
+    "Kingdom of the Two Sicilies": {
+      "en": "Kingdom of the Two Sicilies",
+      "fa": "پادشاهی دو سیسیل",
+      "wikidata": "Q180393"
+    },
+    "Kingdoms of the Lombards": {
+      "en": "Kingdoms of the Lombards",
+      "fa": "پادشاهی لومباردها در ایتالیا",
+      "wikidata": "Q468902",
+      "by": "curated"
+    },
     "Konbaung Dynasty": {
       "en": "Burma",
       "fa": "برمه",
@@ -1719,6 +4060,12 @@
       "en": "Korean Empire",
       "fa": "امپراتوری کره",
       "wikidata": "Q28233"
+    },
+    "Korean Jin": {
+      "en": "Korean Jin",
+      "fa": "جین کره",
+      "wikidata": "Q1155101",
+      "by": "curated"
     },
     "Kosovo": {
       "en": "Kosovo",
@@ -1731,10 +4078,116 @@
       "wikidata": "Q31113",
       "by": "curated"
     },
+    "Kushan Empire": {
+      "en": "Kushan Empire",
+      "fa": "شاهنشاهی کوشانی",
+      "wikidata": "Q25979"
+    },
+    "Kutai Kingdom": {
+      "en": "Kutai Kingdom",
+      "fa": "پادشاهی کوتای",
+      "wikidata": "Q1794655",
+      "by": "curated"
+    },
     "Kyrgyzstan": {
       "en": "Kyrgyzstan",
       "fa": "قرقیزستان",
       "wikidata": "Q813"
+    },
+    "Lakhmid Kingdom": {
+      "en": "Lakhmid Kingdom",
+      "fa": "لخمیان",
+      "wikidata": "Q943191"
+    },
+    "Lan Na": {
+      "en": "Lan Na",
+      "fa": "لان‌نا",
+      "wikidata": "Q1059707",
+      "by": "curated"
+    },
+    "Lan Na Kingdom": {
+      "en": "Lan Na Kingdom",
+      "fa": "پادشاهی لان‌نا",
+      "wikidata": "Q1059707",
+      "by": "curated"
+    },
+    "Lan Xang": {
+      "en": "Lan Xang",
+      "fa": "لان سانگ",
+      "wikidata": "Q853477",
+      "by": "curated"
+    },
+    "Land Chenla": {
+      "en": "Land Chenla",
+      "fa": "چنلای خشکی",
+      "wikidata": "Q1057118",
+      "by": "curated"
+    },
+    "Laomedon": {
+      "en": "Realm of Laomedon",
+      "fa": "قلمرو لائومدون",
+      "wikidata": "Q977461",
+      "by": "curated"
+    },
+    "Late Pallava Empire": {
+      "en": "Late Pallava Empire",
+      "fa": "دودمان پالاوا",
+      "wikidata": "Q466803",
+      "by": "curated"
+    },
+    "Later Han": {
+      "en": "Later Han",
+      "fa": "هان پسین",
+      "wikidata": "Q1069829",
+      "by": "curated"
+    },
+    "Later Liang": {
+      "en": "Later Liang",
+      "fa": "لیانگ پسین",
+      "wikidata": "Q2314869",
+      "by": "curated"
+    },
+    "Later Mayan City-States": {
+      "en": "Maya city-states",
+      "fa": "دولت‌شهرهای مایا",
+      "wikidata": "Q28567",
+      "by": "curated"
+    },
+    "Later Qin": {
+      "en": "Later Qin",
+      "fa": "چین پسین (دودمان)",
+      "wikidata": "Q1730130",
+      "by": "curated"
+    },
+    "Later Shu": {
+      "en": "Later Shu",
+      "fa": "شوی پسین",
+      "wikidata": "Q526507",
+      "by": "curated"
+    },
+    "Later Western Liang": {
+      "en": "Later Western Liang",
+      "fa": "لیانگ غربی پسین",
+      "wikidata": "Q849770",
+      "by": "curated"
+    },
+    "Later Yan": {
+      "en": "Later Yan",
+      "fa": "یان پسین",
+      "wikidata": "Q1534482",
+      "by": "curated"
+    },
+    "Lavo Kingdom": {
+      "en": "Lavo Kingdom",
+      "fa": "پادشاهی لاوو",
+      "wikidata": "Q1332305",
+      "by": "curated"
+    },
+    "Lazica": {
+      "en": "Lazica",
+      "fa": "لازیکا",
+      "wikidata": "Q136884",
+      "by": "curated"
     },
     "Lebanon": {
       "en": "Lebanon",
@@ -1746,10 +4199,39 @@
       "fa": "لسوتو",
       "wikidata": "Q1013"
     },
+    "Liao Dynasty": {
+      "en": "Liao Dynasty",
+      "fa": "دودمان لیائو",
+      "wikidata": "Q4958"
+    },
     "Libyan Arab Republic": {
       "en": "Libyan Arab Republic",
       "fa": "جمهوری عربی لیبی",
       "wikidata": "Q2347668"
+    },
+    "Livonian Conference": {
+      "en": "Livonian Confederation",
+      "fa": "کنفدراسیون لیوونیا",
+      "wikidata": "Q33698",
+      "by": "curated"
+    },
+    "Lodi Dynasty": {
+      "en": "Lodi Dynasty",
+      "fa": "لودیان",
+      "wikidata": "Q11709",
+      "by": "curated"
+    },
+    "Lohara Dynasty": {
+      "en": "Lohara Dynasty",
+      "fa": "دودمان لوهارا",
+      "wikidata": "Q1315339",
+      "by": "curated"
+    },
+    "Lombards": {
+      "en": "Lombards",
+      "fa": "لومباردها",
+      "wikidata": "Q130900",
+      "by": "curated"
     },
     "Los Altos": {
       "en": "Los Altos",
@@ -1757,20 +4239,85 @@
       "wikidata": "Q738264",
       "by": "curated"
     },
+    "Lotharingia": {
+      "en": "Lotharingia",
+      "fa": "لوتارنژی",
+      "wikidata": "Q6673921"
+    },
+    "Lu": {
+      "en": "State of Lu",
+      "fa": "دولت لو",
+      "wikidata": "Q736936",
+      "by": "curated"
+    },
     "Luxembourg": {
       "en": "Luxembourg",
       "fa": "لوکزامبورگ",
       "wikidata": "Q32"
+    },
+    "Lê Dynasty": {
+      "en": "Lê Dynasty",
+      "fa": "دودمان لِه",
+      "wikidata": "Q10800789",
+      "by": "curated"
+    },
+    "Macedonian Empire": {
+      "en": "Macedonian Empire",
+      "fa": "مقدونیه",
+      "wikidata": "Q83958",
+      "by": "curated"
     },
     "Madagascar": {
       "en": "Madagascar",
       "fa": "ماداگاسکار",
       "wikidata": "Q1019"
     },
+    "Magadha - Haryanka Dynasty": {
+      "en": "Magadha - Haryanka Dynasty",
+      "fa": "مگده (دودمان هریانکه)",
+      "wikidata": "Q12459974",
+      "by": "curated"
+    },
+    "Magadha - Shaishunaga Dynasty": {
+      "en": "Magadha - Shaishunaga Dynasty",
+      "fa": "مگده (دودمان شیشوناگه)",
+      "wikidata": "Q972165",
+      "by": "curated"
+    },
+    "Magna Frisia": {
+      "en": "Magna Frisia",
+      "fa": "فریزیای بزرگ",
+      "wikidata": "Q87791",
+      "by": "curated"
+    },
+    "Magyars": {
+      "en": "Magyars",
+      "fa": "مجارها",
+      "wikidata": "Q133032",
+      "by": "curated"
+    },
+    "Mahan confederacy": {
+      "en": "Mahan confederacy",
+      "fa": "اتحادیهٔ ماهان",
+      "wikidata": "Q704278",
+      "by": "curated"
+    },
     "Mahdist State": {
       "en": "Mahdist State",
       "fa": "دولت مهدیه",
       "wikidata": "Q3125368"
+    },
+    "Maitraka Dynasty": {
+      "en": "Maitraka Dynasty",
+      "fa": "دودمان مایتراکا",
+      "wikidata": "Q6737189",
+      "by": "curated"
+    },
+    "Majapahit": {
+      "en": "Majapahit",
+      "fa": "ماجاپاهیت",
+      "wikidata": "Q49326",
+      "by": "curated"
     },
     "Majeerteen Sultanate": {
       "en": "Majeerteen Sultanate",
@@ -1778,15 +4325,38 @@
       "wikidata": "Q2257830",
       "by": "curated"
     },
+    "Makuria": {
+      "en": "Makuria",
+      "fa": "پادشاهی مقره",
+      "wikidata": "Q829356",
+      "by": "curated"
+    },
+    "Makuria Kingdom": {
+      "en": "Makuria Kingdom",
+      "fa": "پادشاهی مقره",
+      "wikidata": "Q829356",
+      "by": "curated"
+    },
     "Malawi": {
       "en": "Malawi",
       "fa": "مالاوی",
       "wikidata": "Q1020"
     },
+    "Malaya": {
+      "en": "Malaya",
+      "fa": "مالایا",
+      "wikidata": "Q2320075",
+      "by": "curated"
+    },
     "Malaysia": {
       "en": "Malaysia",
       "fa": "مالزی",
       "wikidata": "Q833"
+    },
+    "Mali Empire": {
+      "en": "Mali Empire",
+      "fa": "امپراتوری مالی",
+      "wikidata": "Q184536"
     },
     "Mali Federation": {
       "en": "Mali Federation",
@@ -1799,15 +4369,68 @@
       "fa": "مالت",
       "wikidata": "Q233"
     },
+    "Mamluk Dynasty": {
+      "en": "Mamluk Dynasty of Delhi",
+      "fa": "سلطنت مملوکی دهلی",
+      "wikidata": "Q847420",
+      "by": "curated"
+    },
+    "Mamluk Sultanate": {
+      "en": "Mamluk Sultanate",
+      "fa": "سلطنت مملوک مصر",
+      "wikidata": "Q282428",
+      "by": "curated"
+    },
     "Maratha Empire": {
       "en": "Maratha Empire",
       "fa": "امپراتوری مراتا",
       "wikidata": "Q83618"
     },
+    "Margraviate of Brandenburg": {
+      "en": "Margraviate of Brandenburg",
+      "fa": "مارک براندنبورگ",
+      "wikidata": "Q148499",
+      "by": "curated"
+    },
+    "Margraviate of Moravia": {
+      "en": "Margraviate of Moravia",
+      "fa": "مارک موراویا",
+      "wikidata": "Q2670751",
+      "by": "curated"
+    },
+    "Marinid Sultanate": {
+      "en": "Marinid Sultanate",
+      "fa": "مرینیان",
+      "wikidata": "Q582861"
+    },
     "Massina Empire": {
       "en": "Massina Empire",
       "fa": "امپراتوری ماسینا",
       "wikidata": "Q635394",
+      "by": "curated"
+    },
+    "Mataram Kingdom": {
+      "en": "Mataram Kingdom",
+      "fa": "پادشاهی ماتارام",
+      "wikidata": "Q402580",
+      "by": "curated"
+    },
+    "Mataram Sultanate": {
+      "en": "Mataram Sultanate",
+      "fa": "سلطان‌نشین ماتارام",
+      "wikidata": "Q402145",
+      "by": "curated"
+    },
+    "Maukhari Dynasty": {
+      "en": "Maukhari Dynasty",
+      "fa": "دودمان مائوخاری",
+      "wikidata": "Q12448145",
+      "by": "curated"
+    },
+    "Mauretania": {
+      "en": "Mauretania",
+      "fa": "موریتانیای باستان",
+      "wikidata": "Q309272",
       "by": "curated"
     },
     "Mauritania": {
@@ -1827,6 +4450,18 @@
       "wikidata": "Q14759030",
       "by": "curated"
     },
+    "Maurya Empire": {
+      "en": "Maurya Empire",
+      "fa": "امپراتوری مائوریا",
+      "wikidata": "Q62943",
+      "by": "curated"
+    },
+    "Mayan City-States": {
+      "en": "Maya city-states",
+      "fa": "دولت‌شهرهای مایا",
+      "wikidata": "Q28567",
+      "by": "curated"
+    },
     "Merina Kingdom": {
       "en": "Merina Kingdom",
       "fa": "پادشاهی مرینا",
@@ -1844,10 +4479,45 @@
       "fa": "مکزیک",
       "wikidata": "Q96"
     },
+    "Michoacán": {
+      "en": "Michoacán",
+      "fa": "میچوآکان",
+      "wikidata": "Q2605410",
+      "by": "curated"
+    },
     "Micronesia": {
       "en": "Micronesia",
       "fa": "میکرونزی",
       "wikidata": "Q702",
+      "by": "curated"
+    },
+    "Minaeans": {
+      "en": "Minaeans",
+      "fa": "دولت معین",
+      "wikidata": "Q1177379",
+      "by": "curated"
+    },
+    "Ming Dynasty": {
+      "en": "Ming Dynasty",
+      "fa": "دودمان مینگ",
+      "wikidata": "Q9903"
+    },
+    "Minyue": {
+      "en": "Minyue",
+      "fa": "مین‌یوئه",
+      "wikidata": "Q1936158",
+      "by": "curated"
+    },
+    "Moghulistan": {
+      "en": "Moghulistan",
+      "fa": "مغولستان جغتایی",
+      "wikidata": "Q1191125",
+      "by": "curated"
+    },
+    "Mongol Empire": {
+      "en": "Mongol Empire",
+      "fa": "امپراتوری مغول",
+      "wikidata": "Q12557",
       "by": "curated"
     },
     "Mongolia": {
@@ -1864,6 +4534,11 @@
       "en": "Montenegro",
       "fa": "مونتهنگرو",
       "wikidata": "Q236"
+    },
+    "Moravian Serbia": {
+      "en": "Moravian Serbia",
+      "fa": "صربستان موراویایی",
+      "wikidata": "Q2273304"
     },
     "Morocco": {
       "en": "Morocco",
@@ -1886,16 +4561,79 @@
       "wikidata": "Q3057606",
       "by": "curated"
     },
+    "Muzaffarids": {
+      "en": "Muzaffarids",
+      "fa": "مظفریان",
+      "wikidata": "Q877670"
+    },
+    "Mạc Dynasty": {
+      "en": "Mạc Dynasty",
+      "fa": "دودمان ماک",
+      "wikidata": "Q1317991",
+      "by": "curated"
+    },
+    "Nabataeans": {
+      "en": "Nabataeans",
+      "fa": "نبطیان",
+      "wikidata": "Q220594",
+      "by": "curated"
+    },
+    "Nabhani Dynasty": {
+      "en": "Nabhani Dynasty",
+      "fa": "نبهانیان",
+      "wikidata": "Q11938308",
+      "by": "curated"
+    },
+    "Najahid Dynasty": {
+      "en": "Najahid Dynasty",
+      "fa": "نجاحیان",
+      "wikidata": "Q1411866",
+      "by": "curated"
+    },
     "Nakhon Chiang Mai": {
       "en": "Chiang Mai",
       "fa": "چیانگ مای",
       "wikidata": "Q4202331",
       "by": "curated"
     },
+    "Namayan": {
+      "en": "Namayan",
+      "fa": "نامایان",
+      "wikidata": "Q4401026",
+      "by": "curated"
+    },
     "Namibia": {
       "en": "Namibia",
       "fa": "نامیبیا",
       "wikidata": "Q1030"
+    },
+    "Nanda Empire": {
+      "en": "Nanda Empire",
+      "fa": "امپراتوری ناندا",
+      "wikidata": "Q949268"
+    },
+    "Nanyue": {
+      "en": "Nanyue",
+      "fa": "نان‌یوئه",
+      "wikidata": "Q827040",
+      "by": "curated"
+    },
+    "Nanzan": {
+      "en": "Nanzan",
+      "fa": "نان‌زان",
+      "wikidata": "Q55522",
+      "by": "curated"
+    },
+    "Nanzhao": {
+      "en": "Nanzhao",
+      "fa": "نانژائو",
+      "wikidata": "Q1045322"
+    },
+    "Nara Japan": {
+      "en": "Nara Japan",
+      "fa": "ژاپن نارا",
+      "wikidata": "Q189178",
+      "by": "curated"
     },
     "Natalia Republic": {
       "en": "Natalia Republic",
@@ -1906,6 +4644,24 @@
       "en": "Nawab of Awadh",
       "fa": "نواب اود",
       "wikidata": "Q2614237"
+    },
+    "Nawabs of Bengal": {
+      "en": "Nawabs of Bengal",
+      "fa": "نواب‌های بنگال",
+      "wikidata": "Q4083684",
+      "by": "curated"
+    },
+    "Nayaks of Madurai": {
+      "en": "Nayaks of Madurai",
+      "fa": "نایک‌های مادورای",
+      "wikidata": "Q1530838",
+      "by": "curated"
+    },
+    "Nayaks of Thanjavur": {
+      "en": "Nayaks of Thanjavur",
+      "fa": "نایک‌های تانجاور",
+      "wikidata": "Q1588434",
+      "by": "curated"
     },
     "Nazi Germany": {
       "en": "Nazi Germany",
@@ -1933,6 +4689,12 @@
       "fa": "آنتیل هلند",
       "wikidata": "Q25227"
     },
+    "New France": {
+      "en": "New France",
+      "fa": "فرانسهٔ نو",
+      "wikidata": "Q170604",
+      "by": "curated"
+    },
     "New Granada": {
       "en": "New Granada",
       "fa": "نیو گرانادا",
@@ -1954,10 +4716,147 @@
       "fa": "دودمان نگوین",
       "wikidata": "Q6500483"
     },
+    "Nguyễn lords": {
+      "en": "Nguyễn lords",
+      "fa": "فرمانروایان نگوین",
+      "wikidata": "Q2301908",
+      "by": "curated"
+    },
+    "Ngô Dynasty": {
+      "en": "Ngô Dynasty",
+      "fa": "دودمان نگو",
+      "wikidata": "Q703919",
+      "by": "curated"
+    },
+    "Nizhny Novgorod": {
+      "en": "Nizhny Novgorod",
+      "fa": "نیژنی نووگورود",
+      "wikidata": "Q891"
+    },
+    "Nobatia": {
+      "en": "Nobatia",
+      "fa": "نوباتیا",
+      "wikidata": "Q568523",
+      "by": "curated"
+    },
+    "Nogai Horde": {
+      "en": "Nogai Horde",
+      "fa": "اردوی نوقای",
+      "wikidata": "Q631210"
+    },
+    "Norman England": {
+      "en": "Norman England",
+      "fa": "انگلستان نورمن",
+      "wikidata": "Q179876",
+      "by": "curated"
+    },
+    "Norman Italy": {
+      "en": "Norman Italy",
+      "fa": "ایتالیای نورمن",
+      "wikidata": "Q3715874",
+      "by": "curated"
+    },
+    "Norse": {
+      "en": "Norse",
+      "fa": "نورس‌ها",
+      "wikidata": "Q1211290",
+      "by": "curated"
+    },
+    "Norse Greenland": {
+      "en": "Norse Greenland",
+      "fa": "گرینلند نورس",
+      "wikidata": "Q582948",
+      "by": "curated"
+    },
     "North West Company": {
       "en": "North West Company",
       "fa": "شرکت شمال غرب",
       "wikidata": "Q1142049",
+      "by": "curated"
+    },
+    "Northern Fujiwara": {
+      "en": "Northern Fujiwara",
+      "fa": "فوجیوارای شمالی",
+      "wikidata": "Q1050942"
+    },
+    "Northern Liang": {
+      "en": "Northern Liang",
+      "fa": "لیانگ شمالی",
+      "wikidata": "Q1539360",
+      "by": "curated"
+    },
+    "Northern Qi": {
+      "en": "Northern Qi",
+      "fa": "چی شمالی",
+      "wikidata": "Q1143524"
+    },
+    "Northern Song": {
+      "en": "Northern Song",
+      "fa": "سونگ شمالی",
+      "wikidata": "Q7462",
+      "by": "curated"
+    },
+    "Northern Wei": {
+      "en": "Northern Wei",
+      "fa": "وی شمالی",
+      "wikidata": "Q875305"
+    },
+    "Northern Yuan": {
+      "en": "Northern Yuan",
+      "fa": "یوان شمالی",
+      "wikidata": "Q8959",
+      "by": "curated"
+    },
+    "Northern Zhou": {
+      "en": "Northern Zhou",
+      "fa": "ژوی شمالی",
+      "wikidata": "Q551067",
+      "by": "curated"
+    },
+    "Novgorod Republic": {
+      "en": "Novgorod Republic",
+      "fa": "جمهوری نووگورود",
+      "wikidata": "Q151536"
+    },
+    "Obotrites": {
+      "en": "Obotrites",
+      "fa": "اوبودریت‌ها",
+      "wikidata": "Q156108",
+      "by": "curated"
+    },
+    "Odrysian Kingdom": {
+      "en": "Odrysian Kingdom",
+      "fa": "پادشاهی ادروسی",
+      "wikidata": "Q870517",
+      "by": "curated"
+    },
+    "Oghuz Turks": {
+      "en": "Oghuz Turks",
+      "fa": "ترکان اغوز",
+      "wikidata": "Q2118293",
+      "by": "curated"
+    },
+    "Oirat Confederation": {
+      "en": "Oirat Confederation",
+      "fa": "اتحادیهٔ اویرات",
+      "wikidata": "Q4332415",
+      "by": "curated"
+    },
+    "Old Great Bulgaria": {
+      "en": "Old Great Bulgaria",
+      "fa": "بلغارستان بزرگ کهن",
+      "wikidata": "Q191484"
+    },
+    "Old Kingdom of Norway": {
+      "en": "Old Kingdom of Norway",
+      "fa": "پادشاهی نروژ",
+      "wikidata": "Q20",
+      "by": "curated"
+    },
+    "Olmec Civilization": {
+      "en": "Olmec Civilization",
+      "fa": "تمدن اولمک",
+      "wikidata": "Q135364",
       "by": "curated"
     },
     "Omani Slave Coast": {
@@ -1971,6 +4870,11 @@
       "fa": "اروگوئه",
       "wikidata": "Q77",
       "by": "curated"
+    },
+    "Ostrogothic Kingdom": {
+      "en": "Ostrogothic Kingdom",
+      "fa": "پادشاهی استروگوت‌ها",
+      "wikidata": "Q583038"
     },
     "Ottoman Empire": {
       "en": "Ottoman Empire",
@@ -1987,6 +4891,12 @@
       "fa": "امپراتوری اویو",
       "wikidata": "Q849623"
     },
+    "Pagan Kingdom": {
+      "en": "Pagan Kingdom",
+      "fa": "پادشاهی پاگان",
+      "wikidata": "Q888574",
+      "by": "curated"
+    },
     "Pahang Kingdom": {
       "en": "Pahang Kingdom",
       "fa": "پادشاهی پاهنگ",
@@ -1998,10 +4908,28 @@
       "fa": "دودمان پهلوی",
       "wikidata": "Q207991"
     },
+    "Pala Empire": {
+      "en": "Pala Empire",
+      "fa": "امپراتوری پالا",
+      "wikidata": "Q668412",
+      "by": "curated"
+    },
     "Palau": {
       "en": "Palau",
       "fa": "پالائو",
       "wikidata": "Q695"
+    },
+    "Pandya Dynasty": {
+      "en": "Pandya Dynasty",
+      "fa": "دودمان پاندیا",
+      "wikidata": "Q844910",
+      "by": "curated"
+    },
+    "Pandya Empire": {
+      "en": "Pandya Empire",
+      "fa": "امپراتوری پاندیا",
+      "wikidata": "Q844910",
+      "by": "curated"
     },
     "Panthay Rebellion": {
       "en": "Panthay Rebellion",
@@ -2014,6 +4942,11 @@
       "fa": "ایالات پاپی",
       "wikidata": "Q170174"
     },
+    "Paphlagonia": {
+      "en": "Paphlagonia",
+      "fa": "پافلاگونیا",
+      "wikidata": "Q622032"
+    },
     "Papua New Guinea": {
       "en": "Papua New Guinea",
       "fa": "پاپوآ گینه نو",
@@ -2023,6 +4956,34 @@
       "en": "Paraguay",
       "fa": "پاراگوئه",
       "wikidata": "Q733",
+      "by": "curated"
+    },
+    "Paramara Dynasty": {
+      "en": "Paramara Dynasty",
+      "fa": "دودمان پارامارا",
+      "wikidata": "Q7135130",
+      "by": "curated"
+    },
+    "Parthian Empire": {
+      "en": "Parthian Empire",
+      "fa": "شاهنشاهی اشکانی",
+      "wikidata": "Q1986139"
+    },
+    "Patani Kingdom": {
+      "en": "Patani Kingdom",
+      "fa": "پادشاهی پاتانی",
+      "wikidata": "Q584435"
+    },
+    "Patriarchate of Aquileia": {
+      "en": "Patriarchate of Aquileia",
+      "fa": "پاتریارک‌نشین آکویلیا",
+      "wikidata": "Q836894",
+      "by": "curated"
+    },
+    "Peloponnesian League": {
+      "en": "Peloponnesian League",
+      "fa": "اتحادیهٔ پلوپونزی",
+      "wikidata": "Q208742",
       "by": "curated"
     },
     "People's Democratic Republic of Algeria": {
@@ -2075,6 +5036,12 @@
       "fa": "جمهوری سوسیالیستی خلق آلبانی",
       "wikidata": "Q467864"
     },
+    "Perdiccas": {
+      "en": "Realm of Perdiccas",
+      "fa": "قلمرو پردیکاس",
+      "wikidata": "Q202113",
+      "by": "curated"
+    },
     "Poles": {
       "en": "Polish insurgents",
       "fa": "قیام لهستانی‌ها",
@@ -2096,6 +5063,12 @@
       "en": "Portugal",
       "fa": "پرتغال",
       "wikidata": "Q45",
+      "by": "curated"
+    },
+    "Portuguese Ceylon": {
+      "en": "Portuguese Ceylon",
+      "fa": "سیلان پرتغال",
+      "wikidata": "Q1709007",
       "by": "curated"
     },
     "Portuguese Colonies": {
@@ -2121,16 +5094,45 @@
       "fa": "شاهزادهنشین آبخازستان",
       "wikidata": "Q1760473"
     },
+    "Principality of Achaea": {
+      "en": "Principality of Achaea",
+      "fa": "شاهزاده‌نشین آخایا",
+      "wikidata": "Q332005",
+      "by": "curated"
+    },
     "Principality of Andorra": {
       "en": "Andorra",
       "fa": "آندورا",
       "wikidata": "Q228",
       "by": "curated"
     },
+    "Principality of Antioch": {
+      "en": "Principality of Antioch",
+      "fa": "شاهزاده‌نشین انطاکیه",
+      "wikidata": "Q235030"
+    },
     "Principality of Bulgaria": {
       "en": "Principality of Bulgaria",
       "fa": "شاهزادهنشین بلغارستان",
       "wikidata": "Q815731"
+    },
+    "Principality of Capua": {
+      "en": "Principality of Capua",
+      "fa": "شاهزاده‌نشین کاپوا",
+      "wikidata": "Q1280122",
+      "by": "curated"
+    },
+    "Principality of Chernigov": {
+      "en": "Principality of Chernigov",
+      "fa": "شاهزاده‌نشین چرنیگوف",
+      "wikidata": "Q1322662",
+      "by": "curated"
+    },
+    "Principality of Drutsk": {
+      "en": "Principality of Drutsk",
+      "fa": "شاهزاده‌نشین دروتسک",
+      "wikidata": "Q2596884",
+      "by": "curated"
     },
     "Principality of Guria": {
       "en": "Principality of Guria",
@@ -2138,10 +5140,40 @@
       "wikidata": "Q2195101",
       "by": "curated"
     },
+    "Principality of Halych": {
+      "en": "Principality of Halych",
+      "fa": "شاهزاده‌نشین هالیچ",
+      "wikidata": "Q3403551",
+      "by": "curated"
+    },
     "Principality of Hohenzollern-Sigmaringen": {
       "en": "Principality of Hohenzollern-Sigmaringen",
       "fa": "شاهزادهنشین هوهنتسولرن-زیگمارینگن",
       "wikidata": "Q157013"
+    },
+    "Principality of Hungary": {
+      "en": "Principality of Hungary",
+      "fa": "شاهزاده‌نشین مجارستان",
+      "wikidata": "Q2899771",
+      "by": "curated"
+    },
+    "Principality of Jersika": {
+      "en": "Principality of Jersika",
+      "fa": "شاهزاده‌نشین یرسیکا",
+      "wikidata": "Q1687929",
+      "by": "curated"
+    },
+    "Principality of Kiev": {
+      "en": "Principality of Kiev",
+      "fa": "شاهزاده‌نشین کی‌یف",
+      "wikidata": "Q1483430",
+      "by": "curated"
+    },
+    "Principality of Koknese": {
+      "en": "Principality of Koknese",
+      "fa": "شاهزاده‌نشین کوکنسه",
+      "wikidata": "Q2502248",
+      "by": "curated"
     },
     "Principality of Liechtenstein": {
       "en": "Liechtenstein",
@@ -2158,6 +5190,12 @@
       "en": "Principality of Mingrelia",
       "fa": "شاهزاده‌نشین مینگرلی",
       "wikidata": "Q2907860",
+      "by": "curated"
+    },
+    "Principality of Minsk": {
+      "en": "Principality of Minsk",
+      "fa": "شاهزاده‌نشین مینسک",
+      "wikidata": "Q2662372",
       "by": "curated"
     },
     "Principality of Moldavia": {
@@ -2177,6 +5215,29 @@
       "fa": "شاهزادهنشین مونتهنگرو",
       "wikidata": "Q779011"
     },
+    "Principality of Orange": {
+      "en": "Principality of Orange",
+      "fa": "شاهزاده‌نشین اورانژ",
+      "wikidata": "Q2281221"
+    },
+    "Principality of Peremyshl": {
+      "en": "Principality of Peremyshl",
+      "fa": "شاهزاده‌نشین پرمیشل",
+      "wikidata": "Q4350658",
+      "by": "curated"
+    },
+    "Principality of Pereyaslavl": {
+      "en": "Principality of Pereyaslavl",
+      "fa": "شاهزاده‌نشین پریاسلاول",
+      "wikidata": "Q1261908",
+      "by": "curated"
+    },
+    "Principality of Polotsky": {
+      "en": "Principality of Polotsk",
+      "fa": "شاهزاده‌نشین پولوتسک",
+      "wikidata": "Q517333",
+      "by": "curated"
+    },
     "Principality of Regensberg": {
       "en": "Principality of Regensburg",
       "fa": "شاهزاده‌نشین رگنسبورگ",
@@ -2188,15 +5249,85 @@
       "fa": "شاهزادهنشین رویس-گرا",
       "wikidata": "Q639100"
     },
+    "Principality of Rostov-Suzdal": {
+      "en": "Principality of Rostov-Suzdal",
+      "fa": "شاهزاده‌نشین روستوف-سوزدال",
+      "wikidata": "Q83546",
+      "by": "curated"
+    },
+    "Principality of Ryazan": {
+      "en": "Principality of Ryazan",
+      "fa": "شاهزاده‌نشین ریازان",
+      "wikidata": "Q269109"
+    },
+    "Principality of Salerno": {
+      "en": "Principality of Salerno",
+      "fa": "شاهزاده‌نشین سالرنو",
+      "wikidata": "Q1065299",
+      "by": "curated"
+    },
     "Principality of Serbia": {
       "en": "Principality of Serbia",
       "fa": "شاهزادهنشین صربستان",
       "wikidata": "Q684030"
     },
+    "Principality of Smolensk": {
+      "en": "Principality of Smolensk",
+      "fa": "شاهزاده‌نشین اسمولنسک",
+      "wikidata": "Q1483495",
+      "by": "curated"
+    },
     "Principality of Svaneti": {
       "en": "Principality of Svaneti",
       "fa": "شاهزادهنشین سوانتی",
       "wikidata": "Q2919545"
+    },
+    "Principality of Terebovlia": {
+      "en": "Principality of Terebovlia",
+      "fa": "شاهزاده‌نشین تربوولیا",
+      "wikidata": "Q680530",
+      "by": "curated"
+    },
+    "Principality of Theodoro": {
+      "en": "Principality of Theodoro",
+      "fa": "شاهزاده‌نشین تئودورو",
+      "wikidata": "Q874954"
+    },
+    "Principality of Turov and Pinsk": {
+      "en": "Principality of Turov and Pinsk",
+      "fa": "شاهزاده‌نشین توروف و پینسک",
+      "wikidata": "Q671362",
+      "by": "curated"
+    },
+    "Principality of Tver": {
+      "en": "Principality of Tver",
+      "fa": "شاهزاده‌نشین تور (روسیه)",
+      "wikidata": "Q163268",
+      "by": "curated"
+    },
+    "Principality of Valona": {
+      "en": "Principality of Valona",
+      "fa": "شاهزاده‌نشین والونا",
+      "wikidata": "Q7245121",
+      "by": "curated"
+    },
+    "Principality of Valona and Kanina": {
+      "en": "Principality of Valona and Kanina",
+      "fa": "شاهزاده‌نشین والونا و کانینا",
+      "wikidata": "Q7245121",
+      "by": "curated"
+    },
+    "Principality of Vladimir-Suzdal": {
+      "en": "Principality of Vladimir-Suzdal",
+      "fa": "شاهزاده‌نشین ولادیمیر-سوزدال",
+      "wikidata": "Q83546",
+      "by": "curated"
+    },
+    "Principality of Volhynia": {
+      "en": "Principality of Volhynia",
+      "fa": "شاهزاده‌نشین ولهینیا",
+      "wikidata": "Q680472",
+      "by": "curated"
     },
     "Principality of Waldeck and Pyrmont": {
       "en": "Principality of Waldeck and Pyrmont",
@@ -2209,15 +5340,77 @@
       "wikidata": "Q389004",
       "by": "curated"
     },
+    "Prome Kingdom": {
+      "en": "Prome Kingdom",
+      "fa": "پادشاهی پروم",
+      "wikidata": "Q13576027",
+      "by": "curated"
+    },
+    "Protectorate of the Western Regions": {
+      "en": "Protectorate of the Western Regions",
+      "fa": "تحت‌الحمایگی مناطق غربی",
+      "wikidata": "Q911440",
+      "by": "curated"
+    },
+    "Pskov Republic": {
+      "en": "Pskov Republic",
+      "fa": "جمهوری پسکوف",
+      "wikidata": "Q317078"
+    },
+    "Ptolemaic Kingdom": {
+      "en": "Ptolemaic Kingdom",
+      "fa": "پادشاهی بطلمیوسی",
+      "wikidata": "Q2320005",
+      "by": "curated"
+    },
+    "Puebloans - Aztec Regional System": {
+      "en": "Puebloans - Aztec Regional System",
+      "fa": "پوئبلوها (آزتک روئینز)",
+      "wikidata": "Q478805",
+      "by": "curated"
+    },
+    "Puebloans - Chaco Regional System": {
+      "en": "Puebloans - Chaco Regional System",
+      "fa": "پوئبلوها (چاکو)",
+      "wikidata": "Q478805",
+      "by": "curated"
+    },
+    "Pyu City-States": {
+      "en": "Pyu city-states",
+      "fa": "دولت‌شهرهای پیو",
+      "wikidata": "Q1627675"
+    },
     "Qajar Dynasty": {
       "en": "Qajar Dynasty",
       "fa": "دودمان قاجار",
       "wikidata": "Q189326"
     },
+    "Qara Qoyunlu": {
+      "en": "Qara Qoyunlu",
+      "fa": "قره‌قویونلو",
+      "wikidata": "Q324470"
+    },
+    "Qarmatians": {
+      "en": "Qarmatians",
+      "fa": "قرمطیان",
+      "wikidata": "Q138803"
+    },
+    "Qasim Khanate": {
+      "en": "Qasim Khanate",
+      "fa": "خانات قاسم",
+      "wikidata": "Q836169",
+      "by": "curated"
+    },
     "Qasimids": {
       "en": "Qasimid Yemen",
       "fa": "یمن قاسمی",
       "wikidata": "Q5261548",
+      "by": "curated"
+    },
+    "Qataban": {
+      "en": "Qataban",
+      "fa": "قتبان",
+      "wikidata": "Q748595",
       "by": "curated"
     },
     "Qatar": {
@@ -2231,10 +5424,56 @@
       "wikidata": "Q846",
       "by": "curated"
     },
+    "Qi": {
+      "en": "State of Qi",
+      "fa": "دولت چی",
+      "wikidata": "Q837855",
+      "by": "curated"
+    },
+    "Qin": {
+      "en": "State of Qin",
+      "fa": "دولت چین (چین باستان)",
+      "wikidata": "Q34756",
+      "by": "curated"
+    },
     "Qing Dynasty": {
       "en": "Qing Dynasty",
       "fa": "دودمان چینگ",
       "wikidata": "Q8733"
+    },
+    "Qocho Kingdom": {
+      "en": "Qocho Kingdom",
+      "fa": "پادشاهی قوچو",
+      "wikidata": "Q2662180",
+      "by": "curated"
+    },
+    "Rajahnate of Cebu": {
+      "en": "Rajahnate of Cebu",
+      "fa": "راجه‌نشین سبو",
+      "wikidata": "Q4401071",
+      "by": "curated"
+    },
+    "Ramadanid Emirate": {
+      "en": "Ramadanid Emirate",
+      "fa": "رمضانیان",
+      "wikidata": "Q2261321"
+    },
+    "Rashidun Caliphate": {
+      "en": "Rashidun Caliphate",
+      "fa": "خلافت راشدین",
+      "wikidata": "Q12490507"
+    },
+    "Rashtrakuta Dynasty": {
+      "en": "Rashtrakuta Dynasty",
+      "fa": "دودمان راشتراکوتا",
+      "wikidata": "Q856691",
+      "by": "curated"
+    },
+    "Rasulid Dynasty": {
+      "en": "Rasulid Dynasty",
+      "fa": "رسولیان",
+      "wikidata": "Q2132267",
+      "by": "curated"
     },
     "Rattanakosin Kingdom": {
       "en": "Siam",
@@ -2251,6 +5490,12 @@
       "en": "Albania",
       "fa": "آلبانی",
       "wikidata": "Q222",
+      "by": "curated"
+    },
+    "Republic of Amalfi": {
+      "en": "Republic of Amalfi",
+      "fa": "جمهوری آمالفی",
+      "wikidata": "Q686312",
       "by": "curated"
     },
     "Republic of Armenia": {
@@ -2353,12 +5598,6 @@
       "wikidata": "Q800",
       "by": "curated"
     },
-    "Republic of Côte d'Ivoire": {
-      "en": "Côte d’Ivoire",
-      "fa": "ساحل عاج",
-      "wikidata": "Q1008",
-      "by": "curated"
-    },
     "Republic of Croatia": {
       "en": "Croatia",
       "fa": "کرواسی",
@@ -2375,6 +5614,12 @@
       "en": "Cyprus",
       "fa": "قبرس",
       "wikidata": "Q229",
+      "by": "curated"
+    },
+    "Republic of Côte d'Ivoire": {
+      "en": "Côte d’Ivoire",
+      "fa": "ساحل عاج",
+      "wikidata": "Q1008",
       "by": "curated"
     },
     "Republic of Djibouti": {
@@ -2412,6 +5657,11 @@
       "fa": "فنلاند",
       "wikidata": "Q33",
       "by": "curated"
+    },
+    "Republic of Florence": {
+      "en": "Republic of Florence",
+      "fa": "جمهوری فلورانس",
+      "wikidata": "Q148540"
     },
     "Republic of Genoa": {
       "en": "Republic of Genoa",
@@ -2553,6 +5803,11 @@
       "wikidata": "Q419",
       "by": "curated"
     },
+    "Republic of Pisa": {
+      "en": "Republic of Pisa",
+      "fa": "جمهوری پیزا",
+      "wikidata": "Q1365493"
+    },
     "Republic of Poland": {
       "en": "Poland",
       "fa": "لهستان",
@@ -2623,40 +5878,10 @@
       "fa": "جمهوری تگزاس",
       "wikidata": "Q170588"
     },
-    "Republic of the Congo": {
-      "en": "Republic of the Congo",
-      "fa": "جمهوری کنگو",
-      "wikidata": "Q971",
-      "by": "curated"
-    },
     "Republic of The Gambia": {
       "en": "The Gambia",
       "fa": "گامبیا",
       "wikidata": "Q1005",
-      "by": "curated"
-    },
-    "Republic of the Niger": {
-      "en": "Niger",
-      "fa": "نیجر",
-      "wikidata": "Q1032",
-      "by": "curated"
-    },
-    "Republic of the Philippines": {
-      "en": "Philippines",
-      "fa": "فیلیپین",
-      "wikidata": "Q928",
-      "by": "curated"
-    },
-    "Republic of the Rif": {
-      "en": "Republic of the Rif",
-      "fa": "جمهوری ریف",
-      "wikidata": "Q37102",
-      "by": "curated"
-    },
-    "Republic of the Rio Grande": {
-      "en": "Republic of the Rio Grande",
-      "fa": "جمهوری ریو گرانده",
-      "wikidata": "Q2014442",
       "by": "curated"
     },
     "Republic of Trinidad and Tobago": {
@@ -2711,6 +5936,36 @@
       "wikidata": "Q954",
       "by": "curated"
     },
+    "Republic of the Congo": {
+      "en": "Republic of the Congo",
+      "fa": "جمهوری کنگو",
+      "wikidata": "Q971",
+      "by": "curated"
+    },
+    "Republic of the Niger": {
+      "en": "Niger",
+      "fa": "نیجر",
+      "wikidata": "Q1032",
+      "by": "curated"
+    },
+    "Republic of the Philippines": {
+      "en": "Philippines",
+      "fa": "فیلیپین",
+      "wikidata": "Q928",
+      "by": "curated"
+    },
+    "Republic of the Rif": {
+      "en": "Republic of the Rif",
+      "fa": "جمهوری ریف",
+      "wikidata": "Q37102",
+      "by": "curated"
+    },
+    "Republic of the Rio Grande": {
+      "en": "Republic of the Rio Grande",
+      "fa": "جمهوری ریو گرانده",
+      "wikidata": "Q2014442",
+      "by": "curated"
+    },
     "Republics of the Soviet Union": {
       "en": "Soviet republics",
       "fa": "جمهوری‌های شوروی",
@@ -2728,22 +5983,38 @@
       "wikidata": "Q3503553",
       "by": "curated"
     },
-    "Río de la Plata": {
-      "en": "United Provinces of the Río de la Plata",
-      "fa": "استان‌های متحد ریو د لا پلاتا",
-      "wikidata": "Q738144",
-      "by": "curated"
-    },
     "Riograndense Republic": {
       "en": "Riograndense Republic",
       "fa": "جمهوری ریوگراندنسه",
       "wikidata": "Q162192",
       "by": "curated"
     },
+    "Ripuarian Franks": {
+      "en": "Ripuarian Franks",
+      "fa": "فرانک‌های رَینی",
+      "wikidata": "Q316860",
+      "by": "curated"
+    },
+    "Roman Empire": {
+      "en": "Roman Empire",
+      "fa": "امپراتوری روم",
+      "wikidata": "Q2277"
+    },
+    "Roman Republic": {
+      "en": "Roman Republic",
+      "fa": "جمهوری روم",
+      "wikidata": "Q17167"
+    },
     "Romania": {
       "en": "Romania",
       "fa": "رومانی",
       "wikidata": "Q218"
+    },
+    "Rouran Khaganate": {
+      "en": "Rouran Khaganate",
+      "fa": "خاقانات روران",
+      "wikidata": "Q155361",
+      "by": "curated"
     },
     "Russian Empire": {
       "en": "Russian Empire",
@@ -2759,6 +6030,50 @@
       "en": "Russian-occupied territories",
       "fa": "سرزمین‌های زیر اشغال روسیه",
       "wikidata": "Q106809413",
+      "by": "curated"
+    },
+    "Rustamid Dynasty": {
+      "en": "Rustamid Dynasty",
+      "fa": "رستمیان",
+      "wikidata": "Q940123"
+    },
+    "Ryazan": {
+      "en": "Ryazan",
+      "fa": "شاهزاده‌نشین ریازان",
+      "wikidata": "Q269109"
+    },
+    "Ryukyu Kingdom": {
+      "en": "Ryukyu Kingdom",
+      "fa": "پادشاهی ریوکیو",
+      "wikidata": "Q28025"
+    },
+    "Río de la Plata": {
+      "en": "United Provinces of the Río de la Plata",
+      "fa": "استان‌های متحد ریو د لا پلاتا",
+      "wikidata": "Q738144",
+      "by": "curated"
+    },
+    "Saadi Sultanate": {
+      "en": "Saadi Sultanate",
+      "fa": "سعدیان",
+      "wikidata": "Q1136188"
+    },
+    "Sabaeans": {
+      "en": "Sabaeans",
+      "fa": "سبا",
+      "wikidata": "Q216068",
+      "by": "curated"
+    },
+    "Safavid Dynasty": {
+      "en": "Safavid Dynasty",
+      "fa": "ایران صفوی",
+      "wikidata": "Q161205",
+      "by": "curated"
+    },
+    "Sagaing Kingdom": {
+      "en": "Sagaing Kingdom",
+      "fa": "پادشاهی ساگاینگ",
+      "wikidata": "Q3446223",
       "by": "curated"
     },
     "Saint Kitts": {
@@ -2784,10 +6099,50 @@
       "wikidata": "Q861551",
       "by": "curated"
     },
-    "São Tomé and Príncipe": {
-      "en": "São Tomé and Príncipe",
-      "fa": "سائوتومه و پرنسیپ",
-      "wikidata": "Q1039"
+    "Salian Franks": {
+      "en": "Salian Franks",
+      "fa": "فرانک‌های سالی",
+      "wikidata": "Q939852",
+      "by": "curated"
+    },
+    "Samanid Empire": {
+      "en": "Samanid Empire",
+      "fa": "سامانیان",
+      "wikidata": "Q12150341",
+      "by": "curated"
+    },
+    "Samo's Empire": {
+      "en": "Samo's Empire",
+      "fa": "قلمرو سامو",
+      "wikidata": "Q149427",
+      "by": "curated"
+    },
+    "Samtskhe-Saatabago": {
+      "en": "Samtskhe-Saatabago",
+      "fa": "سامتسخه-ساآتاباگو",
+      "wikidata": "Q2029317",
+      "by": "curated"
+    },
+    "Samudera Pasai Sultanate": {
+      "en": "Samudera Pasai Sultanate",
+      "fa": "سلطان‌نشین پاسای",
+      "wikidata": "Q3284315"
+    },
+    "Sarbadars": {
+      "en": "Sarbadars",
+      "fa": "سربداران",
+      "wikidata": "Q1931074"
+    },
+    "Sasanian Empire": {
+      "en": "Sasanian Empire",
+      "fa": "شاهنشاهی ساسانی",
+      "wikidata": "Q83891"
+    },
+    "Satavahana Dynasty": {
+      "en": "Satavahana Dynasty",
+      "fa": "دودمان ساتواهنه",
+      "wikidata": "Q5257",
+      "by": "curated"
     },
     "Saxe-Altenburg": {
       "en": "Saxe-Altenburg",
@@ -2799,10 +6154,28 @@
       "fa": "ساکس-کوبورگ و گوتا",
       "wikidata": "Q3462133"
     },
+    "Scandinavian minor kingdoms": {
+      "en": "Scandinavian minor kingdoms",
+      "fa": "پادشاهی‌های کوچک اسکاندیناوی",
+      "wikidata": "Q1275225",
+      "by": "curated"
+    },
     "Schwarzburg-Rudolstadt": {
       "en": "Schwarzburg-Rudolstadt",
       "fa": "شاهزادهنشین شوارتسبورگ-رودولشتات",
       "wikidata": "Q695316"
+    },
+    "Scythia": {
+      "en": "Scythia",
+      "fa": "سکاها",
+      "wikidata": "Q131802",
+      "by": "curated"
+    },
+    "Second Bulgarian Empire": {
+      "en": "Second Bulgarian Empire",
+      "fa": "امپراتوری دوم بلغارستان",
+      "wikidata": "Q420759",
+      "by": "curated"
     },
     "Second Empire of Haiti": {
       "en": "Haiti",
@@ -2847,6 +6220,24 @@
       "wikidata": "Q146885",
       "by": "curated"
     },
+    "Seleucid Empire": {
+      "en": "Seleucid Empire",
+      "fa": "امپراتوری سلوکی",
+      "wikidata": "Q93180",
+      "by": "curated"
+    },
+    "Seljuk Dynasty": {
+      "en": "Seljuk Dynasty",
+      "fa": "سلجوقیان",
+      "wikidata": "Q3708255",
+      "by": "curated"
+    },
+    "Sena Dynasty": {
+      "en": "Sena Dynasty",
+      "fa": "دودمان سنا",
+      "wikidata": "Q2428714",
+      "by": "curated"
+    },
     "Septinsular Republic": {
       "en": "Septinsular Republic",
       "fa": "جمهوری جزایر سبعه مجتمعه",
@@ -2862,10 +6253,37 @@
       "fa": "سیشل",
       "wikidata": "Q1042"
     },
+    "Shan States": {
+      "en": "Shan States",
+      "fa": "دولت‌های شان",
+      "wikidata": "Q4765854",
+      "by": "curated"
+    },
     "Sharifian Empire": {
       "en": "Morocco",
       "fa": "مراکش",
       "wikidata": "Q12183875",
+      "by": "curated"
+    },
+    "Shaybanids": {
+      "en": "Shaybanids",
+      "fa": "شیبانیان",
+      "wikidata": "Q856361"
+    },
+    "Shirvan": {
+      "en": "Shirvan",
+      "fa": "شیروان",
+      "wikidata": "Q638064"
+    },
+    "Shunga Empire": {
+      "en": "Shunga Empire",
+      "fa": "امپراتوری شونگا",
+      "wikidata": "Q651377"
+    },
+    "Shunten Dynasty": {
+      "en": "Shunten Dynasty",
+      "fa": "دودمان شونتن",
+      "wikidata": "Q6151113",
       "by": "curated"
     },
     "Sierra Leone#Q1044": {
@@ -2891,10 +6309,40 @@
       "fa": "امپراتوری سیک",
       "wikidata": "Q83572"
     },
+    "Silla": {
+      "en": "Silla",
+      "fa": "سیلا",
+      "wikidata": "Q28456",
+      "by": "curated"
+    },
+    "Sind-Habbari Dynasty": {
+      "en": "Sind-Habbari Dynasty",
+      "fa": "هباریان سند",
+      "wikidata": "Q5636647",
+      "by": "curated"
+    },
+    "Sind-Samma Dynasty": {
+      "en": "Sind-Samma Dynasty",
+      "fa": "سمّه‌های سند",
+      "wikidata": "Q27260",
+      "by": "curated"
+    },
+    "Singhasari": {
+      "en": "Singhasari",
+      "fa": "سینگاساری",
+      "wikidata": "Q2060657",
+      "by": "curated"
+    },
     "Sint Maarten": {
       "en": "Sint Maarten",
       "fa": "سینت مارتن",
       "wikidata": "Q26273"
+    },
+    "Sloboda Ukraine": {
+      "en": "Sloboda Ukraine",
+      "fa": "اوکراین اسلوبودا",
+      "wikidata": "Q598570",
+      "by": "curated"
     },
     "Slovakia": {
       "en": "Slovakia",
@@ -2927,6 +6375,18 @@
       "fa": "جزایر سلیمان",
       "wikidata": "Q685"
     },
+    "Song": {
+      "en": "State of Song",
+      "fa": "دولت سونگ",
+      "wikidata": "Q1065073",
+      "by": "curated"
+    },
+    "Songhai Empire": {
+      "en": "Songhai Empire",
+      "fa": "امپراتوری سونگهای",
+      "wikidata": "Q202687",
+      "by": "curated"
+    },
     "South Africa": {
       "en": "South Africa",
       "fa": "آفریقای جنوبی",
@@ -2941,6 +6401,42 @@
       "en": "South Sudan",
       "fa": "سودان جنوبی",
       "wikidata": "Q958"
+    },
+    "Southern Chu": {
+      "en": "Southern Chu",
+      "fa": "چوی جنوبی",
+      "wikidata": "Q1192347",
+      "by": "curated"
+    },
+    "Southern Han": {
+      "en": "Southern Han",
+      "fa": "هان جنوبی",
+      "wikidata": "Q1198071",
+      "by": "curated"
+    },
+    "Southern Liang": {
+      "en": "Southern Liang",
+      "fa": "لیانگ جنوبی",
+      "wikidata": "Q1330290",
+      "by": "curated"
+    },
+    "Southern Qi": {
+      "en": "Southern Qi",
+      "fa": "چی جنوبی",
+      "wikidata": "Q62456",
+      "by": "curated"
+    },
+    "Southern Song": {
+      "en": "Southern Song",
+      "fa": "سونگ جنوبی",
+      "wikidata": "Q7462",
+      "by": "curated"
+    },
+    "Southern Wu": {
+      "en": "Southern Wu",
+      "fa": "ووی جنوبی",
+      "wikidata": "Q1323195",
+      "by": "curated"
     },
     "Spanish Empire": {
       "en": "Spanish colonies",
@@ -2958,6 +6454,12 @@
       "en": "Sri Lanka",
       "fa": "سریلانکا",
       "wikidata": "Q854"
+    },
+    "Srivijaya": {
+      "en": "Srivijaya",
+      "fa": "سریویجایا",
+      "wikidata": "Q234197",
+      "by": "curated"
     },
     "State of Eritrea": {
       "en": "Eritrea",
@@ -2989,6 +6491,18 @@
       "wikidata": "Q846",
       "by": "curated"
     },
+    "Strathclyde": {
+      "en": "Strathclyde",
+      "fa": "استراتکلاید",
+      "wikidata": "Q225890",
+      "by": "curated"
+    },
+    "Sukhothai Kingdom": {
+      "en": "Sukhothai Kingdom",
+      "fa": "پادشاهی سوکوتای",
+      "wikidata": "Q863279",
+      "by": "curated"
+    },
     "Sultan of Yogyakarta": {
       "en": "Sultanate of Yogyakarta",
       "fa": "سلطان‌نشین یوگیاکارتا",
@@ -3010,6 +6524,12 @@
       "en": "Sultanate of Banten",
       "fa": "سلطاننشین بانتن",
       "wikidata": "Q734867"
+    },
+    "Sultanate of Bengal": {
+      "en": "Sultanate of Bengal",
+      "fa": "سلطان‌نشین بنگال",
+      "wikidata": "Q4083686",
+      "by": "curated"
     },
     "Sultanate of Bima": {
       "en": "Sultanate of Bima",
@@ -3034,10 +6554,22 @@
       "wikidata": "Q921",
       "by": "curated"
     },
+    "Sultanate of Cirebon": {
+      "en": "Sultanate of Cirebon",
+      "fa": "سلطان‌نشین چیربون",
+      "wikidata": "Q2077648",
+      "by": "curated"
+    },
     "Sultanate of Darfur": {
       "en": "Sultanate of Darfur",
       "fa": "سلطاننشین دارفور",
       "wikidata": "Q1474791"
+    },
+    "Sultanate of Gowa": {
+      "en": "Sultanate of Gowa",
+      "fa": "سلطان‌نشین گوا",
+      "wikidata": "Q1408641",
+      "by": "curated"
     },
     "Sultanate of Hobyo": {
       "en": "Sultanate of Hobyo",
@@ -3073,6 +6605,11 @@
       "wikidata": "Q248572",
       "by": "curated"
     },
+    "Sultanate of Malacca": {
+      "en": "Sultanate of Malacca",
+      "fa": "سلطان‌نشین ملاکا",
+      "wikidata": "Q46652"
+    },
     "Sultanate of Mempawah": {
       "en": "Sultanate of Mempawah",
       "fa": "سلطان‌نشین مپاوا",
@@ -3100,6 +6637,12 @@
       "en": "Sultanate of Perak",
       "fa": "سلطان‌نشین پراک",
       "wikidata": "Q2649311",
+      "by": "curated"
+    },
+    "Sultanate of Rum": {
+      "en": "Sultanate of Rum",
+      "fa": "سلجوقیان روم",
+      "wikidata": "Q975405",
       "by": "curated"
     },
     "Sultanate of Sambaliung": {
@@ -3141,6 +6684,12 @@
       "fa": "سلطاننشین زنگبار",
       "wikidata": "Q157904"
     },
+    "Sunda Kingdom": {
+      "en": "Sunda Kingdom",
+      "fa": "پادشاهی سوندا",
+      "wikidata": "Q1469742",
+      "by": "curated"
+    },
     "Surakarta Sunanate": {
       "en": "Surakarta Sunanate",
       "fa": "سوراکارتا",
@@ -3152,6 +6701,11 @@
       "fa": "سوازیلند",
       "wikidata": "Q1050",
       "by": "curated"
+    },
+    "Swedish Empire": {
+      "en": "Swedish Empire",
+      "fa": "امپراتوری سوئد",
+      "wikidata": "Q215443"
     },
     "Swiss Confederation": {
       "en": "Switzerland",
@@ -3171,16 +6725,74 @@
       "wikidata": "Q42759",
       "by": "curated"
     },
+    "São Tomé and Príncipe": {
+      "en": "São Tomé and Príncipe",
+      "fa": "سائوتومه و پرنسیپ",
+      "wikidata": "Q1039"
+    },
+    "Tahirid Sultanate": {
+      "en": "Tahirid Sultanate",
+      "fa": "طاهریان یمن",
+      "wikidata": "Q2342941",
+      "by": "curated"
+    },
+    "Taifa of Albarracín": {
+      "en": "Taifa of Albarracín",
+      "fa": "طایفهٔ البراسین",
+      "wikidata": "Q2060937",
+      "by": "curated"
+    },
+    "Taifa of Alpuente": {
+      "en": "Taifa of Alpuente",
+      "fa": "طایفهٔ البونت",
+      "wikidata": "Q2670895",
+      "by": "curated"
+    },
+    "Taifa of Dénia": {
+      "en": "Taifa of Dénia",
+      "fa": "طایفهٔ دانیه",
+      "wikidata": "Q252323",
+      "by": "curated"
+    },
+    "Taifa of Tortosa": {
+      "en": "Taifa of Tortosa",
+      "fa": "طایفهٔ طرطوشه",
+      "wikidata": "Q605930",
+      "by": "curated"
+    },
+    "Taifa of Zaragoza": {
+      "en": "Taifa of Zaragoza",
+      "fa": "طایفهٔ سرقسطه",
+      "wikidata": "Q33061",
+      "by": "curated"
+    },
     "Taiping Heavenly Kingdom": {
       "en": "Taiping Heavenly Kingdom",
       "fa": "پادشاهی آسمانی تایپینگ",
       "wikidata": "Q3486676",
       "by": "curated"
     },
+    "Takrur": {
+      "en": "Takrur",
+      "fa": "تکرور",
+      "wikidata": "Q2272880",
+      "by": "curated"
+    },
     "Talpur Dynasty": {
       "en": "Talpur Dynasty",
       "fa": "سلطنت تالپور",
       "wikidata": "Q19569014"
+    },
+    "Tamna": {
+      "en": "Tamna",
+      "fa": "تامنا",
+      "wikidata": "Q28057",
+      "by": "curated"
+    },
+    "Tang Dynasty": {
+      "en": "Tang Dynasty",
+      "fa": "دودمان تانگ",
+      "wikidata": "Q9683"
     },
     "Tangier International Zone": {
       "en": "Tangier International Zone",
@@ -3193,11 +6805,28 @@
       "fa": "تانزانیا",
       "wikidata": "Q924"
     },
-    "Tây Sơn Dynasty": {
-      "en": "Tây Sơn Dynasty",
-      "fa": "دودمان تای سون",
-      "wikidata": "Q1034173",
+    "Tarumanagara": {
+      "en": "Tarumanagara",
+      "fa": "تاروماناگارا",
+      "wikidata": "Q2247225",
       "by": "curated"
+    },
+    "Teng": {
+      "en": "State of Teng",
+      "fa": "دولت تنگ",
+      "wikidata": "Q1356151",
+      "by": "curated"
+    },
+    "Tenochtitlan": {
+      "en": "Tenochtitlan",
+      "fa": "تنوچتیتلان",
+      "wikidata": "Q13695",
+      "by": "curated"
+    },
+    "Teotihuacan": {
+      "en": "Teotihuacan",
+      "fa": "تئوتیئواکان",
+      "wikidata": "Q172613"
     },
     "Territory of Papua and New Guinea": {
       "en": "Territory of Papua and New Guinea",
@@ -3205,11 +6834,27 @@
       "wikidata": "Q2301972",
       "by": "curated"
     },
+    "Teutonic Order": {
+      "en": "Teutonic Order",
+      "fa": "شوالیه‌های توتونی",
+      "wikidata": "Q48189",
+      "by": "curated"
+    },
+    "Texcoco": {
+      "en": "Texcoco",
+      "fa": "تتسکوکو",
+      "wikidata": "Q2047652"
+    },
     "Thanjavur Maratha Kingdom": {
       "en": "Thanjavur Maratha Kingdom",
       "fa": "پادشاهی مراتای تنجاور",
       "wikidata": "Q3530610",
       "by": "curated"
+    },
+    "Thessaly": {
+      "en": "Thessaly",
+      "fa": "تسالی",
+      "wikidata": "Q166919"
     },
     "Third Hellenic Republic": {
       "en": "Third Hellenic Republic",
@@ -3220,6 +6865,12 @@
       "en": "Emirate of Nejd (Saudi)",
       "fa": "امارت نجد",
       "wikidata": "Q2011891",
+      "by": "curated"
+    },
+    "Thracian Kingdom": {
+      "en": "Thracian Kingdom",
+      "fa": "پادشاهی تراکیه",
+      "wikidata": "Q104834466",
       "by": "curated"
     },
     "Tibet#Q2444884": {
@@ -3234,6 +6885,23 @@
       "wikidata": "Q521263",
       "by": "curated"
     },
+    "Tibetan Empire": {
+      "en": "Tibetan Empire",
+      "fa": "امپراتوری تبت",
+      "wikidata": "Q2431480"
+    },
+    "Tibetans": {
+      "en": "Tibetans",
+      "fa": "تبتی‌ها",
+      "wikidata": "Q187985",
+      "by": "curated"
+    },
+    "Timurid Empire": {
+      "en": "Timurid Empire",
+      "fa": "تیموریان",
+      "wikidata": "Q484195",
+      "by": "curated"
+    },
     "Togo": {
       "en": "Togo",
       "fa": "توگو",
@@ -3244,10 +6912,51 @@
       "fa": "شوگونسالاری توکوگاوا",
       "wikidata": "Q205662"
     },
+    "Toltec": {
+      "en": "Toltec",
+      "fa": "تولتک‌ها",
+      "wikidata": "Q187897",
+      "by": "curated"
+    },
+    "Tondo": {
+      "en": "Tondo",
+      "fa": "توندو",
+      "wikidata": "Q1642472",
+      "by": "curated"
+    },
+    "Toungoo Dynasty": {
+      "en": "Toungoo Dynasty",
+      "fa": "دودمان تاونگو",
+      "wikidata": "Q519718"
+    },
     "Trucial States": {
       "en": "Trucial States",
       "fa": "شیخ‌نشین‌های متصالح",
       "wikidata": "Q1852345",
+      "by": "curated"
+    },
+    "Trịnh lords": {
+      "en": "Trịnh lords",
+      "fa": "فرمانروایان ترین",
+      "wikidata": "Q2267508",
+      "by": "curated"
+    },
+    "Tsardom of Russia": {
+      "en": "Tsardom of Russia",
+      "fa": "تزارنشین روسیه",
+      "wikidata": "Q186096",
+      "by": "curated"
+    },
+    "Tughlaq Dynasty": {
+      "en": "Tughlaq Dynasty",
+      "fa": "تغلقیان",
+      "wikidata": "Q1124402",
+      "by": "curated"
+    },
+    "Turk Shahis": {
+      "en": "Turk Shahis",
+      "fa": "ترک‌شاهیان",
+      "wikidata": "Q39047075",
       "by": "curated"
     },
     "Turkish Republic of Northern Cyprus": {
@@ -3260,10 +6969,39 @@
       "fa": "ترکمنستان",
       "wikidata": "Q874"
     },
+    "Tuyuhun": {
+      "en": "Tuyuhun",
+      "fa": "تویوهون",
+      "wikidata": "Q1196201",
+      "by": "curated"
+    },
+    "Tây Sơn Dynasty": {
+      "en": "Tây Sơn Dynasty",
+      "fa": "دودمان تای سون",
+      "wikidata": "Q1034173",
+      "by": "curated"
+    },
+    "Tümed": {
+      "en": "Tümed",
+      "fa": "تومدها",
+      "wikidata": "Q3402317",
+      "by": "curated"
+    },
     "Ukraine": {
       "en": "Ukraine",
       "fa": "اوکراین",
       "wikidata": "Q212"
+    },
+    "Umayyad Caliphate": {
+      "en": "Umayyad Caliphate",
+      "fa": "خلافت اموی",
+      "wikidata": "Q8575586"
+    },
+    "Unified Silla": {
+      "en": "Unified Silla",
+      "fa": "سیلای متحد",
+      "wikidata": "Q715257",
+      "by": "curated"
     },
     "Union of Myanmar": {
       "en": "Myanmar",
@@ -3323,6 +7061,47 @@
       "fa": "ایالات متحده آمریکا",
       "wikidata": "Q30"
     },
+    "Usfurids": {
+      "en": "Usfurids",
+      "fa": "عصفوریان",
+      "wikidata": "Q3818611",
+      "by": "curated"
+    },
+    "Utpala Dynasty": {
+      "en": "Utpala Dynasty",
+      "fa": "دودمان اوتپالا",
+      "wikidata": "Q1617123",
+      "by": "curated"
+    },
+    "Uyghur Khaganate": {
+      "en": "Uyghur Khaganate",
+      "fa": "خاقانات اویغور",
+      "wikidata": "Q831218",
+      "by": "curated"
+    },
+    "Uyunid Emirate": {
+      "en": "Uyunid Emirate",
+      "fa": "امارت عیونی",
+      "wikidata": "Q12229205",
+      "by": "curated"
+    },
+    "Vakataka Kingdom": {
+      "en": "Vakataka Kingdom",
+      "fa": "پادشاهی واکاتاکا",
+      "wikidata": "Q1501306",
+      "by": "curated"
+    },
+    "Vandal Kingdom": {
+      "en": "Vandal Kingdom",
+      "fa": "پادشاهی واندال‌ها",
+      "wikidata": "Q10416611",
+      "by": "curated"
+    },
+    "Vandals": {
+      "en": "Vandals",
+      "fa": "وندال‌ها",
+      "wikidata": "Q42211"
+    },
     "Vanuatu": {
       "en": "Vanuatu",
       "fa": "وانواتو",
@@ -3343,20 +7122,223 @@
       "fa": "فرانسه ویشی",
       "wikidata": "Q69808"
     },
+    "Vijayanagara Empire": {
+      "en": "Vijayanagara Empire",
+      "fa": "امپراتوری ویجایاناگارا",
+      "wikidata": "Q167639",
+      "by": "curated"
+    },
+    "Viking settlements": {
+      "en": "Viking settlements",
+      "fa": "سکونتگاه‌های وایکینگ",
+      "wikidata": "Q12567",
+      "by": "curated"
+    },
+    "Visigothic Kingdom": {
+      "en": "Visigothic Kingdom",
+      "fa": "پادشاهی ویزیگوت",
+      "wikidata": "Q126936"
+    },
+    "Visigoths": {
+      "en": "Visigoths",
+      "fa": "ویزیگوت‌ها",
+      "wikidata": "Q23693"
+    },
+    "Volga Bulgaria": {
+      "en": "Volga Bulgaria",
+      "fa": "بلغارستان ولگا",
+      "wikidata": "Q185488"
+    },
     "Wadai Empire": {
       "en": "Wadai Empire",
       "fa": "سلطنت ودای",
       "wikidata": "Q1132786"
+    },
+    "Warring States Japan": {
+      "en": "Warring States Japan",
+      "fa": "ژاپن دورهٔ سنگوکو",
+      "wikidata": "Q204023",
+      "by": "curated"
+    },
+    "Water Chenla": {
+      "en": "Water Chenla",
+      "fa": "چنلای آبی",
+      "wikidata": "Q1057118",
+      "by": "curated"
+    },
+    "Wattasid Dynasty": {
+      "en": "Wattasid Dynasty",
+      "fa": "وطاسیان",
+      "wikidata": "Q970799"
+    },
+    "Wei": {
+      "en": "State of Wei",
+      "fa": "دولت وی",
+      "wikidata": "Q912052",
+      "by": "curated"
     },
     "Weimar Republic": {
       "en": "Weimar Republic",
       "fa": "جمهوری وایمار",
       "wikidata": "Q41304"
     },
+    "West Franks": {
+      "en": "West Franks",
+      "fa": "فرانک غربی",
+      "wikidata": "Q46370",
+      "by": "curated"
+    },
+    "Western Chalukya Empire": {
+      "en": "Western Chalukya Empire",
+      "fa": "امپراتوری چالوکیای غربی",
+      "wikidata": "Q14624218",
+      "by": "curated"
+    },
+    "Western Göktürks": {
+      "en": "Western Göktürks",
+      "fa": "گوک‌ترک‌های غربی",
+      "wikidata": "Q205466",
+      "by": "curated"
+    },
+    "Western Jin": {
+      "en": "Western Jin",
+      "fa": "جین غربی",
+      "wikidata": "Q7352",
+      "by": "curated"
+    },
+    "Western Moghulistan": {
+      "en": "Western Moghulistan",
+      "fa": "خانات یارکند",
+      "wikidata": "Q1188459",
+      "by": "curated"
+    },
+    "Western Qin": {
+      "en": "Western Qin",
+      "fa": "چین غربی (دودمان)",
+      "wikidata": "Q1668970",
+      "by": "curated"
+    },
+    "Western Roman Empire": {
+      "en": "Western Roman Empire",
+      "fa": "امپراتوری روم غربی",
+      "wikidata": "Q42834"
+    },
+    "Western Satraps": {
+      "en": "Western Satraps",
+      "fa": "ساتراپ‌های غربی",
+      "wikidata": "Q2086608",
+      "by": "curated"
+    },
+    "Western Xia": {
+      "en": "Western Xia",
+      "fa": "شیای غربی",
+      "wikidata": "Q7427"
+    },
+    "Wey": {
+      "en": "State of Wey",
+      "fa": "دولت وِی",
+      "wikidata": "Q1147897",
+      "by": "curated"
+    },
+    "Wihtgar": {
+      "en": "Isle of Wight",
+      "fa": "جزیرهٔ وایت",
+      "wikidata": "Q3568009",
+      "by": "curated"
+    },
+    "Wu": {
+      "en": "State of Wu",
+      "fa": "دولت وو",
+      "wikidata": "Q912068",
+      "by": "curated"
+    },
+    "Wusun": {
+      "en": "Wusun",
+      "fa": "ووسون",
+      "wikidata": "Q854062"
+    },
+    "Wuyue": {
+      "en": "Wuyue",
+      "fa": "وویوئه",
+      "wikidata": "Q1193822",
+      "by": "curated"
+    },
+    "Xianbei": {
+      "en": "Xianbei",
+      "fa": "شیان‌بی",
+      "wikidata": "Q861054",
+      "by": "curated"
+    },
+    "Xiongnu": {
+      "en": "Xiongnu",
+      "fa": "شیونگ‌نو",
+      "wikidata": "Q188836",
+      "by": "curated"
+    },
+    "Xionites": {
+      "en": "Xionites",
+      "fa": "خیونان",
+      "wikidata": "Q26264",
+      "by": "curated"
+    },
+    "Xu": {
+      "en": "State of Xu",
+      "fa": "دولت شو",
+      "wikidata": "Q2650109",
+      "by": "curated"
+    },
+    "Yadava Dynasty": {
+      "en": "Yadava Dynasty",
+      "fa": "دودمان یاداوا",
+      "wikidata": "Q5790",
+      "by": "curated"
+    },
+    "Yan": {
+      "en": "State of Yan",
+      "fa": "دولت یان",
+      "wikidata": "Q1055713",
+      "by": "curated"
+    },
+    "Yarubid Dynasty": {
+      "en": "Yarubid Dynasty",
+      "fa": "یعاربه",
+      "wikidata": "Q1752110",
+      "by": "curated"
+    },
     "Yemen Arab Republic": {
       "en": "North Yemen",
       "fa": "یمن شمالی",
       "wikidata": "Q267584",
+      "by": "curated"
+    },
+    "Yenisei Kyrgyz": {
+      "en": "Yenisei Kyrgyz",
+      "fa": "قرقیزهای ینی‌سئی",
+      "wikidata": "Q83142",
+      "by": "curated"
+    },
+    "Yuan Dynasty": {
+      "en": "Yuan Dynasty",
+      "fa": "دودمان یوان",
+      "wikidata": "Q7313",
+      "by": "curated"
+    },
+    "Yue": {
+      "en": "State of Yue",
+      "fa": "دولت یوئه",
+      "wikidata": "Q1137403",
+      "by": "curated"
+    },
+    "Yuezhi": {
+      "en": "Yuezhi",
+      "fa": "یوئه‌ژی",
+      "wikidata": "Q467985",
+      "by": "curated"
+    },
+    "Zagwe Dynasty": {
+      "en": "Zagwe Dynasty",
+      "fa": "دودمان زاگوه",
+      "wikidata": "Q140446",
       "by": "curated"
     },
     "Zaire": {
@@ -3375,15 +7357,96 @@
       "fa": "زندیان",
       "wikidata": "Q146597"
     },
+    "Zaporozhian Cossacks": {
+      "en": "Zaporozhian Cossacks",
+      "fa": "کازاک‌های زاپوروژی",
+      "wikidata": "Q1076173"
+    },
+    "Zapotec Civilization": {
+      "en": "Zapotec Civilization",
+      "fa": "تمدن زاپوتک",
+      "wikidata": "Q844750"
+    },
+    "Zayyanid Dynasty": {
+      "en": "Zayyanid Dynasty",
+      "fa": "زیانیان",
+      "wikidata": "Q307697",
+      "by": "curated"
+    },
+    "Zengid Dynasty": {
+      "en": "Zengid Dynasty",
+      "fa": "زنگیان",
+      "wikidata": "Q189545",
+      "by": "curated"
+    },
+    "Zhao": {
+      "en": "State of Zhao",
+      "fa": "دولت ژائو",
+      "wikidata": "Q197430",
+      "by": "curated"
+    },
+    "Zheng": {
+      "en": "State of Zheng",
+      "fa": "دولت ژنگ",
+      "wikidata": "Q197598",
+      "by": "curated"
+    },
+    "Zhongshan": {
+      "en": "State of Zhongshan",
+      "fa": "دولت ژونگ‌شان",
+      "wikidata": "Q197913",
+      "by": "curated"
+    },
+    "Zhu": {
+      "en": "State of Zhu",
+      "fa": "دولت ژو",
+      "wikidata": "Q227007",
+      "by": "curated"
+    },
     "Zimbabwe Rhodesia": {
       "en": "Zimbabwe Rhodesia",
       "fa": "زیمبابوه رودزیا",
       "wikidata": "Q890120"
     },
+    "Zirid Dynasty": {
+      "en": "Zirid Dynasty",
+      "fa": "زیریان",
+      "wikidata": "Q205718",
+      "by": "curated"
+    },
+    "Ziyadid Dynasty": {
+      "en": "Ziyadid Dynasty",
+      "fa": "زیادیان",
+      "wikidata": "Q207017",
+      "by": "curated"
+    },
+    "Ziyarid Dynasty": {
+      "en": "Ziyarid Dynasty",
+      "fa": "زیاریان",
+      "wikidata": "Q207044"
+    },
     "Zululand": {
       "en": "Zululand",
       "fa": "پادشاهی زولو",
       "wikidata": "Q729768"
+    },
+    "Zurayid Dynasty": {
+      "en": "Zurayid Dynasty",
+      "fa": "زریعیان",
+      "wikidata": "Q230385",
+      "by": "curated"
+    },
+    "Éire": {
+      "en": "Ireland",
+      "fa": "ایرلند",
+      "wikidata": "Q5306909",
+      "by": "curated"
+    },
+    "Đại Việt": {
+      "en": "Đại Việt",
+      "fa": "دای ویت",
+      "wikidata": "Q430309",
+      "by": "curated"
     }
   }
 }

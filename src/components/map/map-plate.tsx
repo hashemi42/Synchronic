@@ -1,11 +1,12 @@
 "use client";
 
-import { memo, useCallback, useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { memo, useCallback, useEffect, useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { formatNumber, type CalendarLocale } from "@/lib/calendar";
-import { LANE_CODES } from "@/lib/lane-colors";
+import { LANE_CODES, LANE_HUES } from "@/lib/lane-colors";
 import type { BorderFeature, BorderMap } from "@/lib/map/topology";
-import { clampView, fitBox, placeLabels, spreadPins, unionBox, WORLD, zoomAt, type Box, type Insets, type LabelInput, type Size, type Viewport } from "./viewport";
+import { RANGE } from "@/lib/time";
+import { clampView, fitBox, OLD_WORLD, placeLabels, spreadPins, unionBox, WORLD, zoomAt, type Box, type Insets, type LabelInput, type Size, type Viewport } from "./viewport";
 
 export type FeatureInfo = {
   name: string;
@@ -49,11 +50,15 @@ type Props = {
   children?: ReactNode;
 };
 
+/** "Kingdom of England" → "England", "امپراتوری عثمانی" → "عثمانی": where the whole name has no room. */
+const plainName = (name: string) =>
+  /Holy|مقدس/.test(name) ? name : name.replace(/^(Kingdom|Duchy|Grand Duchy|Principality|Grand Principality|County|Sultanate|Khanate|Emirate|Tsardom) of |( Kingdom| Dynasty| Sultanate| Khanate)$/g, "").replace(/^(امپراتوری|شاهنشاهی|پادشاهی|دودمان) (?!نخست|دوم|روم )/, "");
+
 const PAN = 60;
 
 /** Room kept clear around the lanes' lands for the top bar and the dock, which float over the map. */
-const NARROW: Insets = { left: 16, right: 16, top: 76, bottom: 136 };
-const WIDE: Insets = { left: 48, right: 48, top: 84, bottom: 116 };
+const NARROW: Insets = { left: 16, right: 16, top: 76, bottom: 164 };
+const WIDE: Insets = { left: 48, right: 48, top: 84, bottom: 132 };
 const PANEL = 376;
 
 export function MapPlate(props: Props) {
@@ -81,7 +86,8 @@ export function MapPlate(props: Props) {
   const lanesKey = lanes.join();
   const [home, setHome] = useState<{ key: string; box: Box } | null>(null);
   if (map && home?.key !== lanesKey) {
-    const boxes = map.features.filter((f) => f.role === "core" && f.country && lanes.includes(f.country)).map((f) => f.box);
+    const boxes: Box[] = map.features.filter((f) => f.role === "core" && f.country && lanes.includes(f.country)).map((f) => f.box);
+    if (map.year < RANGE.from && boxes.length < lanes.length) boxes.push(OLD_WORLD);
     setHome({ key: lanesKey, box: unionBox(boxes) ?? WORLD });
     if (home) setMoved(null);
   }
@@ -121,7 +127,7 @@ export function MapPlate(props: Props) {
   useEffect(() => {
     focusOn.current = focus;
     // On a phone the panel is a sheet over the lower 45% of the map, above the dock.
-    room.current = !panel ? insets : size.width < 640 ? { ...insets, bottom: size.height * 0.45 + 144 } : locale === "fa" ? { ...insets, left: PANEL } : { ...insets, right: PANEL };
+    room.current = !panel ? insets : size.width < 640 ? { ...insets, bottom: size.height * 0.45 + 172 } : locale === "fa" ? { ...insets, left: PANEL } : { ...insets, right: PANEL };
   });
   useEffect(() => {
     if (!focusKey || !focusOn.current) return;
@@ -236,7 +242,8 @@ export function MapPlate(props: Props) {
     const inputs = map.features.map((f): LabelInput & { order: number } => {
       const i = infos.get(f.id)!;
       const main = i.look === "core";
-      const texts = main ? [...new Set([i.label, shortName(i.lane!), LANE_CODES[i.lane!] ?? shortName(i.lane!)])] : [i.label];
+      // An old state never goes by the name of today's country: the Ottomans are not "Turkey".
+      const texts = map.year < RANGE.from ? [...new Set([i.label, plainName(i.label)])] : main ? [...new Set([i.label, shortName(i.lane!), LANE_CODES[i.lane!] ?? shortName(i.lane!)])] : [i.label];
       return {
         id: f.id,
         texts,
@@ -369,7 +376,7 @@ export function MapPlate(props: Props) {
         </p>
       )}
 
-      <div role="group" aria-label={t("controls")} className={`absolute start-3 bottom-32 z-10 flex flex-col rounded-full bg-surface p-0.5 shadow-float sm:start-5 sm:bottom-5 ${panel ? "max-sm:hidden" : ""}`}>
+      <div role="group" aria-label={t("controls")} className={`absolute start-3 bottom-40 z-10 flex flex-col rounded-full bg-surface p-0.5 shadow-float sm:start-5 sm:bottom-5 ${panel ? "max-sm:hidden" : ""}`}>
         <Tool label={t("zoomIn")} onClick={() => zoomBy(1.6)} d="M8 3v10M3 8h10" />
         <Tool label={t("zoomOut")} onClick={() => zoomBy(1 / 1.6)} d="M3 8h10" />
       </div>
@@ -395,6 +402,8 @@ const States = memo(function States({ map, infos, hatch }: { map: BorderMap; inf
       {map.features.map((f) => {
         const { lane: drawnAs, look } = infos.get(f.id)!;
         const lane = drawnAs ?? undefined;
+        const hue = f.hue ?? (map.year < RANGE.from && f.country ? LANE_HUES[f.country] : undefined);
+        const tinted = !lane && hue !== undefined;
         const hatched = look === "dependency" || look === "disputed";
         return (
           <path
@@ -404,7 +413,8 @@ const States = memo(function States({ map, infos, hatch }: { map: BorderMap; inf
             data-feature={f.id}
             data-country={lane}
             data-role={look}
-            style={hatched ? { fill: `url(#${hatch}-${lane ?? "none"})` } : undefined}
+            data-tint={tinted || undefined}
+            style={hatched ? { fill: `url(#${hatch}-${lane ?? "none"})` } : tinted ? ({ "--hue": hue } as CSSProperties) : undefined}
             className="map-state"
           />
         );

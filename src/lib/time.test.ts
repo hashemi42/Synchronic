@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { clampYear, followYear, frame, isFullRange, MIN_SPAN, panWindow, parseYearInCalendar, parseYearInput, stepYear, ticksFor, zoomWindow } from "./time";
+import { clampYear, ERAS, eraOf, MAP_RANGE, followYear, frame, isFullRange, MIN_SPAN, panWindow, parseYearInCalendar, parseYearInput, stepYear, ticksFor, zoomWindow } from "./time";
 
 const range = { from: -500, to: 2026 };
 
@@ -126,5 +126,25 @@ describe("parseYearInCalendar (L-4)", () => {
     expect(parseYearInCalendar("500 BCE", "sh")).toBe(-500);
     expect(parseYearInCalendar("abc", "sh")).toBeNull();
     expect(parseYearInCalendar("0", "sh")).toBeNull();
+  });
+});
+
+describe("the map's eras", () => {
+  it("cover its whole range without a gap, each opening on a year of its own", () => {
+    expect(ERAS[0].from).toBe(MAP_RANGE.from);
+    expect(ERAS.at(-1)!.to).toBe(MAP_RANGE.to);
+    ERAS.forEach((e, i) => {
+      if (i > 0) expect(e.from).toBe(ERAS[i - 1].to + 1);
+      expect(eraOf(e.from).id).toBe(e.id);
+      expect(eraOf(e.to).id).toBe(e.id);
+      expect(eraOf(e.start).id).toBe(e.id);
+    });
+  });
+
+  it("read a bare number as BCE only in a field that shows BCE", () => {
+    expect(parseYearInCalendar("400", "bce")).toBe(-400);
+    expect(parseYearInCalendar("400 CE", "bce")).toBe(400);
+    expect(parseYearInCalendar("۴۰۰ م", "bce")).toBe(400);
+    expect(parseYearInCalendar("400", "ce")).toBe(400);
   });
 });

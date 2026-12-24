@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import type { Locale } from "@/i18n/routing";
 import { getAllCountryFiles, getPresets, getWorldPeriods } from "@/lib/data/load";
 import { summarize, type CountrySummary } from "@/lib/data/summary";
+import { COMPARISON_WORDS, titleYear } from "@/lib/comparison";
 import { describeComparison } from "@/lib/share";
 import { RANGE } from "@/lib/time";
 import { parseTimelineParams, previewQuery, type TimelineState } from "@/lib/url-params";
@@ -20,7 +21,12 @@ export function stateOf(query: Query): TimelineState {
  * with an image of who ruled each. It is computed in memory, and it is ready before the HTML for
  * the bots that read link previews.
  */
-export function comparisonMetadata(state: TimelineState, locale: Locale): Metadata {
+export function comparisonMetadata(state: TimelineState, locale: Locale, view: "chart" | "map" = "chart"): Metadata {
+  if (view === "map" && state.year < RANGE.from) {
+    const words = COMPARISON_WORDS[locale];
+    const title = words.inYear(words.world, titleYear(state.year, locale).text);
+    return { title: `${title} — Synchronic`, openGraph: { title, siteName: "Synchronic", type: "website", locale: locale === "fa" ? "fa_IR" : "en_GB" }, twitter: { card: "summary", title } };
+  }
   const share = describeComparison(state, locale);
   if (!share) return {};
   const image = `/${locale}/og?${previewQuery(state)}`;

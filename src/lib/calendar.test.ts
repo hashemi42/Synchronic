@@ -57,8 +57,16 @@ describe("display years (L-4)", () => {
     expect(displayRange({ start: 1941, end: 1941 }, "fa", "اکنون")).toBe("۱۳۲۰");
   });
 
+  it("writes the era where a bare year would be misread", () => {
+    expect(displayYear(-500, "en")).toBe("500 BCE");
+    expect(displayYear(-500, "fa")).toBe("۵۰۰ پ.م");
+    expect(displayYear(400, "en")).toBe("400 CE");
+    expect(displayYear(1000, "en")).toBe("1000");
+    expect(displayYear(623, "fa")).toBe("۲");
+  });
+
   it("falls back to Gregorian before the Hijra", () => {
-    expect(displayYear(500, "fa")).toBe("۵۰۰");
+    expect(displayYear(500, "fa")).toBe("۵۰۰ م");
     expect(gregorianRange({ start: 500, end: 600 }, "fa", "x")).toBeNull();
   });
 

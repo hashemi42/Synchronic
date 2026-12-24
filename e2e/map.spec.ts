@@ -46,6 +46,51 @@ test.describe("map @both", () => {
     await expect(panel(page)).toHaveCount(0);
   });
 
+  test("goes back to 500 BCE by era, by step and by typing, and the chart stays in its own years", async ({ page }) => {
+    await open(page, "/en/map?year=1919&lanes=iran,uk");
+    const field = page.getByRole("textbox", { name: "Year", exact: true });
+    const era = (name: string) => page.getByRole("button", { name, exact: true });
+    await era("Ancient").click();
+    await expect(map(page)).toHaveAttribute("data-snapshot", "-500");
+    await expect(era("Ancient")).toHaveAttribute("aria-pressed", "true");
+    await expect(state(page, "achaemenid-empire")).toHaveAttribute("data-country", "iran");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("The world in 500 BCE");
+    await expect(page).toHaveURL(/year=-500/);
+    // Between two snapshots nothing changes, so a step goes from one to the next.
+    await page.getByRole("button", { name: "Forward one step" }).click();
+    await expect(map(page)).toHaveAttribute("data-snapshot", "-400");
+    // The field shows BCE, so a bare number is BCE too.
+    await field.fill("323");
+    await field.press("Enter");
+    await expect(map(page)).toHaveAttribute("data-snapshot", "-323");
+    await field.fill("117 CE");
+    await field.press("Enter");
+    await expect(state(page, "roman-empire")).toHaveAttribute("data-tint", "true");
+    // By keyboard: on a phone the name has no room at this scale.
+    await openPanel(page);
+    await expect(panel(page)).toContainText("Rulers are on record from 1789 on.");
+    expect(await axe(page)).toEqual([]);
+    // An era opens on the year last seen in it.
+    await era("Modern").click();
+    await expect(map(page)).toHaveAttribute("data-snapshot", "1920");
+    await era("Ancient").click();
+    await expect(field).toHaveValue("117");
+    await page.getByRole("list", { name: "View" }).getByRole("link", { name: "Infographic" }).click();
+    await expect(page.getByRole("slider", { name: "Selected year" })).toHaveAttribute("aria-valuenow", "1789");
+  });
+
+  test("a link to an old year opens on it, in Persian too, without a mismatch", async ({ page }) => {
+    const errors: string[] = [];
+    page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+    await open(page, "/fa/map?year=-500");
+    await expect(page).toHaveTitle(/^جهان در ۵۰۰ پ\.م/);
+    await expect(map(page)).toHaveAttribute("data-snapshot", "-500");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBe(0);
+    await openPanel(page);
+    expect(await axe(page)).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+
   test("the view switch keeps the comparison both ways, and so does the language", async ({ page }) => {
     await page.goto("/en?year=1914&lanes=uk,germany");
     await page.getByRole("list", { name: "View" }).getByRole("link", { name: "Map" }).click();

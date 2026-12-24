@@ -2,7 +2,7 @@
 
 **World history, side by side.** An open-source, bilingual (English and Persian) web app that shows who ruled where, and what was happening, across the world at the same moment.
 
-> Status: **MVP in progress** — a chart and a map cover fourteen countries (Iran, UK, Russia, Turkey, France, Germany, China, India, Japan, United States, Italy, Spain, Austria, Greece) from 1789 to today, with a time dock, comparison by a ruler's reign, search for countries and rulers, and shareable URLs. The map draws the world's borders at 25 moments, with events. Each state has a politics card and historical flags from Wikimedia Commons, served from this site. Office holders, their names and years come from Wikidata through a pipeline, with curated corrections.
+> Status: **MVP in progress** — a chart and a map cover fourteen countries (Iran, UK, Russia, Turkey, France, Germany, China, India, Japan, United States, Italy, Spain, Austria, Greece) from 1789 to today, with a time dock, comparison by a ruler's reign, search for countries and rulers, and shareable URLs. The map goes back to 500 BCE: it draws the world's borders at 51 moments, with rulers and events from 1789 on. Each state has a politics card and historical flags from Wikimedia Commons, served from this site. Office holders, their names and years come from Wikidata through a pipeline, with curated corrections.
 
 ## Screenshots
 

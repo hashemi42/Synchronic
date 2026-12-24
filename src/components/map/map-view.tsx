@@ -7,14 +7,14 @@ import { findAnchor, modelOf, useMaxLanes } from "@/components/timeline/comparis
 import { besideModel, reignAt } from "@/components/timeline/model";
 import { MapDock } from "@/components/timeline/time-dock";
 import { seedCountryFiles, useCountryFiles } from "@/components/timeline/use-country-files";
-import { displayRange, type CalendarLocale } from "@/lib/calendar";
+import { displayRange, displayYear, type CalendarLocale } from "@/lib/calendar";
 import { COMPARISON_WORDS, comparisonTitle, countryList, titleYear } from "@/lib/comparison";
 import { covers } from "@/lib/data/query";
 import type { CountryFile, Presets } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { eventsIn, type MapEvent } from "@/lib/map/events";
 import type { BorderFeature } from "@/lib/map/topology";
-import { RANGE, stepYear } from "@/lib/time";
+import { MAP_RANGE, RANGE, stepYear } from "@/lib/time";
 import { setTimelineState, useTimelineState, type TimelineState } from "@/lib/url-state";
 import { Events, MapPanel, Meanwhile, Politics, Sources, type Dataset, type Tab } from "./map-panel";
 import { MapPlate, type FeatureInfo, type Focus, type Pin } from "./map-plate";
@@ -82,7 +82,6 @@ export function MapView({
   const { anchor, anchorLane } = findAnchor(lanes.map((id) => models.get(id)).filter((m) => m !== undefined), anchorId);
   const first = anchorLane?.file.country.id ?? lanes[0];
   const order = first ? [first, ...lanes.filter((id) => id !== first)] : [];
-  const lead = first ? models.get(first) : undefined;
   const anchorName = anchor && anchorLane ? (anchorLane.persons.get(anchor.person)?.name[locale] ?? anchor.person) : null;
 
   const present = t("lane.present");
@@ -127,7 +126,7 @@ export function MapView({
           years: f.years ? displayRange({ start: f.years[0], end: f.years[1] }, locale, present) : null,
         };
       }
-      return { ...base, name: f.name[locale], relation: t(f.role === "member" ? "map.member" : "map.dependency", { country: countryName }), ruler: null, years: null };
+      return { ...base, name: f.name[locale], relation: t(f.role !== "member" ? "map.dependency" : year < RANGE.from ? "map.realm" : "map.member", { country: countryName }), ruler: null, years: null };
     },
     [countries, lanes, year, locale, models, t, present],
   );
@@ -144,13 +143,19 @@ export function MapView({
   );
 
   const names = order.map((id) => countries.get(id)?.name[locale] ?? id);
-  const documentTitle = names.length > 0 ? comparisonTitle(names, year, locale, anchor && anchorName ? { name: anchorName, start: anchor.start, end: anchor.end } : null) : null;
+  const words = COMPARISON_WORDS[locale];
+  const documentTitle = year < RANGE.from ? words.inYear(words.world, titleYear(year, locale).text) : names.length > 0 ? comparisonTitle(names, year, locale, anchor && anchorName ? { name: anchorName, start: anchor.start, end: anchor.end } : null) : null;
   useEffect(() => {
     document.title = `${documentTitle ?? t("meta.title")} — ${t("shell.viewMap")} — Synchronic`;
   }, [documentTitle, t]);
 
   const setYear = (next: number) => setTimelineState({ year: next });
-  const move = (direction: 1 | -1, times = 1) => setYear(stepYear(year, direction, "year", { boundaries: lead?.boundaries ?? [], range: RANGE, times }));
+  // Before the chart begins nothing changes between two snapshots, so a step goes to the next one.
+  const old = year < RANGE.from;
+  const move = (direction: 1 | -1, times = 1) => {
+    const bySnapshot = old || (year === RANGE.from && direction === -1);
+    setYear(stepYear(year, direction, bySnapshot ? "reign" : "year", { boundaries: data.years.filter((y) => y <= RANGE.from), range: MAP_RANGE, times }));
+  };
   const toggleLane = (id: string) => {
     if (lanes.includes(id)) setTimelineState({ lanes: lanes.filter((l) => l !== id), ...(anchorLane?.file.country.id === id ? { anchor: null } : {}) });
     else if (lanes.length < maxLanes) setTimelineState({ lanes: [...lanes, id] });
@@ -207,7 +212,7 @@ export function MapView({
         className="absolute inset-0"
       >
         <h1 id={`map-heading-${locale}`} className="sr-only">
-          {names.length > 0 ? `${countryList(names, locale)} ${COMPARISON_WORDS[locale].in} ${titleYear(year, locale).primary}` : t("home.tagline")}
+          {old ? documentTitle : names.length > 0 ? `${countryList(names, locale)} ${words.in} ${titleYear(year, locale).primary}` : t("home.tagline")}
         </h1>
         <AddCountry
           trigger={false}
@@ -261,7 +266,7 @@ export function MapView({
             {t("map.panel")}
           </button>
         )}
-        {open && <aside aria-label={t("map.panel")} className="absolute inset-x-3 bottom-32 z-10 flex max-h-[45%] flex-col overflow-hidden rounded-float-lg bg-surface shadow-float sm:start-auto sm:end-5 sm:top-20 sm:bottom-auto sm:max-h-[calc(100%-12.5rem)] sm:w-84">
+        {open && <aside aria-label={t("map.panel")} className="absolute inset-x-3 bottom-40 z-10 flex max-h-[45%] flex-col overflow-hidden rounded-float-lg bg-surface shadow-float sm:start-auto sm:end-5 sm:top-20 sm:bottom-auto sm:max-h-[calc(100%-13.5rem)] sm:w-84">
           <MapPanel tab={tab} onTab={setTab} onClose={close}>
             {tab === "politics" && (
               <Politics
@@ -283,13 +288,14 @@ export function MapView({
                 }}
               />
             )}
-            {tab === "meanwhile" && <Meanwhile models={order.map((id) => models.get(id)).filter((m) => m !== undefined)} year={year} locale={locale} withheld={withheld} onCountry={selectCountry} />}
+            {tab === "meanwhile" && old && <p className="leading-relaxed text-ink-2">{t("map.noRulers", { year: displayYear(RANGE.from, locale) })}</p>}
+            {tab === "meanwhile" && !old && <Meanwhile models={order.map((id) => models.get(id)).filter((m) => m !== undefined)} year={year} locale={locale} withheld={withheld} onCountry={selectCountry} />}
             {tab === "events" && <Events events={events} year={year} locale={locale} active={activeEvent} names={new Map(summaries.map((s) => [s.id, s.name[locale]]))} onEvent={showEvent} />}
             {tab === "sources" && <Sources today={today} onToday={setToday} dataset={dataset} snapshot={data.map?.year ?? null} year={year} locale={locale} feature={selected} events={events ?? []} model={selected?.role === "core" && panelCountry ? (models.get(panelCountry) ?? null) : null} />}
           </MapPanel>
         </aside>}
 
-        <MapDock year={year} range={RANGE} locale={locale} onYear={setYear} onMove={move} />
+        <MapDock year={year} locale={locale} onYear={setYear} onMove={move} />
       </section>
       <p aria-live="polite" className="sr-only">
         {announcement}

@@ -8,6 +8,22 @@ export type Range = { from: number; to: number };
 export const RANGE: Range = { from: 1789, to: 2026 };
 export const DEFAULT_YEAR = 1919;
 
+/** The map goes back further than the chart: its borders start here, its rulers with the chart. */
+export const MAP_RANGE: Range = { from: -500, to: RANGE.to };
+
+/**
+ * The map's slider shows one era at a time: 2,500 years on one track would put five on every pixel.
+ * The first ends where the Solar Hijri calendar begins, so that no track mixes two calendars.
+ */
+export const ERAS = [
+  { id: "ancient", from: MAP_RANGE.from, to: 622, start: -500 },
+  { id: "medieval", from: 623, to: 1499, start: 1000 },
+  { id: "earlyModern", from: 1500, to: RANGE.from - 1, start: 1600 },
+  { id: "modern", from: RANGE.from, to: RANGE.to, start: DEFAULT_YEAR },
+] as const;
+export type Era = (typeof ERAS)[number];
+export const eraOf = (year: number): Era => ERAS.findLast((e) => year >= e.from) ?? ERAS[0];
+
 export const STEPS = ["year", "decade", "century", "reign"] as const;
 export type Step = (typeof STEPS)[number];
 
@@ -131,10 +147,11 @@ const GREGORIAN_MARK = /(میلادی|\bCE\b|\bAD\b|\d\s*م(?![\u0600-\u06FF]))/
  * Reads a year typed into the dock (L-4). A bare number is in the field's own calendar; "1919 CE",
  * "۱۹۱۹ م" or "500 BCE" say otherwise, and "۱۲۹۸ ه.ش" says Solar Hijri. Returns a Gregorian year.
  */
-export function parseYearInCalendar(text: string, fallback: "ce" | "sh"): number | null {
+export function parseYearInCalendar(text: string, fallback: "ce" | "sh" | "bce"): number | null {
   const n = parseYearInput(text);
   if (n === null || n < 0) return n;
   const s = text.replace(/[۰-۹٠-٩]/g, (d) => DIGITS[d]);
+  if (fallback === "bce" && !SOLAR_MARK.test(s) && !GREGORIAN_MARK.test(s)) return -n;
   const calendar = SOLAR_MARK.test(s) ? "sh" : GREGORIAN_MARK.test(s) ? "ce" : fallback;
   return calendar === "sh" ? n + SOLAR_HIJRI_OFFSET : n;
 }

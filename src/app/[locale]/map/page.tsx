@@ -12,7 +12,7 @@ import withheld from "../../../../data/policy/withheld.json";
 
 export async function generateMetadata({ params, searchParams }: PageProps<"/[locale]/map">): Promise<Metadata> {
   const { locale } = await params;
-  return hasLocale(routing.locales, locale) ? comparisonMetadata(stateOf(await searchParams), locale) : {};
+  return hasLocale(routing.locales, locale) ? comparisonMetadata(stateOf(await searchParams), locale, "map") : {};
 }
 
 /** Rendered for each request from its query, as the chart is, and for the same reasons. */

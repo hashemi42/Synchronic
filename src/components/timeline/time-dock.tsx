@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Segmented } from "@/components/segmented";
-import { displayYear, formatNumber, formatYear, formatYearRange, headlineYear, hijriEquivalents, tickPositions, type CalendarLocale } from "@/lib/calendar";
-import { clampYear, parseYearInCalendar, STEPS, type Range, type Step } from "@/lib/time";
+import { displayYear, eraMark, formatNumber, formatYear, formatYearRange, headlineYear, hijriEquivalents, tickPositions, type CalendarLocale } from "@/lib/calendar";
+import { clampYear, ERAS, eraOf, MAP_RANGE, parseYearInCalendar, STEPS, type Era, type Range, type Step } from "@/lib/time";
 import { ContextStrip, type EraContext } from "./context-strip";
 import { DetailTrack } from "./detail-track";
 import { createScale, type Reign } from "./model";
@@ -26,27 +26,53 @@ type Props = {
   onClearAnchor: () => void;
 };
 
-/** The map's dock: the year, a step either way and the slider, in one row over the map. */
-export function MapDock({ year, range, locale, onYear, onMove }: Pick<Props, "year" | "range" | "locale" | "onYear" | "onMove">) {
+/**
+ * The map's dock: the year, a step either way, the eras, and a slider over the era of the year.
+ * An era opens on the year last seen in it.
+ */
+export function MapDock({ year, locale, onYear, onMove }: Pick<Props, "year" | "locale" | "onYear" | "onMove">) {
   const t = useTranslations();
   const { headline, valueText } = useYearText(year, locale);
+  const era = eraOf(year);
+  const seen = useRef<Partial<Record<Era["id"], number>>>({});
+  useEffect(() => {
+    seen.current[era.id] = year;
+  }, [era, year]);
+  const mark = eraMark(year, locale);
   return (
     <section
       aria-label={t("dock.label")}
-      className="absolute inset-x-3 bottom-3 z-20 mx-auto flex max-w-3xl flex-col rounded-float-lg bg-surface px-3 pt-2 shadow-float sm:bottom-5 sm:flex-row sm:items-center sm:py-1"
+      className="absolute inset-x-3 bottom-3 z-20 mx-auto flex max-w-3xl flex-col rounded-float-lg bg-surface px-3 pt-2 shadow-float sm:bottom-5 sm:flex-row sm:items-center sm:gap-2 sm:py-1.5"
     >
       <span dir="ltr" className="flex shrink-0 items-center justify-between gap-1">
-        <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= range.from} plain />
-        <YearField range={range} locale={locale} headline={headline} label={t(headline.calendar === "sh" ? "dock.yearFieldSh" : "dock.yearField")} onYear={onYear} plain />
-        <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= range.to} plain />
+        <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= MAP_RANGE.from} plain />
+        {/* The mark keeps its room, so that the dock does not shift from one era to the next. */}
+        <span dir={locale === "fa" ? "rtl" : "ltr"} className="relative flex flex-col items-center">
+          <YearField range={MAP_RANGE} locale={locale} headline={headline} label={t(headline.calendar === "sh" ? "dock.yearFieldSh" : "dock.yearField")} onYear={onYear} plain />
+          <span className="year -mt-1.5 h-4 text-xs text-ink-2">{mark}</span>
+        </span>
+        <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= MAP_RANGE.to} plain />
       </span>
       <div className="min-w-0 flex-1">
-        <YearSlider year={year} range={range} locale={locale} anchor={null} view={null} context={null} label={t("dock.slider")} valueText={valueText} onYear={onYear} onMove={onMove} plain />
+        {/* Time runs left → right in both languages, and so do its eras (L-7). */}
+        <div dir="ltr" role="group" aria-label={t("dock.era")} className="flex justify-between gap-1 px-1 sm:justify-start">
+          {ERAS.map((e) => (
+            <button
+              key={e.id}
+              type="button"
+              aria-pressed={e.id === era.id}
+              onClick={() => e.id !== era.id && onYear(seen.current[e.id] ?? e.start)}
+              className="h-7 rounded-full px-2.5 text-xs whitespace-nowrap text-ink-2 hover:bg-fill aria-pressed:bg-fill aria-pressed:font-semibold aria-pressed:text-ink"
+            >
+              {t(`dock.eraName.${e.id}`)}
+            </button>
+          ))}
+        </div>
+        <YearSlider year={year} range={era} locale={locale} anchor={null} view={null} context={null} label={t("dock.slider")} valueText={valueText} onYear={onYear} onMove={onMove} plain />
       </div>
     </section>
   );
 }
-
 
 /** The year in every calendar: the figures to show, and what the slider announces. */
 function useYearText(year: number, locale: CalendarLocale) {
@@ -251,7 +277,7 @@ function YearField({
 
   const commit = () => {
     if (draft === null) return;
-    const parsed = parseYearInCalendar(draft, headline.calendar);
+    const parsed = parseYearInCalendar(draft, headline.value < 0 ? "bce" : headline.calendar);
     if (parsed !== null) onYear(clampYear(parsed, range));
     setDraft(null);
   };
@@ -310,7 +336,9 @@ function YearSlider({
     return clampYear(Math.floor(range.from + ratio * scale.span), range);
   };
 
-  const decades = tickPositions({ from: range.from, to: range.to - 1 }, 10, locale);
+  // A mark every ten years and a number every fifty; five and four times as far apart on the long eras of the map.
+  const [every, numbered] = scale.span > 500 ? [50, 200] : [10, 50];
+  const ticks = tickPositions({ from: range.from, to: range.to - 1 }, every, locale);
 
   return (
     // The track is physical left → right in both languages (L-7).
@@ -345,11 +373,11 @@ function YearSlider({
             className="pointer-events-none absolute top-0.5 h-6 rounded-md border-2 border-ink"
           />
         )}
-        {decades.map(({ pos, value }) => (
+        {ticks.map(({ pos, value }) => (
           <div key={pos} style={{ insetInlineStart: `${scale.pct(pos)}%` }} className="absolute top-2">
-            <div className={`w-px bg-edge ${value % 50 === 0 ? "h-3" : "h-2"}`} />
-            {value % 50 === 0 && (
-              <span className="year absolute top-4 -translate-x-1/2 text-2xs text-ink-3">{formatNumber(Math.abs(value), locale)}</span>
+            <div className={`w-px bg-edge ${value % numbered === 0 ? "h-3" : "h-2"}`} />
+            {value % numbered === 0 && (
+              <span dir="auto" className="year absolute top-4 -translate-x-1/2 text-2xs whitespace-nowrap text-ink-3">{value < 0 ? displayYear(value, locale) : formatNumber(value || 1, locale)}</span>
             )}
           </div>
         ))}

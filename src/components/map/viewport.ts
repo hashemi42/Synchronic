@@ -8,6 +8,8 @@ export type Insets = { left: number; right: number; top: number; bottom: number 
 export type Box = readonly [number, number, number, number];
 
 export const WORLD: Box = [0, 0, MAP_WIDTH, MAP_HEIGHT];
+/** From Spain to India: what the map opens on in the centuries when a lane has no state on it. */
+export const OLD_WORLD: Box = [445, 40, 735, 215];
 export const MAX_SCALE = 26;
 
 /** As far out as the map goes: the whole world. */

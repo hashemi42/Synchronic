@@ -70,7 +70,14 @@
     "anchored": "Anchored to {name}",
     "removeAnchor": "Remove anchor",
     "eras": "Dynasties and states of {country}: jump to the start of one",
-    "jumpTo": "Jump to {era}"
+    "jumpTo": "Jump to {era}",
+    "era": "Era",
+    "eraName": {
+      "ancient": "Ancient",
+      "medieval": "Medieval",
+      "earlyModern": "Early modern",
+      "modern": "Modern"
+    }
   },
   "card": {
     "headOfStateIn": "Head of state in {year}",
@@ -170,7 +177,7 @@
     "noEvents": "No event is on record for {year}.",
     "eventsOf": "Events of {year}",
     "eventRule": "Chosen by rule, not by hand: events on Wikidata with both an English and a Persian Wikipedia article, in at least 45 languages.",
-    "changes": "Cut to 25 years, simplified, projected and linked to the chart; a few borders are corrected.",
+    "changes": "Cut to 51 years, simplified, projected and linked to the chart; a few borders are corrected.",
     "kind": {
       "revolution": "Revolution",
       "coup": "Coup",
@@ -182,6 +189,11 @@
       "attack": "Attack",
       "assassination": "Assassination",
       "disaster": "Disaster"
-    }
+    },
+    "noRulers": "Rulers are on record from {year} on.",
+    "oldState": "Drawn as it stood around {year}.",
+    "noOldEvents": "Events are on record from {year} on.",
+    "approximate": "Borders this old are approximate, and bare land is land with no state on record.",
+    "realm": "within the realm of {country}"
   }
 }

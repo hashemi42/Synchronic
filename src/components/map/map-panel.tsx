@@ -8,6 +8,7 @@ import { displayRange, displayYear, formatNumber, type CalendarLocale } from "@/
 import { covers, flagFor } from "@/lib/data/query";
 import type { MapEvent } from "@/lib/map/events";
 import type { BorderFeature } from "@/lib/map/topology";
+import { RANGE } from "@/lib/time";
 import type { FeatureInfo } from "./map-plate";
 
 export const TABS = ["politics", "meanwhile", "events", "sources"] as const;
@@ -180,8 +181,14 @@ export function Politics({
             info.ruler && <p className="mt-3 border-t border-hairline pt-3">{info.ruler}</p>
           )}
           {period?.note && <p className="mt-3 text-[0.8125rem] leading-snug text-ink-2">{period.note[locale]}</p>}
-          {!info.country && snapshot !== null && (
-            <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-2">{t(feature.disputed ? "map.disputed" : "map.noLane", { year: displayYear(snapshot, locale) })}</p>
+          {year < RANGE.from && snapshot !== null ? (
+            <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-2">
+              {t("map.oldState", { year: displayYear(snapshot, locale) })} {t("map.noRulers", { year: displayYear(RANGE.from, locale) })}
+            </p>
+          ) : (
+            !info.country && snapshot !== null && (
+              <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-2">{t(feature.disputed ? "map.disputed" : "map.noLane", { year: displayYear(snapshot, locale) })}</p>
+            )
           )}
           {info.country && !onLane && (
             <button
@@ -260,7 +267,7 @@ export function Meanwhile({ models, year, locale, withheld, onCountry }: { model
 export function Events({ events, year, locale, active, names, onEvent }: { events: MapEvent[] | null; year: number; locale: CalendarLocale; active: string | null; names: Map<string, string>; onEvent: (e: MapEvent) => void }) {
   const t = useTranslations("map");
   if (!events) return <p className="text-ink-2">{t("loading")}</p>;
-  if (events.length === 0) return <p className="leading-relaxed text-ink-2">{t("noEvents", { year: displayYear(year, locale) })}</p>;
+  if (events.length === 0) return <p className="leading-relaxed text-ink-2">{year < RANGE.from ? t("noOldEvents", { year: displayYear(RANGE.from, locale) }) : t("noEvents", { year: displayYear(year, locale) })}</p>;
   return (
     <ol className="-mx-2 space-y-0.5">
       {events.map((e, i) => {
@@ -324,7 +331,9 @@ export function Sources({ today, onToday, dataset, snapshot, year, locale, featu
             <bdi>{dataset.license}</bdi>
           </Out>
         </p>
-        <p className="mt-1 text-ink-2">{t("changes")}</p>
+        <p className="mt-1 text-ink-2">
+          {t("changes")} {snapshot !== null && snapshot < RANGE.from && t("approximate")}
+        </p>
         {/* MA-7 */}
         <label className="mt-1.5 flex min-h-6 cursor-pointer items-center gap-2 font-medium">
           <input type="checkbox" checked={today} onChange={(e) => onToday(e.target.checked)} className="size-4 accent-ink" />

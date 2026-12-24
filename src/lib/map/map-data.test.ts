@@ -6,6 +6,7 @@ import { covers } from "@/lib/data/query";
 import { EventsFile } from "@/lib/data/schema";
 import { eventsIn, type MapEvent } from "./events";
 import { decodeBorders, MAP_HEIGHT, MAP_WIDTH, nearestSnapshot, type BorderTopology } from "./topology";
+import { MAP_RANGE, RANGE } from "@/lib/time";
 
 const root = path.resolve(import.meta.dirname, "../../..");
 const read = (file: string) => JSON.parse(readFileSync(path.join(root, file), "utf8"));
@@ -15,7 +16,7 @@ const snapshots = years.map((year) => decodeBorders(read(`data/borders/${year}.j
 
 describe("border snapshots", () => {
   it("has a file for every year of the index, and no other", () => {
-    const onDisk = readdirSync(path.join(root, "data/borders")).filter((f) => /^\d+\.json$/.test(f)).map((f) => parseInt(f)).sort((a, b) => a - b);
+    const onDisk = readdirSync(path.join(root, "data/borders")).filter((f) => /^-?\d+\.json$/.test(f)).map((f) => parseInt(f)).sort((a, b) => a - b);
     expect(onDisk).toEqual(years);
     expect(snapshots.map((s) => s.year)).toEqual(years);
   });
@@ -51,6 +52,13 @@ describe("border snapshots", () => {
         if (f.disputed) expect(f.country, `${s.year} ${f.id} is disputed and must not be a lane's`).toBeNull();
       }
     }
+  });
+});
+
+describe("snapshots from before the chart begins", () => {
+  it("reach the map's first year, and tint every state that is not a lane's", () => {
+    expect(years[0]).toBe(MAP_RANGE.from);
+    for (const s of snapshots) for (const f of s.features) expect(f.hue !== undefined, `${s.year} ${f.id}`).toBe(s.year < RANGE.from && !f.country);
   });
 });
 

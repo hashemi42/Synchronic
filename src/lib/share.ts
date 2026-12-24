@@ -8,6 +8,7 @@ import { COMPARISON_WORDS, comparisonTitle, titleYear } from "./comparison";
 import { getAllCountryFiles } from "./data/load";
 import { periodsAt } from "./data/query";
 import { laneColor } from "./lane-colors";
+import { clampYear } from "./time";
 import type { TimelineState } from "./url-params";
 
 export type ShareLane = { id: string; country: string; color: string; state: string; ruler: string | null; title: string | null };
@@ -33,6 +34,8 @@ export const MAX_IMAGE_LANES = 4;
 
 export function describeComparison(state: TimelineState, locale: CalendarLocale): Share | null {
   const words = COMPARISON_WORDS[locale];
+  // A link can carry a year of the map from before the chart begins.
+  state = { ...state, year: clampYear(state.year) };
   const files = new Map(getAllCountryFiles().map((f) => [f.country.id, f]));
   const models = state.lanes.filter((id) => files.has(id)).map((id) => buildLaneModel(files.get(id)!));
   if (models.length === 0) return null;

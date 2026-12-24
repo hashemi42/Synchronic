@@ -29,6 +29,8 @@ export type BorderProperties = {
   /** Occupied land whose annexation is not recognized: never drawn as the occupier's. */
   disputed?: true;
   wikidata?: string;
+  /** Before the chart's first year: the hue it is tinted with, different from its neighbours'. A lane's state has its lane's instead. */
+  hue?: number;
   /** Where its name goes: x, y and the room for it, in map units. */
   label: [number, number, number];
   /** Rank by area, 0 first: which names win when there is not room for all. */
