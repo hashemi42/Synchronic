@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   htmlLimitedBots: /.*/,
   // harfbuzzjs loads its .wasm from its own folder at run time, so it is not bundled.
   serverExternalPackages: ["harfbuzzjs"],
+  // Vercel restores .next/cache between builds, and Turbopack's build cache there once served the
+  // previous stylesheet with the new pages: every build starts clean.
+  experimental: { turbopackFileSystemCacheForBuild: false },
   turbopack: {
     rules: {
       "*.css": {
