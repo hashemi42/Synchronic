@@ -241,7 +241,8 @@ async function main() {
     // every state is tinted: a hue its neighbours do not have.
     if (year < RANGE.from) {
       const beside = neighbors(geometries as never);
-      const hues = Object.values(LANE_HUES);
+      // No blues for a state of no lane: on the blue sea a pale blue state would read as water.
+      const hues = Object.values(LANE_HUES).filter((h) => h < 190 || h > 270);
       const taken = geometries.map((g) => (g.properties.country ? LANE_HUES[g.properties.country] : undefined));
       const apart = (a: number, b: number) => Math.min(Math.abs(a - b), 360 - Math.abs(a - b));
       geometries.forEach((g, i) => {

@@ -309,7 +309,7 @@ export function MapPlate(props: Props) {
         <defs>
           {[...lanes, "none"].map((id) => (
             <pattern key={id} id={`${uid}-hatch-${id}`} data-country={id} width="5" height="5" patternUnits="userSpaceOnUse" patternTransform={`scale(${1 / view.k}) rotate(45)`}>
-              <rect width="5" height="5" className={id === "none" ? "fill-fill" : "map-hatch-ground"} />
+              <rect width="5" height="5" className={id === "none" ? "map-hatch-none" : "map-hatch-ground"} />
               <path d="M0 0V5" strokeWidth="2.2" className={id === "none" ? "stroke-ink-3" : "map-hatch-line"} />
             </pattern>
           ))}

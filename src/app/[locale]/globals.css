@@ -102,7 +102,7 @@ html[lang="fa"] body {
 }
 
 /*
- * The map. Sea and land are neutral; only the lanes' lands take their hue: full tint for the state on
+ * The map. Blue sea, warm land; only the lanes' lands take their hue: full tint for the state on
  * the lane, paler beside it, hatched for land it ruled overseas. The --color-lane-* utilities are inline, so the steps are written out.
  */
 .map-full { position: relative; flex: 1; min-height: 24rem; overflow: hidden; }
@@ -116,23 +116,32 @@ html[lang="fa"] body {
 @media (max-width: 40rem) {
   .top-bar-floating .top-bar-logo { display: none; }
 }
-.map-sea { background-color: var(--color-fill); }
+/* A real map's palette: blue water, warm paper-white land, fine grey borders, a crisper line on the coast. */
+.map-full {
+  --map-sea: oklch(0.86 0.052 232);
+  --map-sea-deep: oklch(0.82 0.06 236);
+  --map-land: oklch(0.975 0.007 85);
+  --map-coast: oklch(0.66 0.06 234);
+  --map-border: oklch(0.62 0.015 70 / 0.7);
+}
+.map-sea { background: radial-gradient(120% 90% at 50% 40%, var(--map-sea), var(--map-sea-deep)); }
 .map-sea path { vector-effect: non-scaling-stroke; }
-.map-land { fill: var(--color-surface); stroke: var(--color-edge); stroke-width: 0.75; }
-.map-state { fill: var(--color-surface); stroke: #b5b5b5; stroke-width: 0.7; stroke-linejoin: round; }
+.map-land { fill: var(--map-land); stroke: var(--map-coast); stroke-width: 0.9; }
+.map-state { fill: var(--map-land); stroke: var(--map-border); stroke-width: 0.6; stroke-linejoin: round; }
 /* Before the chart begins every state is tinted, a pale hue of its own; bare land is land with no state on record. */
-.map-state[data-tint] { fill: oklch(0.91 0.045 var(--hue)); }
-.map-state[data-role="core"] { fill: oklch(0.8 0.09 var(--hue)); }
-.map-state[data-role="beside"] { fill: oklch(0.88 0.06 var(--hue)); }
-.map-state[data-role="member"] { fill: oklch(0.93 0.04 var(--hue)); }
-.map-hatch-ground { fill: oklch(0.93 0.04 var(--hue)); }
-.map-hatch-line { stroke: oklch(0.75 0.1 var(--hue)); }
+.map-state[data-tint] { fill: oklch(0.92 0.05 var(--hue)); stroke: oklch(0.6 0.03 var(--hue) / 0.75); }
+.map-state[data-role="core"] { fill: oklch(0.78 0.1 var(--hue)); stroke: oklch(0.45 0.1 var(--hue)); stroke-width: 0.8; }
+.map-state[data-role="beside"] { fill: oklch(0.87 0.065 var(--hue)); stroke: oklch(0.55 0.08 var(--hue) / 0.8); }
+.map-state[data-role="member"] { fill: oklch(0.93 0.045 var(--hue)); }
+.map-hatch-ground { fill: oklch(0.93 0.045 var(--hue)); }
+.map-hatch-none { fill: var(--map-land); }
+.map-hatch-line { stroke: oklch(0.72 0.1 var(--hue)); }
 .map-hover { fill: rgb(10 10 10 / 0.07); stroke: var(--color-ink); stroke-width: 1; pointer-events: none; }
 .map-selected { fill: none; stroke: var(--color-ink); stroke-width: 1.75; stroke-linejoin: round; pointer-events: none; }
 .map-today path { fill: none; stroke: oklch(0.4 0.11 var(--hue)); stroke-width: 1.5; stroke-dasharray: 5 3.5; pointer-events: none; }
 .map-name {
-  fill: var(--color-ink-2);
-  stroke: var(--color-surface);
+  fill: oklch(0.38 0.01 70);
+  stroke: oklch(0.985 0.005 85 / 0.9);
   stroke-width: 3px;
   stroke-linejoin: round;
   paint-order: stroke;
