@@ -9,6 +9,8 @@ import { nearestSnapshot } from "@/lib/map/topology";
 import manifest from "@/generated/data-manifest.json";
 import borders from "../../../../data/borders/index.json";
 import withheld from "../../../../data/policy/withheld.json";
+import oldRulers from "../../../../data/overrides/old-rulers.json";
+import type { OldRulers } from "@/lib/data/old-rulers";
 
 export async function generateMetadata({ params, searchParams }: PageProps<"/[locale]/map">): Promise<Metadata> {
   const { locale } = await params;
@@ -40,6 +42,7 @@ export default async function MapPage({ params, searchParams }: PageProps<"/[loc
         locale={locale}
         withheld={withheld.states}
         presets={presets}
+        oldRulers={oldRulers.countries as OldRulers}
       />
     </main>
   );

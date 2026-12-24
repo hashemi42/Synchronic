@@ -190,7 +190,9 @@
       "assassination": "Assassination",
       "disaster": "Disaster"
     },
-    "noRulers": "Rulers are on record from {year} on.",
+    "noRulers": "For most countries, rulers are on record from {year} on.",
+    "rulerIn": "Ruler in {year}",
+    "noOldRuler": "No ruler on record for this year",
     "oldState": "Drawn as it stood around {year}.",
     "noOldEvents": "Events are on record from {year} on.",
     "approximate": "Borders this old are approximate, and bare land is land with no state on record.",

@@ -7,16 +7,17 @@ import { findAnchor, modelOf, useMaxLanes } from "@/components/timeline/comparis
 import { besideModel, reignAt } from "@/components/timeline/model";
 import { MapDock } from "@/components/timeline/time-dock";
 import { seedCountryFiles, useCountryFiles } from "@/components/timeline/use-country-files";
-import { displayRange, displayYear, type CalendarLocale } from "@/lib/calendar";
+import { displayRange, type CalendarLocale } from "@/lib/calendar";
 import { COMPARISON_WORDS, comparisonTitle, countryList, titleYear } from "@/lib/comparison";
 import { covers } from "@/lib/data/query";
+import { oldReign, type OldRulers } from "@/lib/data/old-rulers";
 import type { CountryFile, Presets } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { eventsIn, type MapEvent } from "@/lib/map/events";
 import type { BorderFeature } from "@/lib/map/topology";
 import { MAP_RANGE, RANGE, stepYear } from "@/lib/time";
 import { setTimelineState, useTimelineState, type TimelineState } from "@/lib/url-state";
-import { Events, MapPanel, Meanwhile, Politics, Sources, type Dataset, type Tab } from "./map-panel";
+import { Events, MapPanel, Meanwhile, OldMeanwhile, Politics, Sources, type Dataset, type Tab } from "./map-panel";
 import { MapPlate, type FeatureInfo, type Focus, type Pin } from "./map-plate";
 import { useMapData, type MapUrls } from "./use-map-data";
 
@@ -36,6 +37,7 @@ export function MapView({
   locale,
   withheld,
   presets,
+  oldRulers,
 }: {
   initialState: TimelineState;
   initialFiles: CountryFile[];
@@ -46,6 +48,7 @@ export function MapView({
   locale: CalendarLocale;
   withheld: readonly string[];
   presets: Presets;
+  oldRulers: OldRulers;
 }) {
   const t = useTranslations();
   const { year, lanes: laneIds, anchor: anchorId } = useTimelineState(initialState);
@@ -101,6 +104,14 @@ export function MapView({
       const overlord = !lane && f.role === "core" && f.of && lanes.includes(f.of) ? f.of : null;
       const look: FeatureInfo["look"] = overlord ? "dependency" : lane ? (f.role ?? "core") : "other";
       const base = { label: f.name[locale], lane: lane ?? overlord, look, country: summary.id, countryName };
+      // Before the chart begins, the curated list says who reigned over the state drawn.
+      const old = year < RANGE.from && (f.role === "core" || f.role === "beside") ? oldReign(oldRulers, summary.id, f.id, year) : null;
+      if (old) {
+        const name = old.dynasty.name[locale];
+        const reign = old.ruler ? { name: old.ruler.name[locale], title: old.title![locale], years: displayRange(old.ruler, locale, present) } : null;
+        const ruler = reign ? (locale === "fa" ? `${reign.name}، ${reign.title}` : `${reign.name}, ${reign.title}`) : null;
+        return { ...base, name, label: f.name[locale], relation: f.role === "beside" ? t("map.beside", { country: countryName }) : null, ruler, years: displayRange(old.dynasty, locale, present), reign };
+      }
       if (f.role === "core") {
         const period = summary.mainline.find((p) => covers(p, year));
         const overseer = f.of ? countries.get(f.of)?.name[locale] : undefined;
@@ -128,7 +139,7 @@ export function MapView({
       }
       return { ...base, name: f.name[locale], relation: t(f.role !== "member" ? "map.dependency" : year < RANGE.from ? "map.realm" : "map.member", { country: countryName }), ruler: null, years: null };
     },
-    [countries, lanes, year, locale, models, t, present],
+    [countries, lanes, year, locale, models, t, present, oldRulers],
   );
   const shortName = useCallback((id: string) => countries.get(id)?.name[locale] ?? id, [countries, locale]);
 
@@ -288,7 +299,7 @@ export function MapView({
                 }}
               />
             )}
-            {tab === "meanwhile" && old && <p className="leading-relaxed text-ink-2">{t("map.noRulers", { year: displayYear(RANGE.from, locale) })}</p>}
+            {tab === "meanwhile" && old && <OldMeanwhile lanes={order.map((id) => ({ id, name: shortName(id) }))} rulers={oldRulers} year={year} locale={locale} onCountry={selectCountry} />}
             {tab === "meanwhile" && !old && <Meanwhile models={order.map((id) => models.get(id)).filter((m) => m !== undefined)} year={year} locale={locale} withheld={withheld} onCountry={selectCountry} />}
             {tab === "events" && <Events events={events} year={year} locale={locale} active={activeEvent} names={new Map(summaries.map((s) => [s.id, s.name[locale]]))} onEvent={showEvent} />}
             {tab === "sources" && <Sources today={today} onToday={setToday} dataset={dataset} snapshot={data.map?.year ?? null} year={year} locale={locale} feature={selected} events={events ?? []} model={selected?.role === "core" && panelCountry ? (models.get(panelCountry) ?? null) : null} />}

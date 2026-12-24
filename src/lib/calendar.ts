@@ -118,7 +118,12 @@ export type YearSpan = { start: number; end: number | null };
 /** "1919–1925", "1919", or "۱۲۹۸–۱۳۰۴"; `present` stands for an open end. */
 export function displayRange(span: YearSpan, locale: CalendarLocale, present: string): string {
   const y = (v: number | null) => (v === null ? present : displayYear(v, locale));
-  return span.start === span.end ? y(span.start) : `${y(span.start)}–${y(span.end)}`;
+  if (span.start === span.end) return y(span.start);
+  // "522–486 BCE", not "522 BCE–486 BCE": one era mark when both ends share it.
+  const era = span.end === null ? null : eraMark(span.start, locale);
+  if (era && era === eraMark(span.end!, locale) && solarHijriYear(span.start) === null && solarHijriYear(span.end!) === null)
+    return `${formatYear(span.start, locale)}–${formatYear(span.end!, locale)} ${era}`;
+  return `${y(span.start)}–${y(span.end)}`;
 }
 
 /** The Gregorian equivalent shown beside a Solar Hijri range, or null when it would repeat the primary. */

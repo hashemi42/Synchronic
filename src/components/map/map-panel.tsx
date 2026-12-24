@@ -6,6 +6,7 @@ import { FlagImage, NoFlagMark } from "@/components/flag-image";
 import { besideModel, governmentAt, headAt, othersAt, reignAt, sameTerm, wholeOf, type LaneModel, type Reign } from "@/components/timeline/model";
 import { displayRange, displayYear, formatNumber, type CalendarLocale } from "@/lib/calendar";
 import { covers, flagFor } from "@/lib/data/query";
+import { oldReignOf, type OldRulers } from "@/lib/data/old-rulers";
 import type { MapEvent } from "@/lib/map/events";
 import type { BorderFeature } from "@/lib/map/topology";
 import { RANGE } from "@/lib/time";
@@ -177,13 +178,23 @@ export function Politics({
                 </div>
               ))}
             </dl>
+          ) : info.reign ? (
+            <dl className="mt-3 border-t border-hairline pt-3">
+              <dt className="text-[0.8125rem] text-ink-2">{t("map.rulerIn", { year: displayYear(year, locale) })}</dt>
+              <dd>
+                <span className="block font-medium text-base leading-tight">{info.reign.name}</span>
+                <span className="block text-xs text-ink-2">
+                  {info.reign.title} · <span className="year">{info.reign.years}</span>
+                </span>
+              </dd>
+            </dl>
           ) : (
             info.ruler && <p className="mt-3 border-t border-hairline pt-3">{info.ruler}</p>
           )}
           {period?.note && <p className="mt-3 text-[0.8125rem] leading-snug text-ink-2">{period.note[locale]}</p>}
           {year < RANGE.from && snapshot !== null ? (
             <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-2">
-              {t("map.oldState", { year: displayYear(snapshot, locale) })} {t("map.noRulers", { year: displayYear(RANGE.from, locale) })}
+              {t("map.oldState", { year: displayYear(snapshot, locale) })} {!info.reign && t("map.noRulers", { year: displayYear(RANGE.from, locale) })}
             </p>
           ) : (
             !info.country && snapshot !== null && (
@@ -376,5 +387,35 @@ export function Sources({ today, onToday, dataset, snapshot, year, locale, featu
         </section>
       )}
     </div>
+  );
+}
+
+/** Meanwhile before the chart begins: who reigned in each country on the list, where the curated list knows. */
+export function OldMeanwhile({ lanes, rulers, year, locale, onCountry }: { lanes: { id: string; name: string }[]; rulers: OldRulers; year: number; locale: CalendarLocale; onCountry: (id: string) => void }) {
+  const t = useTranslations();
+  if (lanes.length === 0) return <p className="text-ink-2">{t("lane.empty")}</p>;
+  const rows = lanes.map((lane) => ({ ...lane, reign: oldReignOf(rulers, lane.id, year) }));
+  return (
+    <>
+      <ul className="divide-y divide-hairline">
+        {rows.map(({ id, name, reign }) => (
+          <li key={id} data-country={id} className="flex items-start gap-3 py-2.5 first:pt-0">
+            <span aria-hidden="true" className="mt-1 h-9 w-1 shrink-0 rounded-full bg-lane-1" />
+            <div className="min-w-0 flex-1">
+              <button type="button" onClick={() => onCountry(id)} className="text-start text-xs text-ink-2 underline decoration-edge underline-offset-2 hover:decoration-ink">
+                {name}
+              </button>
+              <p className="font-medium text-base leading-snug">{reign ? reign.ruler.name[locale] : t("map.noOldRuler")}</p>
+              {reign && (
+                <p className="text-xs text-ink-2">
+                  {reign.title[locale]} · {reign.dynasty.name[locale]} · <span className="year">{displayRange(reign.ruler, locale, t("lane.present"))}</span>
+                </p>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+      {rows.some((r) => !r.reign) && <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-2">{t("map.noRulers", { year: displayYear(RANGE.from, locale) })}</p>}
+    </>
   );
 }

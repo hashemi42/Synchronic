@@ -47,6 +47,11 @@ describe("display years (L-4)", () => {
     expect(displayRange({ start: 1919, end: 1925 }, "en", "today")).toBe("1919–1925");
     expect(gregorianRange({ start: 1919, end: 1925 }, "en", "today")).toBeNull();
     expect(displayRange({ start: 1990, end: null }, "en", "today")).toBe("1990–today");
+    // One era mark when both ends share it; both when the range crosses into the Common Era.
+    expect(displayRange({ start: -522, end: -486 }, "en", "today")).toBe("522–486 BCE");
+    expect(displayRange({ start: 531, end: 579 }, "en", "today")).toBe("531–579 CE");
+    expect(displayRange({ start: -2, end: 4 }, "en", "today")).toBe("2 BCE–4 CE");
+    expect(displayRange({ start: -522, end: -486 }, "fa", "اکنون")).toBe("۵۲۲–۴۸۶ پ.م");
   });
 
   it("leads with Solar Hijri in Persian and offers the Gregorian years as secondary", () => {

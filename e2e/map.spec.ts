@@ -68,7 +68,7 @@ test.describe("map @both", () => {
     await expect(state(page, "roman-empire")).toHaveAttribute("data-tint", "true");
     // By keyboard: on a phone the name has no room at this scale.
     await openPanel(page);
-    await expect(panel(page)).toContainText("Rulers are on record from 1789 on.");
+    await expect(panel(page)).toContainText("Vologases III");
     expect(await axe(page)).toEqual([]);
     // An era opens on the year last seen in it.
     await era("Modern").click();
@@ -77,6 +77,24 @@ test.describe("map @both", () => {
     await expect(field).toHaveValue("117");
     await page.getByRole("list", { name: "View" }).getByRole("link", { name: "Infographic" }).click();
     await expect(page.getByRole("slider", { name: "Selected year" })).toHaveAttribute("aria-valuenow", "1789");
+  });
+
+  test("names who reigned over an old state, in the panel and in Meanwhile", async ({ page }) => {
+    await open(page, "/en/map?year=-500&lanes=iran,uk");
+    await openPanel(page);
+    await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("Achaemenid Empire");
+    await expect(panel(page)).toContainText("Ruler in 500 BCE");
+    await expect(panel(page)).toContainText("Darius the Great");
+    await expect(panel(page)).toContainText("King of Kings · 522–486 BCE");
+    await expect(panel(page)).not.toContainText("on record");
+    await page.getByRole("tab", { name: "Meanwhile" }).click();
+    await expect(panel(page).locator('[data-country="iran"]')).toContainText("Darius the Great");
+    await expect(panel(page).locator('[data-country="uk"]')).toContainText("No ruler on record for this year");
+    await expect(panel(page)).toContainText("For most countries, rulers are on record from 1789 on.");
+    await open(page, "/fa/map?year=540&lanes=iran");
+    await openPanel(page);
+    await expect(panel(page)).toContainText("خسرو انوشیروان");
+    await expect(panel(page)).toContainText("فرمانروا در ۵۴۰ م");
   });
 
   test("a link to an old year opens on it, in Persian too, without a mismatch", async ({ page }) => {

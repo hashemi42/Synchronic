@@ -22,6 +22,8 @@ export type FeatureInfo = {
   relation: string | null;
   ruler: string | null;
   years: string | null;
+  /** Before the chart begins: who reigned, from the curated list of old rulers. */
+  reign?: { name: string; title: string; years: string } | null;
 };
 export type Pin = { id: string; name: string; at: [number, number]; number: number };
 

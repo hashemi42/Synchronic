@@ -1,0 +1,821 @@
+{
+  "description": "Rulers of the states the map draws before the chart begins (1789), by the id of the border feature. Curated: each dynasty cites the article its list follows; dates are years of accession, BCE as negative numbers.",
+  "countries": {
+    "iran": [
+      {
+        "feature": "achaemenid-empire",
+        "name": {
+          "en": "Achaemenid Empire",
+          "fa": "شاهنشاهی هخامنشی"
+        },
+        "start": -550,
+        "end": -330,
+        "title": {
+          "en": "King of Kings",
+          "fa": "شاهنشاه"
+        },
+        "source": {
+          "title": "Achaemenid Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Cyrus the Great",
+              "fa": "کوروش بزرگ"
+            },
+            "start": -550,
+            "end": -530
+          },
+          {
+            "name": {
+              "en": "Cambyses II",
+              "fa": "کمبوجیه دوم"
+            },
+            "start": -530,
+            "end": -522
+          },
+          {
+            "name": {
+              "en": "Darius the Great",
+              "fa": "داریوش بزرگ"
+            },
+            "start": -522,
+            "end": -486
+          },
+          {
+            "name": {
+              "en": "Xerxes I",
+              "fa": "خشایارشا"
+            },
+            "start": -486,
+            "end": -465
+          },
+          {
+            "name": {
+              "en": "Artaxerxes I",
+              "fa": "اردشیر یکم"
+            },
+            "start": -465,
+            "end": -424
+          },
+          {
+            "name": {
+              "en": "Darius II",
+              "fa": "داریوش دوم"
+            },
+            "start": -424,
+            "end": -404
+          },
+          {
+            "name": {
+              "en": "Artaxerxes II",
+              "fa": "اردشیر دوم"
+            },
+            "start": -404,
+            "end": -358
+          },
+          {
+            "name": {
+              "en": "Artaxerxes III",
+              "fa": "اردشیر سوم"
+            },
+            "start": -358,
+            "end": -338
+          },
+          {
+            "name": {
+              "en": "Artaxerxes IV",
+              "fa": "اردشیر چهارم"
+            },
+            "start": -338,
+            "end": -336
+          },
+          {
+            "name": {
+              "en": "Darius III",
+              "fa": "داریوش سوم"
+            },
+            "start": -336,
+            "end": -330
+          }
+        ]
+      },
+      {
+        "feature": "parthian-empire",
+        "name": {
+          "en": "Parthian Empire",
+          "fa": "شاهنشاهی اشکانی"
+        },
+        "start": -247,
+        "end": 224,
+        "title": {
+          "en": "King of Kings",
+          "fa": "شاهنشاه"
+        },
+        "source": {
+          "title": "Parthian Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parthian_Empire"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Arsaces I",
+              "fa": "ارشک یکم"
+            },
+            "start": -247,
+            "end": -217,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Arsaces II",
+              "fa": "ارشک دوم"
+            },
+            "start": -217,
+            "end": -191,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Phriapatius",
+              "fa": "فریاپت"
+            },
+            "start": -191,
+            "end": -176,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Phraates I",
+              "fa": "فرهاد یکم"
+            },
+            "start": -176,
+            "end": -171,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Mithridates I",
+              "fa": "مهرداد یکم"
+            },
+            "start": -171,
+            "end": -132,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Phraates II",
+              "fa": "فرهاد دوم"
+            },
+            "start": -132,
+            "end": -127,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Artabanus I",
+              "fa": "اردوان یکم"
+            },
+            "start": -127,
+            "end": -124,
+            "title": {
+              "en": "King",
+              "fa": "شاه"
+            }
+          },
+          {
+            "name": {
+              "en": "Mithridates II",
+              "fa": "مهرداد دوم"
+            },
+            "start": -124,
+            "end": -91
+          },
+          {
+            "name": {
+              "en": "Gotarzes I",
+              "fa": "گودرز یکم"
+            },
+            "start": -91,
+            "end": -87
+          },
+          {
+            "name": {
+              "en": "Mithridates III",
+              "fa": "مهرداد سوم"
+            },
+            "start": -87,
+            "end": -80
+          },
+          {
+            "name": {
+              "en": "Orodes I",
+              "fa": "ارد یکم"
+            },
+            "start": -80,
+            "end": -75
+          },
+          {
+            "name": {
+              "en": "Sinatruces",
+              "fa": "سیناتروک"
+            },
+            "start": -75,
+            "end": -69
+          },
+          {
+            "name": {
+              "en": "Phraates III",
+              "fa": "فرهاد سوم"
+            },
+            "start": -69,
+            "end": -57
+          },
+          {
+            "name": {
+              "en": "Orodes II",
+              "fa": "ارد دوم"
+            },
+            "start": -57,
+            "end": -37
+          },
+          {
+            "name": {
+              "en": "Phraates IV",
+              "fa": "فرهاد چهارم"
+            },
+            "start": -37,
+            "end": -2
+          },
+          {
+            "name": {
+              "en": "Phraates V",
+              "fa": "فرهاد پنجم"
+            },
+            "start": -2,
+            "end": 4
+          },
+          {
+            "name": {
+              "en": "Orodes III",
+              "fa": "ارد سوم"
+            },
+            "start": 4,
+            "end": 6
+          },
+          {
+            "name": {
+              "en": "Vonones I",
+              "fa": "ونن یکم"
+            },
+            "start": 8,
+            "end": 12
+          },
+          {
+            "name": {
+              "en": "Artabanus II",
+              "fa": "اردوان دوم"
+            },
+            "start": 12,
+            "end": 38
+          },
+          {
+            "name": {
+              "en": "Vardanes I",
+              "fa": "وردان یکم"
+            },
+            "start": 40,
+            "end": 46
+          },
+          {
+            "name": {
+              "en": "Gotarzes II",
+              "fa": "گودرز دوم"
+            },
+            "start": 46,
+            "end": 51
+          },
+          {
+            "name": {
+              "en": "Vologases I",
+              "fa": "بلاش یکم"
+            },
+            "start": 51,
+            "end": 78
+          },
+          {
+            "name": {
+              "en": "Pacorus II",
+              "fa": "پاکر دوم"
+            },
+            "start": 78,
+            "end": 110
+          },
+          {
+            "name": {
+              "en": "Vologases III",
+              "fa": "بلاش سوم"
+            },
+            "start": 110,
+            "end": 147
+          },
+          {
+            "name": {
+              "en": "Vologases IV",
+              "fa": "بلاش چهارم"
+            },
+            "start": 147,
+            "end": 191
+          },
+          {
+            "name": {
+              "en": "Vologases V",
+              "fa": "بلاش پنجم"
+            },
+            "start": 191,
+            "end": 208
+          },
+          {
+            "name": {
+              "en": "Vologases VI",
+              "fa": "بلاش ششم"
+            },
+            "start": 208,
+            "end": 213
+          },
+          {
+            "name": {
+              "en": "Artabanus IV",
+              "fa": "اردوان چهارم"
+            },
+            "start": 213,
+            "end": 224
+          }
+        ]
+      },
+      {
+        "feature": "sasanian-empire",
+        "name": {
+          "en": "Sasanian Empire",
+          "fa": "شاهنشاهی ساسانی"
+        },
+        "start": 224,
+        "end": 651,
+        "title": {
+          "en": "King of Kings",
+          "fa": "شاهنشاه"
+        },
+        "source": {
+          "title": "Sasanian Empire — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sasanian_Empire"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Ardashir I",
+              "fa": "اردشیر بابکان"
+            },
+            "start": 224,
+            "end": 242
+          },
+          {
+            "name": {
+              "en": "Shapur I",
+              "fa": "شاپور یکم"
+            },
+            "start": 242,
+            "end": 270
+          },
+          {
+            "name": {
+              "en": "Hormizd I",
+              "fa": "هرمز یکم"
+            },
+            "start": 270,
+            "end": 271
+          },
+          {
+            "name": {
+              "en": "Bahram I",
+              "fa": "بهرام یکم"
+            },
+            "start": 271,
+            "end": 274
+          },
+          {
+            "name": {
+              "en": "Bahram II",
+              "fa": "بهرام دوم"
+            },
+            "start": 274,
+            "end": 293
+          },
+          {
+            "name": {
+              "en": "Narseh",
+              "fa": "نرسه"
+            },
+            "start": 293,
+            "end": 302
+          },
+          {
+            "name": {
+              "en": "Hormizd II",
+              "fa": "هرمز دوم"
+            },
+            "start": 302,
+            "end": 309
+          },
+          {
+            "name": {
+              "en": "Shapur II",
+              "fa": "شاپور دوم"
+            },
+            "start": 309,
+            "end": 379
+          },
+          {
+            "name": {
+              "en": "Ardashir II",
+              "fa": "اردشیر دوم"
+            },
+            "start": 379,
+            "end": 383
+          },
+          {
+            "name": {
+              "en": "Shapur III",
+              "fa": "شاپور سوم"
+            },
+            "start": 383,
+            "end": 388
+          },
+          {
+            "name": {
+              "en": "Bahram IV",
+              "fa": "بهرام چهارم"
+            },
+            "start": 388,
+            "end": 399
+          },
+          {
+            "name": {
+              "en": "Yazdegerd I",
+              "fa": "یزدگرد یکم"
+            },
+            "start": 399,
+            "end": 420
+          },
+          {
+            "name": {
+              "en": "Bahram V",
+              "fa": "بهرام گور"
+            },
+            "start": 420,
+            "end": 438
+          },
+          {
+            "name": {
+              "en": "Yazdegerd II",
+              "fa": "یزدگرد دوم"
+            },
+            "start": 438,
+            "end": 457
+          },
+          {
+            "name": {
+              "en": "Hormizd III",
+              "fa": "هرمز سوم"
+            },
+            "start": 457,
+            "end": 459
+          },
+          {
+            "name": {
+              "en": "Peroz I",
+              "fa": "پیروز یکم"
+            },
+            "start": 459,
+            "end": 484
+          },
+          {
+            "name": {
+              "en": "Balash",
+              "fa": "بلاش"
+            },
+            "start": 484,
+            "end": 488
+          },
+          {
+            "name": {
+              "en": "Kavad I",
+              "fa": "قباد یکم"
+            },
+            "start": 488,
+            "end": 496
+          },
+          {
+            "name": {
+              "en": "Jamasp",
+              "fa": "جاماسب"
+            },
+            "start": 496,
+            "end": 498
+          },
+          {
+            "name": {
+              "en": "Kavad I",
+              "fa": "قباد یکم"
+            },
+            "start": 498,
+            "end": 531
+          },
+          {
+            "name": {
+              "en": "Khosrow I",
+              "fa": "خسرو انوشیروان"
+            },
+            "start": 531,
+            "end": 579
+          },
+          {
+            "name": {
+              "en": "Hormizd IV",
+              "fa": "هرمز چهارم"
+            },
+            "start": 579,
+            "end": 590
+          },
+          {
+            "name": {
+              "en": "Khosrow II",
+              "fa": "خسرو پرویز"
+            },
+            "start": 590,
+            "end": 628
+          },
+          {
+            "name": {
+              "en": "Ardashir III",
+              "fa": "اردشیر سوم"
+            },
+            "start": 628,
+            "end": 630
+          },
+          {
+            "name": {
+              "en": "Boran",
+              "fa": "پوراندخت"
+            },
+            "start": 630,
+            "end": 631,
+            "title": {
+              "en": "Queen of Queens",
+              "fa": "شهبانو"
+            }
+          },
+          {
+            "name": {
+              "en": "Yazdegerd III",
+              "fa": "یزدگرد سوم"
+            },
+            "start": 632,
+            "end": 651
+          }
+        ]
+      },
+      {
+        "feature": "safavid-dynasty",
+        "name": {
+          "en": "Safavid Iran",
+          "fa": "ایران صفوی"
+        },
+        "start": 1501,
+        "end": 1736,
+        "title": {
+          "en": "Shah",
+          "fa": "شاه"
+        },
+        "source": {
+          "title": "Safavid Iran — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Safavid_Iran"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Ismail I",
+              "fa": "شاه اسماعیل یکم"
+            },
+            "start": 1501,
+            "end": 1524
+          },
+          {
+            "name": {
+              "en": "Tahmasp I",
+              "fa": "شاه تهماسب یکم"
+            },
+            "start": 1524,
+            "end": 1576
+          },
+          {
+            "name": {
+              "en": "Ismail II",
+              "fa": "شاه اسماعیل دوم"
+            },
+            "start": 1576,
+            "end": 1577
+          },
+          {
+            "name": {
+              "en": "Mohammad Khodabanda",
+              "fa": "محمد خدابنده"
+            },
+            "start": 1578,
+            "end": 1587
+          },
+          {
+            "name": {
+              "en": "Abbas the Great",
+              "fa": "شاه عباس بزرگ"
+            },
+            "start": 1588,
+            "end": 1629
+          },
+          {
+            "name": {
+              "en": "Safi",
+              "fa": "شاه صفی"
+            },
+            "start": 1629,
+            "end": 1642
+          },
+          {
+            "name": {
+              "en": "Abbas II",
+              "fa": "شاه عباس دوم"
+            },
+            "start": 1642,
+            "end": 1666
+          },
+          {
+            "name": {
+              "en": "Suleiman I",
+              "fa": "شاه سلیمان"
+            },
+            "start": 1666,
+            "end": 1694
+          },
+          {
+            "name": {
+              "en": "Soltan Hoseyn",
+              "fa": "شاه سلطان حسین"
+            },
+            "start": 1694,
+            "end": 1722
+          },
+          {
+            "name": {
+              "en": "Tahmasp II",
+              "fa": "شاه تهماسب دوم"
+            },
+            "start": 1722,
+            "end": 1732
+          },
+          {
+            "name": {
+              "en": "Abbas III",
+              "fa": "شاه عباس سوم"
+            },
+            "start": 1732,
+            "end": 1736
+          }
+        ]
+      },
+      {
+        "feature": "afsharid-iran",
+        "name": {
+          "en": "Afsharid Iran",
+          "fa": "ایران افشاری"
+        },
+        "start": 1736,
+        "end": 1796,
+        "title": {
+          "en": "Shah",
+          "fa": "شاه"
+        },
+        "source": {
+          "title": "Afsharid Iran — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Afsharid_Iran"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Nader Shah",
+              "fa": "نادرشاه"
+            },
+            "start": 1736,
+            "end": 1747
+          },
+          {
+            "name": {
+              "en": "Adel Shah",
+              "fa": "عادل‌شاه"
+            },
+            "start": 1747,
+            "end": 1748
+          },
+          {
+            "name": {
+              "en": "Shahrokh Shah",
+              "fa": "شاهرخ‌شاه"
+            },
+            "start": 1748,
+            "end": 1796
+          }
+        ]
+      },
+      {
+        "feature": "zand-dynasty",
+        "name": {
+          "en": "Zand Iran",
+          "fa": "ایران زندیه"
+        },
+        "start": 1751,
+        "end": 1794,
+        "title": {
+          "en": "Zand ruler",
+          "fa": "فرمانروای زند"
+        },
+        "source": {
+          "title": "Zand Iran — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zand_dynasty"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Karim Khan Zand",
+              "fa": "کریم‌خان زند"
+            },
+            "start": 1751,
+            "end": 1779,
+            "title": {
+              "en": "Vakil",
+              "fa": "وکیل‌الرعایا"
+            }
+          },
+          {
+            "name": {
+              "en": "Sadeq Khan Zand",
+              "fa": "صادق‌خان زند"
+            },
+            "start": 1779,
+            "end": 1781
+          },
+          {
+            "name": {
+              "en": "Ali-Morad Khan Zand",
+              "fa": "علی‌مرادخان زند"
+            },
+            "start": 1781,
+            "end": 1785
+          },
+          {
+            "name": {
+              "en": "Jafar Khan Zand",
+              "fa": "جعفرخان زند"
+            },
+            "start": 1785,
+            "end": 1789
+          },
+          {
+            "name": {
+              "en": "Lotf Ali Khan",
+              "fa": "لطفعلی‌خان زند"
+            },
+            "start": 1789,
+            "end": 1794
+          }
+        ]
+      }
+    ]
+  }
+}
