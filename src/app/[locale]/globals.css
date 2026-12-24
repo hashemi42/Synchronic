@@ -105,15 +105,19 @@ html[lang="fa"] body {
  * The map. Sea and land are neutral; only the lanes' lands take their hue: full tint for the state on
  * the lane, paler beside it, hatched for land it ruled overseas. The --color-lane-* utilities are inline, so the steps are written out.
  */
-.map-frame { height: 24rem; }
-.map-panel { height: 26rem; }
-@media (min-width: 64rem) {
-  .map-stage { height: clamp(20rem, calc(100svh - 24.5rem), 46rem); }
-  .map-frame, .map-panel { height: auto; }
+.map-full { position: relative; flex: 1; min-height: 24rem; overflow: hidden; }
+/* On the map page the top bar floats over the sea: only its controls are drawn. */
+body:has(.map-full) .top-bar { position: absolute; inset: 0 0 auto; z-index: 30; border: 0; background: none; pointer-events: none; }
+body:has(.map-full) .top-bar nav { max-width: none; flex-wrap: nowrap; padding-block: 0.75rem; }
+body:has(.map-full) .top-bar nav > div { pointer-events: auto; }
+body:has(.map-full) .top-bar :is(ul, button) { border-color: transparent; background: var(--color-surface); box-shadow: var(--shadow-float); }
+body:has(.map-full) .top-bar-logo { padding: 0.4375rem 0.875rem; border-radius: 999px; background: var(--color-surface); box-shadow: var(--shadow-float); }
+body:has(.map-full) .top-bar-github { display: none; }
+@media (max-width: 40rem) {
+  body:has(.map-full) .top-bar-logo { display: none; }
 }
 .map-sea { background-color: var(--color-fill); }
 .map-sea path { vector-effect: non-scaling-stroke; }
-.map-graticule { fill: none; stroke: var(--color-hairline); stroke-width: 1; }
 .map-land { fill: var(--color-surface); stroke: var(--color-edge); stroke-width: 0.75; }
 .map-state { fill: var(--color-surface); stroke: #b5b5b5; stroke-width: 0.7; stroke-linejoin: round; }
 .map-state[data-role="core"] { fill: oklch(0.8 0.09 var(--hue)); }

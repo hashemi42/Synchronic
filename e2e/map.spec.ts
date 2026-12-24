@@ -11,6 +11,18 @@ async function open(page: Page, url: string) {
   await expect(map(page).locator("[data-feature]").first()).toBeAttached();
 }
 
+/** The panel is closed until a state is chosen; the keyboard has a button for it. */
+async function openPanel(page: Page) {
+  await page.getByRole("button", { name: "About the map" }).or(page.getByRole("button", { name: "دربارهٔ نقشه" })).focus();
+  await page.keyboard.press("Enter");
+  await expect(panel(page)).toBeVisible();
+}
+
+async function axe(page: Page) {
+  const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+  return violations.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(", ")}`);
+}
+
 /** Clicks a state at the spot of its name, which always lies on its own land. */
 async function clickState(page: Page, name: string, options: { modifiers?: "Shift"[] } = {}) {
   const box = (await map(page).locator("text", { hasText: name }).first().boundingBox())!;
@@ -21,6 +33,19 @@ async function clickState(page: Page, name: string, options: { modifiers?: "Shif
 }
 
 test.describe("map @both", () => {
+  test("fills the window with nothing over it but the bar and the dock, until a state is chosen", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=germany,france");
+    const window_ = page.viewportSize()!;
+    expect(await map(page).boundingBox()).toEqual({ x: 0, y: 0, ...window_ });
+    expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBe(0);
+    await expect(panel(page)).toHaveCount(0);
+    await expect(map(page).locator("[data-pin]")).toHaveCount(0);
+    await clickState(page, "German Empire");
+    await expect(panel(page)).toContainText("Wilhelm II");
+    await page.keyboard.press("Escape");
+    await expect(panel(page)).toHaveCount(0);
+  });
+
   test("the view switch keeps the comparison both ways, and so does the language", async ({ page }) => {
     await page.goto("/en?year=1914&lanes=uk,germany");
     await page.getByRole("list", { name: "View" }).getByRole("link", { name: "Map" }).click();
@@ -38,8 +63,11 @@ test.describe("map @both", () => {
   test("draws the snapshot nearest to the year, and says which", async ({ page }) => {
     await open(page, "/en/map?year=1919&lanes=iran,uk");
     await expect(map(page)).toHaveAttribute("data-snapshot", "1920");
-    await expect(page.getByLabel("Borders of")).toHaveValue("1920");
-    await page.getByLabel("Borders of").selectOption("1871");
+    await openPanel(page);
+    await page.getByRole("tab", { name: "Sources" }).click();
+    await expect(panel(page)).toContainText("Borders of 1920");
+    await page.getByRole("textbox", { name: "Year", exact: true }).fill("1871");
+    await page.keyboard.press("Enter");
     await expect(page).toHaveURL(/year=1871/);
     await expect(map(page)).toHaveAttribute("data-snapshot", "1871");
   });
@@ -48,11 +76,13 @@ test.describe("map @both", () => {
     // The snapshot is 1942; Truman followed Roosevelt in 1945.
     await open(page, "/en/map?year=1945&lanes=us");
     await expect(map(page)).toHaveAttribute("data-snapshot", "1942");
+    await openPanel(page);
     await expect(panel(page)).toContainText("Harry S. Truman");
   });
 
   test("the tabs move by arrow key and show the other lanes and the sources", async ({ page }) => {
     await open(page, "/en/map?year=1914&lanes=uk,germany");
+    await openPanel(page);
     await page.getByRole("tab", { name: "Politics" }).focus();
     await page.keyboard.press("ArrowRight");
     await expect(page.getByRole("tab", { name: "Meanwhile" })).toBeFocused();
@@ -65,6 +95,7 @@ test.describe("map @both", () => {
 
   test("events have the same numbers in the list and on the map", async ({ page }) => {
     await open(page, "/en/map?year=1919&lanes=uk,germany");
+    await openPanel(page);
     await page.getByRole("tab", { name: "Events" }).click();
     const first = panel(page).getByRole("listitem").first().getByRole("button");
     await expect(first).toContainText("1");
@@ -75,6 +106,7 @@ test.describe("map @both", () => {
 
   test("every state is in the list, and choosing one opens it", async ({ page }) => {
     await open(page, "/en/map?year=1914&lanes=uk");
+    await openPanel(page);
     await panel(page).getByText(/^All \d+ states/).click();
     const count = await map(page).locator("[data-feature]").count();
     await expect(panel(page).getByRole("listitem")).toHaveCount(count);
@@ -95,12 +127,15 @@ test.describe("map @both", () => {
 
   test("today's borders are drawn on request", async ({ page }) => {
     await open(page, "/en/map?year=1914&lanes=turkey");
+    await openPanel(page);
+    await page.getByRole("tab", { name: "Sources" }).click();
     await page.getByLabel("Today's borders").check();
     await expect(map(page).locator(".map-today path")).toHaveCount(1);
   });
 
   test("a year with no state of its own keeps the panel on the country", async ({ page }) => {
     await open(page, "/en/map?year=1942&lanes=austria");
+    await openPanel(page);
     await expect(panel(page)).not.toBeEmpty();
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Austria in 1942");
   });
@@ -112,11 +147,11 @@ test.describe("map @both", () => {
       page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
       await open(page, `/${locale}/map?year=1919&lanes=iran,uk,russia,turkey`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)).toBe(false);
+      expect(await axe(page)).toEqual([]);
+      await openPanel(page);
       for (const tab of await page.getByRole("tab").all()) {
         await tab.click();
-        await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
-        const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
-        expect(violations.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
+        expect(await axe(page)).toEqual([]);
       }
       expect(errors).toEqual([]);
     });
@@ -125,8 +160,10 @@ test.describe("map @both", () => {
 test.describe("map with a mouse and keyboard", () => {
   test("hover names the state and its ruler; click opens it; Shift + click adds its lane", async ({ page }) => {
     await open(page, "/en/map?year=1914&lanes=germany");
-    await clickState(page, "France");
+    const name = (await map(page).locator("text", { hasText: "France" }).first().boundingBox())!;
+    await page.mouse.move(name.x + name.width / 2, name.y + name.height / 2);
     await expect(page.locator("[data-map-tooltip]")).toContainText("Raymond Poincaré");
+    await clickState(page, "France");
     await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("Third Republic");
     await clickState(page, "France", { modifiers: ["Shift"] });
     await expect(page).toHaveURL(/germany(,|%2C)france/);
@@ -143,7 +180,7 @@ test.describe("map with a mouse and keyboard", () => {
     await page.mouse.up();
     const panned = await matrix();
     expect(panned).not.toBe(before);
-    await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("German Empire");
+    await expect(panel(page)).toHaveCount(0);
     await map(page).focus();
     await page.keyboard.press("ArrowRight");
     expect(await matrix()).not.toBe(panned);

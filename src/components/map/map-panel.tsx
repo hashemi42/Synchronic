@@ -15,8 +15,9 @@ export type Tab = (typeof TABS)[number];
 export type Dataset = { name: string; version: string; url: string; license: string; licenseUrl: string; attribution: string; changes: string; sources: { title: string; url: string }[] };
 
 /** MA-5: the side panel, four tabs. */
-export function MapPanel({ tab, onTab, children }: { tab: Tab; onTab: (tab: Tab) => void; children: ReactNode }) {
+export function MapPanel({ tab, onTab, onClose, children }: { tab: Tab; onTab: (tab: Tab) => void; onClose: () => void; children: ReactNode }) {
   const t = useTranslations("map");
+  const close = useTranslations("add")("close");
   const id = useId();
   const list = useRef<HTMLDivElement>(null);
   const onKeyDown = (e: KeyboardEvent) => {
@@ -30,7 +31,8 @@ export function MapPanel({ tab, onTab, children }: { tab: Tab; onTab: (tab: Tab)
   };
   return (
     <div className="flex min-h-0 flex-1 flex-col">
-      <div ref={list} role="tablist" aria-label={t("panel")} onKeyDown={onKeyDown} className="flex shrink-0 gap-x-5 border-b border-hairline px-4 pt-1.5">
+      <div className="flex shrink-0 items-center border-b border-hairline pe-2">
+      <div ref={list} role="tablist" aria-label={t("panel")} onKeyDown={onKeyDown} className="flex flex-1 gap-x-4 px-4 pt-1.5">
         {TABS.map((name) => (
           <button
             key={name}
@@ -46,6 +48,12 @@ export function MapPanel({ tab, onTab, children }: { tab: Tab; onTab: (tab: Tab)
             {t(`tab.${name}`)}
           </button>
         ))}
+      </div>
+        <button type="button" onClick={onClose} aria-label={close} title={close} className="flex size-8 shrink-0 items-center justify-center rounded-full text-ink-2 hover:bg-fill hover:text-ink">
+          <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
+            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
+          </svg>
+        </button>
       </div>
       <div
         role="tabpanel"
@@ -298,7 +306,7 @@ const Out = ({ href, children }: { href: string; children: ReactNode }) => (
 );
 
 /** Where the borders, the state and the events come from; the licence asks for the first (CC BY 4.0). */
-export function Sources({ dataset, snapshot, year, locale, feature, events, model }: { dataset: Dataset; snapshot: number | null; year: number; locale: CalendarLocale; feature: BorderFeature | null; events: MapEvent[]; model: LaneModel | null }) {
+export function Sources({ today, onToday, dataset, snapshot, year, locale, feature, events, model }: { today: boolean; onToday: (on: boolean) => void; dataset: Dataset; snapshot: number | null; year: number; locale: CalendarLocale; feature: BorderFeature | null; events: MapEvent[]; model: LaneModel | null }) {
   const t = useTranslations("map");
   const period = model?.mainline.find((p) => covers(p, year));
   const state = period?.state ? model!.states.get(period.state) : undefined;
@@ -317,6 +325,11 @@ export function Sources({ dataset, snapshot, year, locale, feature, events, mode
           </Out>
         </p>
         <p className="mt-1 text-ink-2">{t("changes")}</p>
+        {/* MA-7 */}
+        <label className="mt-1.5 flex min-h-6 cursor-pointer items-center gap-2 font-medium">
+          <input type="checkbox" checked={today} onChange={(e) => onToday(e.target.checked)} className="size-4 accent-ink" />
+          {t("today")}
+        </label>
         {dataset.sources.map((s) => (
           <p key={s.url} dir="ltr" lang="en" className="mt-1 text-start text-xs">
             <Out href={s.url}>{s.title}</Out>

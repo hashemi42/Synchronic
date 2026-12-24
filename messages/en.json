@@ -145,8 +145,6 @@
     "controls": "Map view",
     "zoomIn": "Zoom in",
     "zoomOut": "Zoom out",
-    "fitLanes": "Back to your lanes",
-    "fitWorld": "Whole world",
     "borders": "Borders of",
     "bordersOf": "Borders of {year}",
     "today": "Today's borders",

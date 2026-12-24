@@ -24,12 +24,13 @@ export type FeatureInfo = {
 };
 export type Pin = { id: string; name: string; at: [number, number]; number: number };
 
+/** `narrow`: only on a phone, where the panel would cover the state just tapped. */
+export type Focus = { key: string; box: Box; narrow?: boolean };
+
 type Props = {
   map: BorderMap | null;
   land: string | null;
   today: BorderMap | null;
-  graticule: string;
-  outline: string;
   lanes: string[];
   selected: string | null;
   info: (feature: BorderFeature) => FeatureInfo;
@@ -38,8 +39,9 @@ type Props = {
   pins: Pin[];
   activePin: string | null;
   /** Bring this place into view when it changes. */
-  focus: { key: string; box: Box } | null;
-  insets: Insets;
+  focus: Focus | null;
+  /** The panel is open: on a wide window it covers the end side. */
+  panel: boolean;
   locale: CalendarLocale;
   onSelect: (feature: BorderFeature | null) => void;
   onAdd: (country: string) => void;
@@ -49,8 +51,13 @@ type Props = {
 
 const PAN = 60;
 
+/** Room kept clear around the lanes' lands for the top bar and the dock, which float over the map. */
+const NARROW: Insets = { left: 16, right: 16, top: 76, bottom: 136 };
+const WIDE: Insets = { left: 48, right: 48, top: 84, bottom: 116 };
+const PANEL = 376;
+
 export function MapPlate(props: Props) {
-  const { map, land, today, graticule, outline, lanes, selected, info, shortName, pins, activePin, focus, insets, locale, onSelect, onAdd, onPin, children } = props;
+  const { map, land, today, lanes, selected, info, shortName, pins, activePin, focus, panel, locale, onSelect, onAdd, onPin, children } = props;
   const t = useTranslations("map");
   const root = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<Size>({ width: 0, height: 0 });
@@ -58,6 +65,7 @@ export function MapPlate(props: Props) {
   const [moved, setMoved] = useState<Viewport | null>(null);
   const [hover, setHover] = useState<{ id: string; x: number; y: number } | null>(null);
   const [dragging, setDragging] = useState(false);
+  const insets = size.width < 640 ? NARROW : WIDE;
   const uid = useId().replaceAll(":", "");
   const hintId = `${uid}-hint`;
 
@@ -108,25 +116,30 @@ export function MapPlate(props: Props) {
   }, []);
 
   const focusKey = focus?.key ?? null;
-  const focusBox = useRef(focus?.box);
+  const focusOn = useRef(focus);
+  const room = useRef(insets);
   useEffect(() => {
-    focusBox.current = focus?.box;
+    focusOn.current = focus;
+    // On a phone the panel is a sheet over the lower 45% of the map, above the dock.
+    room.current = !panel ? insets : size.width < 640 ? { ...insets, bottom: size.height * 0.45 + 144 } : locale === "fa" ? { ...insets, left: PANEL } : { ...insets, right: PANEL };
   });
   useEffect(() => {
-    if (!focusKey || !focusBox.current) return;
+    if (!focusKey || !focusOn.current) return;
     const { size: s, view: v } = latest.current;
-    const box = focusBox.current;
+    const { box, narrow } = focusOn.current;
+    if (narrow && s.width >= 640) return;
+    const insets = room.current;
     const target = fitBox(box, s, insets, Math.max(v.k, 5));
     // Already in plain sight: the map stays where the reader put it.
     const [x0, y0, x1, y1] = [box[0] * v.k + v.x, box[1] * v.k + v.y, box[2] * v.k + v.x, box[3] * v.k + v.y];
     if (x0 >= insets.left && x1 <= s.width - insets.right && y0 >= insets.top && y1 <= s.height - insets.bottom && (x1 - x0 > 24 || y1 - y0 > 24 || box[0] === box[2])) return;
     glide(target);
-  }, [focusKey, insets, glide]);
+  }, [focusKey, glide]);
 
   const zoomBy = (factor: number) =>
     glide(zoomAt(view, factor, insets.left + (size.width - insets.left - insets.right) / 2, size.height / 2, size));
 
-  // MA-8: drag to pan, pinch or Ctrl + scroll to zoom. Listeners are native, so they may refuse the page's own zoom.
+  // MA-8: drag to pan, pinch or scroll to zoom: the map fills the window, so there is no page to scroll. Listeners are native, so they may refuse the page's own zoom.
   useEffect(() => {
     const el = root.current;
     if (!el) return;
@@ -136,11 +149,10 @@ export function MapPlate(props: Props) {
       return [e.clientX - r.left, e.clientY - r.top] as const;
     };
     const onWheel = (e: WheelEvent) => {
-      if (!e.ctrlKey && !e.metaKey) return;
       e.preventDefault();
       cancelAnimationFrame(frame.current);
       const [x, y] = at(e);
-      setMoved(zoomAt(latest.current.view, Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.006)), x, y, latest.current.size));
+      setMoved(zoomAt(latest.current.view, Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : e.ctrlKey ? 0.006 : 0.0018)), x, y, latest.current.size));
     };
     const pointers = new Map<number, readonly [number, number]>();
     let start: { view: Viewport; points: (readonly [number, number])[] } | null = null;
@@ -297,7 +309,7 @@ export function MapPlate(props: Props) {
         </defs>
         {size.width > 0 && (
           <g transform={`matrix(${view.k} 0 0 ${view.k} ${view.x} ${view.y})`}>
-            <Ground land={land} graticule={graticule} outline={outline} />
+            {land && <path d={land} className="map-land" />}
             {map && <States map={map} infos={infos} hatch={`${uid}-hatch`} />}
             {today && (
               <g className="map-today">
@@ -331,7 +343,7 @@ export function MapPlate(props: Props) {
         ))}
       </svg>
 
-      {hover && hoveredInfo && !dragging && (
+      {hover && hoveredInfo && !dragging && hovered !== drawn && (
         <div
           aria-hidden="true"
           data-map-tooltip
@@ -357,11 +369,9 @@ export function MapPlate(props: Props) {
         </p>
       )}
 
-      <div role="group" aria-label={t("controls")} className="absolute start-3 bottom-3 z-10 flex rounded-full border border-hairline bg-surface p-0.5 shadow-float">
+      <div role="group" aria-label={t("controls")} className={`absolute start-3 bottom-32 z-10 flex flex-col rounded-full bg-surface p-0.5 shadow-float sm:start-5 sm:bottom-5 ${panel ? "max-sm:hidden" : ""}`}>
         <Tool label={t("zoomIn")} onClick={() => zoomBy(1.6)} d="M8 3v10M3 8h10" />
         <Tool label={t("zoomOut")} onClick={() => zoomBy(1 / 1.6)} d="M3 8h10" />
-        <Tool label={t("fitLanes")} onClick={() => glide(fitLanes)} d="M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3M8 6.5v3M6.5 8h3" />
-        <Tool label={t("fitWorld")} onClick={() => glide(fitBox(WORLD, size, { ...insets, top: 0, bottom: 0 }))} d="M2.5 8a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0-11 0M2.5 8h11M8 2.5c-3 3-3 8 0 11c3-3 3-8 0-11" />
       </div>
       {children}
     </div>
@@ -377,19 +387,6 @@ function Tool({ label, d, onClick }: { label: string; d: string; onClick: () => 
     </button>
   );
 }
-
-/** Sea and land under every snapshot: the graticule, and the coast. */
-const Ground = memo(function Ground({ land, graticule, outline }: { land: string | null; graticule: string; outline: string }) {
-  return (
-    <g>
-      <path d={graticule} className="map-graticule" />
-      <path d={outline} className="map-graticule" />
-      {land && (
-        <path d={land} className="map-land" />
-      )}
-    </g>
-  );
-});
 
 /** The states, redrawn only when the snapshot, the lanes or the year's names change: never while the map moves. */
 const States = memo(function States({ map, infos, hatch }: { map: BorderMap; infos: Map<string, FeatureInfo>; hatch: string }) {

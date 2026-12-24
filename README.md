@@ -80,7 +80,7 @@ Disputed history follows the [content policy](docs/CONTRIBUTING.md#content-polic
 ## Known limitations
 
 - **Search finds heads of state, not every minister.** Prime ministers appear on the cards but cannot be searched for yet.
-- **Borders come in snapshots.** The map draws the one nearest to the year and says which. Small or short-lived territories can be missing or coarse, and Austria in 1938–1945 and Greece in 1941–1944 are drawn as the occupying powers held them.
+- **Borders come in snapshots.** The map draws the one nearest to the year; its Sources tab says which. Small or short-lived territories can be missing or coarse, and Austria in 1938–1945 and Greece in 1941–1944 are drawn as the occupying powers held them.
 - **The "+1" badge sits in a lane's right column**, not on the lane itself. It counts rival governments and parallel states at the selected year and opens them in place.
 - **Real-device touch testing is still pending.** Taps are tested with Playwright's phone emulation (Pixel 7) only.
 - **Pinch zoom and touch drag-to-reorder need a physical device.** Both are implemented and keyboard-equivalents are tested, but neither has been tried on real hardware.

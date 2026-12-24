@@ -1,31 +1,29 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { AddCountry } from "@/components/timeline/add-country";
-import { eraContext, findAnchor, modelOf, useMaxLanes } from "@/components/timeline/comparison-state";
+import { findAnchor, modelOf, useMaxLanes } from "@/components/timeline/comparison-state";
 import { besideModel, reignAt } from "@/components/timeline/model";
-import { TimeDock } from "@/components/timeline/time-dock";
+import { MapDock } from "@/components/timeline/time-dock";
 import { seedCountryFiles, useCountryFiles } from "@/components/timeline/use-country-files";
-import { displayRange, displayYear, type CalendarLocale } from "@/lib/calendar";
+import { displayRange, type CalendarLocale } from "@/lib/calendar";
 import { COMPARISON_WORDS, comparisonTitle, countryList, titleYear } from "@/lib/comparison";
 import { covers } from "@/lib/data/query";
 import type { CountryFile, Presets } from "@/lib/data/schema";
 import type { CountrySummary } from "@/lib/data/summary";
 import { eventsIn, type MapEvent } from "@/lib/map/events";
 import type { BorderFeature } from "@/lib/map/topology";
-import { RANGE, stepYear, type Step } from "@/lib/time";
+import { RANGE, stepYear } from "@/lib/time";
 import { setTimelineState, useTimelineState, type TimelineState } from "@/lib/url-state";
 import { Events, MapPanel, Meanwhile, Politics, Sources, type Dataset, type Tab } from "./map-panel";
-import { MapPlate, type FeatureInfo, type Pin } from "./map-plate";
+import { MapPlate, type FeatureInfo, type Focus, type Pin } from "./map-plate";
 import { useMapData, type MapUrls } from "./use-map-data";
-import type { Box, Insets } from "./viewport";
 
 /** What the panel is about: a country, followed through the years, or one state of a snapshot. */
 type Selection = { country: string } | { feature: string } | null;
 
-/** Room kept clear around the lanes' lands; the zoom buttons sit at the bottom. */
-const INSETS: Insets = { left: 20, right: 20, top: 20, bottom: 60 };
+const NO_PINS: Pin[] = [];
 
 /** MA-1…MA-8: the comparison on a map of its year's borders. Year, lanes and anchor are the chart's own, from the URL. */
 export function MapView({
@@ -35,8 +33,6 @@ export function MapView({
   urls,
   mapUrls,
   dataset,
-  graticule,
-  outline,
   locale,
   withheld,
   presets,
@@ -47,20 +43,19 @@ export function MapView({
   urls: Record<string, string>;
   mapUrls: MapUrls;
   dataset: Dataset;
-  graticule: string;
-  outline: string;
   locale: CalendarLocale;
   withheld: readonly string[];
   presets: Presets;
 }) {
   const t = useTranslations();
   const { year, lanes: laneIds, anchor: anchorId } = useTimelineState(initialState);
-  const [step, setStep] = useState<Step>("year");
   const [tab, setTab] = useState<Tab>("politics");
+  // The map opens bare; choosing a state opens the panel.
+  const [open, setOpen] = useState(false);
   const [today, setToday] = useState(false);
   const [selection, setSelection] = useState<Selection>(null);
   const [activeEvent, setActiveEvent] = useState<string | null>(null);
-  const [focus, setFocus] = useState<{ key: string; box: Box } | null>(null);
+  const [focus, setFocus] = useState<Focus | null>(null);
   const maxLanes = useMaxLanes();
 
   seedCountryFiles(initialFiles);
@@ -155,15 +150,24 @@ export function MapView({
   }, [documentTitle, t]);
 
   const setYear = (next: number) => setTimelineState({ year: next });
-  const move = (direction: 1 | -1, times = 1) => setYear(stepYear(year, direction, step, { boundaries: lead?.boundaries ?? [], range: RANGE, times }));
+  const move = (direction: 1 | -1, times = 1) => setYear(stepYear(year, direction, "year", { boundaries: lead?.boundaries ?? [], range: RANGE, times }));
   const toggleLane = (id: string) => {
     if (lanes.includes(id)) setTimelineState({ lanes: lanes.filter((l) => l !== id), ...(anchorLane?.file.country.id === id ? { anchor: null } : {}) });
     else if (lanes.length < maxLanes) setTimelineState({ lanes: [...lanes, id] });
   };
+  const section = useRef<HTMLElement>(null);
+  const close = () => {
+    // Focus inside the panel would be lost with it.
+    if (section.current?.querySelector("aside")?.contains(document.activeElement)) section.current.querySelector<HTMLElement>("[data-map]")?.focus();
+    setOpen(false);
+  };
   const select = (f: BorderFeature | null) => {
-    if (!f) return;
+    // The sea: put the panel away.
+    if (!f) return close();
+    setOpen(true);
     setSelection(f.country && f.role === "core" ? { country: f.country } : { feature: f.id });
     setTab("politics");
+    setFocus({ key: `tap-${f.id}-${data.map!.year}`, box: f.box, narrow: true });
   };
   const selectCountry = (id: string) => {
     const f = data.map?.features.find((x) => x.country === id && x.role === "core");
@@ -193,46 +197,44 @@ export function MapView({
 
   return (
     <>
-      <section id={`timeline-${locale}`} aria-labelledby={`map-heading-${locale}`} className="scroll-mt-4">
-        <h1 id={`map-heading-${locale}`} className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+      <section
+        ref={section}
+        id={`timeline-${locale}`}
+        aria-labelledby={`map-heading-${locale}`}
+        onKeyDown={(e) => {
+          if (e.key === "Escape" && open && !e.defaultPrevented && !(e.target as Element).closest("dialog")) close();
+        }}
+        className="absolute inset-0"
+      >
+        <h1 id={`map-heading-${locale}`} className="sr-only">
           {names.length > 0 ? `${countryList(names, locale)} ${COMPARISON_WORDS[locale].in} ${titleYear(year, locale).primary}` : t("home.tagline")}
         </h1>
-        <div className="mt-4 mb-3 flex flex-wrap items-center gap-x-5 gap-y-3">
-          <AddCountry countries={countries} urls={urls} lanes={lanes} max={maxLanes} year={year} locale={locale} presets={presets} compareWith={order[0] ?? null} onToggle={toggleLane} onPreset={(ids) => setTimelineState({ lanes: ids, ...(anchorLane && !ids.includes(anchorLane.file.country.id) ? { anchor: null } : {}) })} onRuler={(country, person, next) => setTimelineState({ lanes: lanes.includes(country) ? lanes : [...lanes, country], anchor: person, year: next })} />
-          {/* MA-2: which snapshot is drawn, and a way to another. */}
-          <label className="flex items-center gap-2 text-sm text-ink-2">
-            {t("map.borders")}
-            <select value={data.wanted} onChange={(e) => setYear(Number(e.target.value))} className="year h-9 rounded-lg border border-edge bg-surface px-1.5 text-sm text-ink hover:border-ink">
-              {data.years.map((y) => (
-                <option key={y} value={y}>
-                  {displayYear(y, locale)}
-                </option>
-              ))}
-            </select>
-          </label>
-          {/* MA-7 */}
-          <label className="flex min-h-6 cursor-pointer items-center gap-2 text-sm text-ink-2">
-            <input type="checkbox" checked={today} onChange={(e) => setToday(e.target.checked)} className="size-4 accent-ink" />
-            {t("map.today")}
-          </label>
-        </div>
-
-        <div className="map-stage flex flex-col overflow-hidden rounded-float-lg bg-surface shadow-float lg:flex-row">
-        <div className="map-frame min-w-0 lg:flex-1">
+        <AddCountry
+          trigger={false}
+          countries={countries}
+          urls={urls}
+          lanes={lanes}
+          max={maxLanes}
+          year={year}
+          locale={locale}
+          presets={presets}
+          compareWith={order[0] ?? null}
+          onToggle={toggleLane}
+          onPreset={(ids) => setTimelineState({ lanes: ids, ...(anchorLane && !ids.includes(anchorLane.file.country.id) ? { anchor: null } : {}) })}
+          onRuler={(country, person, next) => setTimelineState({ lanes: lanes.includes(country) ? lanes : [...lanes, country], anchor: person, year: next })}
+        />
           <MapPlate
             map={data.map}
             land={data.land}
             today={data.today}
-            graticule={graticule}
-            outline={outline}
             lanes={lanes}
-            selected={selected?.id ?? null}
+            selected={open ? (selected?.id ?? null) : null}
             info={info}
             shortName={shortName}
-            pins={pins}
+            pins={open && tab === "events" ? pins : NO_PINS}
             activePin={activeEvent}
             focus={focus}
-            insets={INSETS}
+            panel={open}
             locale={locale}
             onSelect={select}
             onAdd={(id) => !lanes.includes(id) && toggleLane(id)}
@@ -252,10 +254,15 @@ export function MapView({
               !data.map && <p className="absolute inset-x-0 top-1/2 text-center text-sm text-ink-2">{t("map.loading")}</p>
             )}
           </MapPlate>
-        </div>
 
-        <aside aria-label={t("map.panel")} className="map-panel flex flex-col border-t border-hairline lg:w-88 lg:border-s lg:border-t-0">
-          <MapPanel tab={tab} onTab={setTab}>
+        {/* A click on a state opens the panel; a keyboard has this button, seen only while it has the focus. */}
+        {!open && (
+          <button type="button" onClick={() => setOpen(true)} className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-20 focus:z-30 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-white">
+            {t("map.panel")}
+          </button>
+        )}
+        {open && <aside aria-label={t("map.panel")} className="absolute inset-x-3 bottom-32 z-10 flex max-h-[45%] flex-col overflow-hidden rounded-float-lg bg-surface shadow-float sm:start-auto sm:end-5 sm:top-20 sm:bottom-auto sm:max-h-[calc(100%-12.5rem)] sm:w-84">
+          <MapPanel tab={tab} onTab={setTab} onClose={close}>
             {tab === "politics" && (
               <Politics
                 feature={selected}
@@ -278,25 +285,12 @@ export function MapView({
             )}
             {tab === "meanwhile" && <Meanwhile models={order.map((id) => models.get(id)).filter((m) => m !== undefined)} year={year} locale={locale} withheld={withheld} onCountry={selectCountry} />}
             {tab === "events" && <Events events={events} year={year} locale={locale} active={activeEvent} names={new Map(summaries.map((s) => [s.id, s.name[locale]]))} onEvent={showEvent} />}
-            {tab === "sources" && <Sources dataset={dataset} snapshot={data.map?.year ?? null} year={year} locale={locale} feature={selected} events={events ?? []} model={selected?.role === "core" && panelCountry ? (models.get(panelCountry) ?? null) : null} />}
+            {tab === "sources" && <Sources today={today} onToday={setToday} dataset={dataset} snapshot={data.map?.year ?? null} year={year} locale={locale} feature={selected} events={events ?? []} model={selected?.role === "core" && panelCountry ? (models.get(panelCountry) ?? null) : null} />}
           </MapPanel>
-        </aside>
-        </div>
-      </section>
+        </aside>}
 
-        <TimeDock
-          view={null}
-          context={lead ? eraContext(lead, locale) : null}
-          year={year}
-          range={RANGE}
-          step={step}
-          locale={locale}
-          anchor={anchor && anchorName ? { term: anchor, name: anchorName } : null}
-          onYear={setYear}
-          onMove={move}
-          onStep={setStep}
-          onClearAnchor={() => setTimelineState({ anchor: null })}
-        />
+        <MapDock year={year} range={RANGE} locale={locale} onYear={setYear} onMove={move} />
+      </section>
       <p aria-live="polite" className="sr-only">
         {announcement}
       </p>

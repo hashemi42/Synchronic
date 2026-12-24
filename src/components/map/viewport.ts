@@ -10,8 +10,8 @@ export type Box = readonly [number, number, number, number];
 export const WORLD: Box = [0, 0, MAP_WIDTH, MAP_HEIGHT];
 export const MAX_SCALE = 26;
 
-/** As far out as the map goes: the whole world, with room to spare for the panel beside it. */
-export const minScale = (size: Size) => Math.min(size.width / MAP_WIDTH, size.height / MAP_HEIGHT) * 0.7;
+/** As far out as the map goes: the whole world. */
+export const minScale = (size: Size) => Math.min(size.width / MAP_WIDTH, size.height / MAP_HEIGHT);
 
 /**
  * Keeps the world on the plate. Sideways it may slide out from under the panel; up and down it may

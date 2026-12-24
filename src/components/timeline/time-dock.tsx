@@ -26,6 +26,50 @@ type Props = {
   onClearAnchor: () => void;
 };
 
+/** The map's dock: the year, a step either way and the slider, in one row over the map. */
+export function MapDock({ year, range, locale, onYear, onMove }: Pick<Props, "year" | "range" | "locale" | "onYear" | "onMove">) {
+  const t = useTranslations();
+  const { headline, valueText } = useYearText(year, locale);
+  return (
+    <section
+      aria-label={t("dock.label")}
+      className="absolute inset-x-3 bottom-3 z-20 mx-auto flex max-w-3xl flex-col rounded-float-lg bg-surface px-3 pt-2 shadow-float sm:bottom-5 sm:flex-row sm:items-center sm:py-1"
+    >
+      <span dir="ltr" className="flex shrink-0 items-center justify-between gap-1">
+        <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= range.from} plain />
+        <YearField range={range} locale={locale} headline={headline} label={t(headline.calendar === "sh" ? "dock.yearFieldSh" : "dock.yearField")} onYear={onYear} plain />
+        <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= range.to} plain />
+      </span>
+      <div className="min-w-0 flex-1">
+        <YearSlider year={year} range={range} locale={locale} anchor={null} view={null} context={null} label={t("dock.slider")} valueText={valueText} onYear={onYear} onMove={onMove} plain />
+      </div>
+    </section>
+  );
+}
+
+
+/** The year in every calendar: the figures to show, and what the slider announces. */
+function useYearText(year: number, locale: CalendarLocale) {
+  const t = useTranslations();
+  const hijri = hijriEquivalents(year);
+  const era = year < 0 ? "bce" : "ce";
+  // L-4: the Persian UI leads with Solar Hijri; the Gregorian year moves to the secondary line.
+  const headline = headlineYear(year, locale);
+  const solar = headline.calendar === "sh";
+
+  // TD-1 / A-7: the slider announces the year in every calendar.
+  const gregorianText = `${formatYear(year, locale)} ${t(`calendar.${era}Long`)}`;
+  const valueText = [
+    solar && `${formatNumber(headline.value, locale)} ${t("calendar.shLong")}`,
+    gregorianText,
+    hijri && !solar && `${formatYearRange(hijri.sh, locale)} ${t("calendar.shLong")}`,
+    hijri && `${formatYearRange(hijri.ah, locale)} ${t("calendar.ahLong")}`,
+  ]
+    .filter(Boolean)
+    .join(locale === "fa" ? "، " : ", ");
+  return { headline, solar, hijri, era, valueText };
+}
+
 export function TimeDock({ year, range, step, locale, anchor, view, context, onYear, onMove, onStep, onClearAnchor }: Props) {
   const t = useTranslations();
   const dock = useRef<HTMLElement>(null);
@@ -58,23 +102,7 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
       root.style.removeProperty("--dock-inset");
     };
   }, []);
-  const hijri = hijriEquivalents(year);
-  const era = year < 0 ? "bce" : "ce";
-  // L-4: the Persian UI leads with Solar Hijri; the Gregorian year moves to the secondary line.
-  const headline = headlineYear(year, locale);
-  const solar = headline.calendar === "sh";
-
-  // TD-1 / A-7: the slider announces the year in every calendar.
-  const gregorianText = `${formatYear(year, locale)} ${t(`calendar.${era}Long`)}`;
-  const valueText = [
-    solar && `${formatNumber(headline.value, locale)} ${t("calendar.shLong")}`,
-    gregorianText,
-    hijri && !solar && `${formatYearRange(hijri.sh, locale)} ${t("calendar.shLong")}`,
-    hijri && `${formatYearRange(hijri.ah, locale)} ${t("calendar.ahLong")}`,
-  ]
-    .filter(Boolean)
-    .join(locale === "fa" ? "، " : ", ");
-
+  const { headline, solar, hijri, era, valueText } = useYearText(year, locale);
   const yr = (y: number | null) => (y === null ? t("lane.present") : displayYear(y, locale));
 
   return (
@@ -171,11 +199,13 @@ function StepButton({
   direction,
   disabled,
   onMove,
+  plain,
 }: {
   label: string;
   direction: 1 | -1;
   disabled: boolean;
   onMove: Props["onMove"];
+  plain?: boolean;
 }) {
   return (
     <button
@@ -185,7 +215,7 @@ function StepButton({
       // aria-disabled keeps focus on the button when the range end is reached.
       aria-disabled={disabled}
       onClick={() => !disabled && onMove(direction)}
-      className="flex size-10 items-center justify-center rounded-full border border-edge text-ink hover:bg-fill aria-disabled:cursor-not-allowed aria-disabled:text-edge aria-disabled:hover:bg-transparent"
+      className={`flex size-10 items-center justify-center rounded-full text-ink ${plain ? "" : "border border-edge"} hover:bg-fill aria-disabled:cursor-not-allowed aria-disabled:text-edge aria-disabled:hover:bg-transparent`}
     >
       <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true">
         <path
@@ -207,12 +237,14 @@ function YearField({
   headline,
   label,
   onYear,
+  plain,
 }: {
   range: Range;
   locale: CalendarLocale;
   headline: ReturnType<typeof headlineYear>;
   label: string;
   onYear: (year: number) => void;
+  plain?: boolean;
 }) {
   // While editing, the field holds a draft; otherwise it mirrors the year.
   const [draft, setDraft] = useState<string | null>(null);
@@ -238,7 +270,7 @@ function YearField({
         if (e.key === "Enter") commit();
         if (e.key === "Escape") setDraft(null);
       }}
-      className="year h-10 w-[5.5ch] box-content rounded-lg border border-edge bg-surface px-2 text-center text-2xl font-semibold"
+      className={`year h-10 box-content rounded-lg bg-surface text-center text-2xl font-semibold ${plain ? "w-[6ch] hover:bg-fill" : "w-[5.5ch] border border-edge px-2"}`}
     />
   );
 }
@@ -254,6 +286,7 @@ function YearSlider({
   valueText,
   onYear,
   onMove,
+  plain,
 }: {
   year: number;
   range: Range;
@@ -265,6 +298,7 @@ function YearSlider({
   valueText: string;
   onYear: (year: number) => void;
   onMove: Props["onMove"];
+  plain?: boolean;
 }) {
   const track = useRef<HTMLDivElement>(null);
   const handle = useRef<HTMLDivElement>(null);
@@ -280,7 +314,7 @@ function YearSlider({
 
   return (
     // The track is physical left → right in both languages (L-7).
-    <div dir="ltr" className="mt-3 px-3">
+    <div dir="ltr" className={plain ? "px-3" : "mt-3 px-3"}>
       {context && context.eras.length > 0 && (
         <ContextStrip context={context} range={range} year={year} locale={locale} onJump={onYear} />
       )}

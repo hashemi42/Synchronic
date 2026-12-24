@@ -22,6 +22,8 @@ type Props = {
   presets: Presets;
   /** The anchor's country, or the first lane: whose "often compared with" list to offer. */
   compareWith: string | null;
+  /** False on the map, where the top bar's search opens the dialog. */
+  trigger?: boolean;
   onToggle: (id: string) => void;
   onPreset: (ids: string[]) => void;
   /** SH-3: compare by this ruler, adding the country's lane if it is not on screen. */
@@ -29,7 +31,7 @@ type Props = {
 };
 
 /** AC-1 … AC-5: the Add-country dialog, with its trigger and lane counter. */
-export function AddCountry({ countries, urls, lanes, max, year, locale, presets, compareWith, onToggle, onPreset, onRuler }: Props) {
+export function AddCountry({ countries, urls, lanes, max, year, locale, presets, compareWith, trigger = true, onToggle, onPreset, onRuler }: Props) {
   const t = useTranslations("add");
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
@@ -117,7 +119,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
 
   return (
     <>
-      <div className="flex items-center gap-3">
+      {trigger && <div className="flex items-center gap-3">
         <button
           type="button"
           onClick={open}
@@ -130,7 +132,7 @@ export function AddCountry({ countries, urls, lanes, max, year, locale, presets,
           {t("trigger")}
         </button>
         <span className="text-sm text-ink-3">{counter}</span>
-      </div>
+      </div>}
 
       <dialog
         ref={dialog}

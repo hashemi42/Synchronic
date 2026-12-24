@@ -8,13 +8,13 @@ export async function TopBar() {
   const t = await getTranslations("shell");
 
   return (
-    <header className="border-b border-hairline bg-surface">
+    <header className="top-bar border-b border-hairline bg-surface">
       <nav
         aria-label={t("primaryNav")}
         className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2"
       >
         <div className="flex items-center gap-4">
-          <Link href="/" prefetch={false} className="rounded-md text-base font-semibold tracking-tight">
+          <Link href="/" prefetch={false} className="top-bar-logo rounded-md text-base font-semibold tracking-tight">
             Synchronic
           </Link>
           <ViewSwitch />
@@ -22,7 +22,9 @@ export async function TopBar() {
         <div className="flex items-center gap-2">
           <SearchTrigger />
           <LanguageSwitch legend={t("language")} />
-          <GithubLink />
+          <span className="top-bar-github">
+            <GithubLink />
+          </span>
         </div>
       </nav>
     </header>

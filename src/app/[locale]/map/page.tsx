@@ -29,7 +29,7 @@ export default async function MapPage({ params, searchParams }: PageProps<"/[loc
   for (const url of [mapUrls.borders[nearestSnapshot(borders.years, state.year)], mapUrls.land]) preload(url, { as: "fetch", crossOrigin: "anonymous" });
 
   return (
-    <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-6 pb-8">
+    <main className="map-full">
       <MapView
         initialState={state}
         initialFiles={files.filter((file) => state.lanes.includes(file.country.id))}
@@ -37,8 +37,6 @@ export default async function MapPage({ params, searchParams }: PageProps<"/[loc
         urls={manifest.countries}
         mapUrls={mapUrls}
         dataset={borders.dataset}
-        graticule={borders.graticule}
-        outline={borders.outline}
         locale={locale}
         withheld={withheld.states}
         presets={presets}
