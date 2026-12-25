@@ -99,6 +99,10 @@ test.describe("map @both", () => {
     await openPanel(page);
     await expect(panel(page)).toContainText("Kangxi Emperor");
     await expect(panel(page)).toContainText("Emperor of Qing · 1661–1722");
+    await open(page, "/en/map?year=1700&lanes=japan");
+    await openPanel(page);
+    await expect(panel(page)).toContainText("Tokugawa Tsunayoshi");
+    await expect(panel(page)).toContainText("Shōgun · 1680–1709");
   });
 
   test("a link to an old year opens on it, in Persian too, without a mismatch", async ({ page }) => {

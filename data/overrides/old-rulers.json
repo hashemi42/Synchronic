@@ -1683,6 +1683,985 @@
           }
         ]
       }
+    ],
+    "japan": [
+      {
+        "feature": "asuka-japan",
+        "name": {
+          "en": "Asuka Japan",
+          "fa": "ژاپن آسوکا"
+        },
+        "start": 538,
+        "end": 710,
+        "title": {
+          "en": "Emperor of Japan",
+          "fa": "امپراتور ژاپن"
+        },
+        "source": {
+          "title": "List of emperors of Japan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_emperors_of_Japan"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Emperor Kinmei",
+              "fa": "امپراتور کینمئی"
+            },
+            "start": 539,
+            "end": 571
+          },
+          {
+            "name": {
+              "en": "Emperor Bidatsu",
+              "fa": "امپراتور بیداتسو"
+            },
+            "start": 572,
+            "end": 585
+          },
+          {
+            "name": {
+              "en": "Emperor Yōmei",
+              "fa": "امپراتور یومئی"
+            },
+            "start": 585,
+            "end": 587
+          },
+          {
+            "name": {
+              "en": "Emperor Sushun",
+              "fa": "امپراتور سوشون"
+            },
+            "start": 587,
+            "end": 592
+          },
+          {
+            "name": {
+              "en": "Empress Suiko",
+              "fa": "امپراتریس سوئیکو"
+            },
+            "start": 593,
+            "end": 628,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Jomei",
+              "fa": "امپراتور جومئی"
+            },
+            "start": 629,
+            "end": 641
+          },
+          {
+            "name": {
+              "en": "Empress Kōgyoku",
+              "fa": "امپراتریس کوگیوکو"
+            },
+            "start": 642,
+            "end": 645,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Kōtoku",
+              "fa": "امپراتور کوتوکو"
+            },
+            "start": 645,
+            "end": 654
+          },
+          {
+            "name": {
+              "en": "Empress Saimei",
+              "fa": "امپراتریس سایمئی"
+            },
+            "start": 655,
+            "end": 661,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Tenji",
+              "fa": "امپراتور تنجی"
+            },
+            "start": 668,
+            "end": 671
+          },
+          {
+            "name": {
+              "en": "Emperor Kōbun",
+              "fa": "امپراتور کوبون"
+            },
+            "start": 671,
+            "end": 672
+          },
+          {
+            "name": {
+              "en": "Emperor Tenmu",
+              "fa": "امپراتور تنمو"
+            },
+            "start": 673,
+            "end": 686
+          },
+          {
+            "name": {
+              "en": "Empress Jitō",
+              "fa": "امپراتریس جیتو"
+            },
+            "start": 690,
+            "end": 697,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Monmu",
+              "fa": "امپراتور مونمو"
+            },
+            "start": 697,
+            "end": 707
+          },
+          {
+            "name": {
+              "en": "Empress Genmei",
+              "fa": "امپراتریس گنمئی"
+            },
+            "start": 707,
+            "end": 710,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          }
+        ]
+      },
+      {
+        "feature": "nara-japan",
+        "name": {
+          "en": "Nara Japan",
+          "fa": "ژاپن نارا"
+        },
+        "start": 710,
+        "end": 794,
+        "title": {
+          "en": "Emperor of Japan",
+          "fa": "امپراتور ژاپن"
+        },
+        "source": {
+          "title": "List of emperors of Japan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_emperors_of_Japan"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Empress Genmei",
+              "fa": "امپراتریس گنمئی"
+            },
+            "start": 710,
+            "end": 715,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Empress Genshō",
+              "fa": "امپراتریس گنشو"
+            },
+            "start": 715,
+            "end": 724,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Shōmu",
+              "fa": "امپراتور شومو"
+            },
+            "start": 724,
+            "end": 749
+          },
+          {
+            "name": {
+              "en": "Empress Kōken",
+              "fa": "امپراتریس کوکن"
+            },
+            "start": 749,
+            "end": 758,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Junnin",
+              "fa": "امپراتور جونین"
+            },
+            "start": 758,
+            "end": 764
+          },
+          {
+            "name": {
+              "en": "Empress Shōtoku",
+              "fa": "امپراتریس شوتوکو"
+            },
+            "start": 764,
+            "end": 770,
+            "title": {
+              "en": "Empress of Japan",
+              "fa": "امپراتریس ژاپن"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Kōnin",
+              "fa": "امپراتور کونین"
+            },
+            "start": 770,
+            "end": 781
+          },
+          {
+            "name": {
+              "en": "Emperor Kanmu",
+              "fa": "امپراتور کانمو"
+            },
+            "start": 781,
+            "end": 794
+          }
+        ]
+      },
+      {
+        "feature": "heian-japan",
+        "name": {
+          "en": "Heian Japan",
+          "fa": "ژاپن هیان"
+        },
+        "start": 794,
+        "end": 1185,
+        "title": {
+          "en": "Emperor of Japan",
+          "fa": "امپراتور ژاپن"
+        },
+        "source": {
+          "title": "List of emperors of Japan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_emperors_of_Japan"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Emperor Kanmu",
+              "fa": "امپراتور کانمو"
+            },
+            "start": 794,
+            "end": 806
+          },
+          {
+            "name": {
+              "en": "Emperor Heizei",
+              "fa": "امپراتور هیزئی"
+            },
+            "start": 806,
+            "end": 809
+          },
+          {
+            "name": {
+              "en": "Emperor Saga",
+              "fa": "امپراتور ساگا"
+            },
+            "start": 809,
+            "end": 823
+          },
+          {
+            "name": {
+              "en": "Emperor Junna",
+              "fa": "امپراتور جونا"
+            },
+            "start": 823,
+            "end": 833
+          },
+          {
+            "name": {
+              "en": "Emperor Ninmyō",
+              "fa": "امپراتور نینمیو"
+            },
+            "start": 833,
+            "end": 850
+          },
+          {
+            "name": {
+              "en": "Emperor Montoku",
+              "fa": "امپراتور مونتوکو"
+            },
+            "start": 850,
+            "end": 858
+          },
+          {
+            "name": {
+              "en": "Emperor Seiwa",
+              "fa": "امپراتور سیوا"
+            },
+            "start": 858,
+            "end": 876
+          },
+          {
+            "name": {
+              "en": "Emperor Yōzei",
+              "fa": "امپراتور یوزئی"
+            },
+            "start": 876,
+            "end": 884
+          },
+          {
+            "name": {
+              "en": "Emperor Kōkō",
+              "fa": "امپراتور کوکو"
+            },
+            "start": 884,
+            "end": 887
+          },
+          {
+            "name": {
+              "en": "Emperor Uda",
+              "fa": "امپراتور اودا"
+            },
+            "start": 887,
+            "end": 897
+          },
+          {
+            "name": {
+              "en": "Emperor Daigo",
+              "fa": "امپراتور دایگو"
+            },
+            "start": 897,
+            "end": 930
+          },
+          {
+            "name": {
+              "en": "Emperor Suzaku",
+              "fa": "امپراتور سوزاکو"
+            },
+            "start": 930,
+            "end": 946
+          },
+          {
+            "name": {
+              "en": "Emperor Murakami",
+              "fa": "امپراتور موراکامی"
+            },
+            "start": 946,
+            "end": 967
+          },
+          {
+            "name": {
+              "en": "Emperor Reizei",
+              "fa": "امپراتور رئیزئی"
+            },
+            "start": 967,
+            "end": 969
+          },
+          {
+            "name": {
+              "en": "Emperor En'yū",
+              "fa": "امپراتور انیو"
+            },
+            "start": 969,
+            "end": 984
+          },
+          {
+            "name": {
+              "en": "Emperor Kazan",
+              "fa": "امپراتور کازان"
+            },
+            "start": 984,
+            "end": 986
+          },
+          {
+            "name": {
+              "en": "Emperor Ichijō",
+              "fa": "امپراتور ایچیجو"
+            },
+            "start": 986,
+            "end": 1011
+          },
+          {
+            "name": {
+              "en": "Emperor Sanjō",
+              "fa": "امپراتور سانجو"
+            },
+            "start": 1011,
+            "end": 1016
+          },
+          {
+            "name": {
+              "en": "Emperor Go-Ichijō",
+              "fa": "امپراتور گو‌ایچیجو"
+            },
+            "start": 1016,
+            "end": 1036
+          },
+          {
+            "name": {
+              "en": "Emperor Go-Suzaku",
+              "fa": "امپراتور گو‌سوزاکو"
+            },
+            "start": 1036,
+            "end": 1045
+          },
+          {
+            "name": {
+              "en": "Emperor Go-Reizei",
+              "fa": "امپراتور گو‌رئیزئی"
+            },
+            "start": 1045,
+            "end": 1068
+          },
+          {
+            "name": {
+              "en": "Emperor Go-Sanjō",
+              "fa": "امپراتور گو‌سانجو"
+            },
+            "start": 1068,
+            "end": 1073
+          },
+          {
+            "name": {
+              "en": "Emperor Shirakawa",
+              "fa": "امپراتور شیراکاوا"
+            },
+            "start": 1073,
+            "end": 1087
+          },
+          {
+            "name": {
+              "en": "Emperor Horikawa",
+              "fa": "امپراتور هوریکاوا"
+            },
+            "start": 1087,
+            "end": 1107
+          },
+          {
+            "name": {
+              "en": "Emperor Toba",
+              "fa": "امپراتور توبا"
+            },
+            "start": 1107,
+            "end": 1123
+          },
+          {
+            "name": {
+              "en": "Emperor Sutoku",
+              "fa": "امپراتور سوتوکو"
+            },
+            "start": 1123,
+            "end": 1142
+          },
+          {
+            "name": {
+              "en": "Emperor Konoe",
+              "fa": "امپراتور کونوئه"
+            },
+            "start": 1142,
+            "end": 1155
+          },
+          {
+            "name": {
+              "en": "Emperor Go-Shirakawa",
+              "fa": "امپراتور گو‌شیراکاوا"
+            },
+            "start": 1155,
+            "end": 1158
+          },
+          {
+            "name": {
+              "en": "Emperor Nijō",
+              "fa": "امپراتور نیجو"
+            },
+            "start": 1158,
+            "end": 1165
+          },
+          {
+            "name": {
+              "en": "Emperor Rokujō",
+              "fa": "امپراتور روکوجو"
+            },
+            "start": 1165,
+            "end": 1168
+          },
+          {
+            "name": {
+              "en": "Emperor Takakura",
+              "fa": "امپراتور تاکاکورا"
+            },
+            "start": 1168,
+            "end": 1180
+          },
+          {
+            "name": {
+              "en": "Emperor Antoku",
+              "fa": "امپراتور آنتوکو"
+            },
+            "start": 1180,
+            "end": 1185
+          }
+        ]
+      },
+      {
+        "feature": "kamakura-shogunate",
+        "name": {
+          "en": "Kamakura shogunate",
+          "fa": "شوگون‌سالاری کاماکورا"
+        },
+        "start": 1185,
+        "end": 1333,
+        "title": {
+          "en": "Shōgun",
+          "fa": "شوگون"
+        },
+        "source": {
+          "title": "Kamakura shogunate — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kamakura_shogunate"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Minamoto no Yoritomo",
+              "fa": "میناموتو نو یوریتومو"
+            },
+            "start": 1192,
+            "end": 1199
+          },
+          {
+            "name": {
+              "en": "Minamoto no Yoriie",
+              "fa": "میناموتو نو یوری‌ایه"
+            },
+            "start": 1202,
+            "end": 1203
+          },
+          {
+            "name": {
+              "en": "Minamoto no Sanetomo",
+              "fa": "میناموتو نو سانه‌تومو"
+            },
+            "start": 1203,
+            "end": 1219
+          },
+          {
+            "name": {
+              "en": "Kujō Yoritsune",
+              "fa": "کوجو یوری‌تسونه"
+            },
+            "start": 1226,
+            "end": 1244
+          },
+          {
+            "name": {
+              "en": "Kujō Yoritsugu",
+              "fa": "کوجو یوری‌تسوگو"
+            },
+            "start": 1244,
+            "end": 1252
+          },
+          {
+            "name": {
+              "en": "Prince Munetaka",
+              "fa": "شاهزاده مونه‌تاکا"
+            },
+            "start": 1252,
+            "end": 1266
+          },
+          {
+            "name": {
+              "en": "Prince Koreyasu",
+              "fa": "شاهزاده کوره‌یاسو"
+            },
+            "start": 1266,
+            "end": 1289
+          },
+          {
+            "name": {
+              "en": "Prince Hisaaki",
+              "fa": "شاهزاده هیسا‌آکی"
+            },
+            "start": 1289,
+            "end": 1308
+          },
+          {
+            "name": {
+              "en": "Prince Morikuni",
+              "fa": "شاهزاده موری‌کونی"
+            },
+            "start": 1308,
+            "end": 1333
+          }
+        ]
+      },
+      {
+        "feature": "ashikaga-shogunate",
+        "name": {
+          "en": "Ashikaga shogunate",
+          "fa": "شوگون‌سالاری آشیکاگا"
+        },
+        "start": 1336,
+        "end": 1573,
+        "title": {
+          "en": "Shōgun",
+          "fa": "شوگون"
+        },
+        "source": {
+          "title": "Ashikaga shogunate — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ashikaga_shogunate"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Ashikaga Takauji",
+              "fa": "آشیکاگا تاکائوجی"
+            },
+            "start": 1338,
+            "end": 1358
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiakira",
+              "fa": "آشیکاگا یوشی‌آکیرا"
+            },
+            "start": 1359,
+            "end": 1368
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshimitsu",
+              "fa": "آشیکاگا یوشی‌میتسو"
+            },
+            "start": 1368,
+            "end": 1394
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshimochi",
+              "fa": "آشیکاگا یوشی‌موچی"
+            },
+            "start": 1395,
+            "end": 1423
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshikazu",
+              "fa": "آشیکاگا یوشی‌کازو"
+            },
+            "start": 1423,
+            "end": 1425
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshinori",
+              "fa": "آشیکاگا یوشی‌نوری"
+            },
+            "start": 1429,
+            "end": 1441
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshikatsu",
+              "fa": "آشیکاگا یوشی‌کاتسو"
+            },
+            "start": 1442,
+            "end": 1443
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshimasa",
+              "fa": "آشیکاگا یوشی‌ماسا"
+            },
+            "start": 1449,
+            "end": 1473
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshihisa",
+              "fa": "آشیکاگا یوشی‌هیسا"
+            },
+            "start": 1473,
+            "end": 1489
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshitane",
+              "fa": "آشیکاگا یوشی‌تانه"
+            },
+            "start": 1490,
+            "end": 1493
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshizumi",
+              "fa": "آشیکاگا یوشی‌زومی"
+            },
+            "start": 1494,
+            "end": 1508
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshitane",
+              "fa": "آشیکاگا یوشی‌تانه"
+            },
+            "start": 1508,
+            "end": 1521
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiharu",
+              "fa": "آشیکاگا یوشی‌هارو"
+            },
+            "start": 1521,
+            "end": 1546
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiteru",
+              "fa": "آشیکاگا یوشی‌ترو"
+            },
+            "start": 1546,
+            "end": 1565
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiaki",
+              "fa": "آشیکاگا یوشی‌آکی"
+            },
+            "start": 1568,
+            "end": 1573
+          }
+        ]
+      },
+      {
+        "feature": "warring-states-japan",
+        "name": {
+          "en": "Sengoku Japan",
+          "fa": "ژاپن دوره‌ی سنگوکو"
+        },
+        "start": 1467,
+        "end": 1603,
+        "title": {
+          "en": "Shōgun",
+          "fa": "شوگون"
+        },
+        "source": {
+          "title": "Sengoku period — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sengoku_period"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Ashikaga Yoshimasa",
+              "fa": "آشیکاگا یوشی‌ماسا"
+            },
+            "start": 1467,
+            "end": 1473
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshihisa",
+              "fa": "آشیکاگا یوشی‌هیسا"
+            },
+            "start": 1473,
+            "end": 1489
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshitane",
+              "fa": "آشیکاگا یوشی‌تانه"
+            },
+            "start": 1490,
+            "end": 1493
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshizumi",
+              "fa": "آشیکاگا یوشی‌زومی"
+            },
+            "start": 1494,
+            "end": 1508
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshitane",
+              "fa": "آشیکاگا یوشی‌تانه"
+            },
+            "start": 1508,
+            "end": 1521
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiharu",
+              "fa": "آشیکاگا یوشی‌هارو"
+            },
+            "start": 1521,
+            "end": 1546
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiteru",
+              "fa": "آشیکاگا یوشی‌ترو"
+            },
+            "start": 1546,
+            "end": 1565
+          },
+          {
+            "name": {
+              "en": "Ashikaga Yoshiaki",
+              "fa": "آشیکاگا یوشی‌آکی"
+            },
+            "start": 1568,
+            "end": 1573
+          },
+          {
+            "name": {
+              "en": "Oda Nobunaga",
+              "fa": "اودا نوبوناگا"
+            },
+            "start": 1573,
+            "end": 1582,
+            "title": {
+              "en": "Warlord, first unifier",
+              "fa": "جنگ‌سالار، نخستین یکپارچه‌کننده"
+            }
+          },
+          {
+            "name": {
+              "en": "Toyotomi Hideyoshi",
+              "fa": "تویوتومی هیده‌یوشی"
+            },
+            "start": 1585,
+            "end": 1598,
+            "title": {
+              "en": "Imperial Regent",
+              "fa": "نایب‌السلطنه"
+            }
+          }
+        ]
+      },
+      {
+        "feature": "tokugawa-shogunate",
+        "name": {
+          "en": "Tokugawa shogunate",
+          "fa": "شوگون‌سالاری توکوگاوا"
+        },
+        "start": 1603,
+        "end": 1868,
+        "title": {
+          "en": "Shōgun",
+          "fa": "شوگون"
+        },
+        "source": {
+          "title": "Tokugawa shogunate — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Tokugawa Ieyasu",
+              "fa": "توکوگاوا ایه‌یاسو"
+            },
+            "start": 1603,
+            "end": 1605
+          },
+          {
+            "name": {
+              "en": "Tokugawa Hidetada",
+              "fa": "توکوگاوا هیده‌تادا"
+            },
+            "start": 1605,
+            "end": 1623
+          },
+          {
+            "name": {
+              "en": "Tokugawa Iemitsu",
+              "fa": "توکوگاوا ایه‌میتسو"
+            },
+            "start": 1623,
+            "end": 1651
+          },
+          {
+            "name": {
+              "en": "Tokugawa Ietsuna",
+              "fa": "توکوگاوا ایه‌تسونا"
+            },
+            "start": 1651,
+            "end": 1680
+          },
+          {
+            "name": {
+              "en": "Tokugawa Tsunayoshi",
+              "fa": "توکوگاوا تسونا‌یوشی"
+            },
+            "start": 1680,
+            "end": 1709
+          },
+          {
+            "name": {
+              "en": "Tokugawa Ienobu",
+              "fa": "توکوگاوا ایه‌نوبو"
+            },
+            "start": 1709,
+            "end": 1712
+          },
+          {
+            "name": {
+              "en": "Tokugawa Ietsugu",
+              "fa": "توکوگاوا ایه‌تسوگو"
+            },
+            "start": 1713,
+            "end": 1716
+          },
+          {
+            "name": {
+              "en": "Tokugawa Yoshimune",
+              "fa": "توکوگاوا یوشی‌مونه"
+            },
+            "start": 1716,
+            "end": 1745
+          },
+          {
+            "name": {
+              "en": "Tokugawa Ieshige",
+              "fa": "توکوگاوا ایه‌شیگه"
+            },
+            "start": 1745,
+            "end": 1760
+          },
+          {
+            "name": {
+              "en": "Tokugawa Ieharu",
+              "fa": "توکوگاوا ایه‌هارو"
+            },
+            "start": 1760,
+            "end": 1786
+          },
+          {
+            "name": {
+              "en": "Tokugawa Ienari",
+              "fa": "توکوگاوا ایه‌ناری"
+            },
+            "start": 1787,
+            "end": 1837
+          }
+        ]
+      }
     ]
   }
 }

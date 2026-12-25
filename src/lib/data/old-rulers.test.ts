@@ -28,5 +28,9 @@ describe("old rulers", () => {
     expect(oldReign(rulers, "china", "han-dynasty", -100)?.ruler?.name.en).toBe("Emperor Wu");
     expect(oldReign(rulers, "china", "tang-dynasty", 700)?.title?.en).toBe("Empress of Zhou");
     expect(oldReignOf(rulers, "china", 1750)?.ruler.name.fa).toBe("امپراتور چیان‌لونگ");
+    expect(oldReign(rulers, "japan", "asuka-japan", 600)?.title?.en).toBe("Empress of Japan");
+    expect(oldReign(rulers, "japan", "heian-japan", 1000)?.ruler?.name.en).toBe("Emperor Ichijō");
+    expect(oldReign(rulers, "japan", "warring-states-japan", 1580)?.ruler?.name.en).toBe("Oda Nobunaga");
+    expect(oldReignOf(rulers, "japan", 1700)?.ruler.name.fa).toBe("توکوگاوا تسونا‌یوشی");
   });
 });
