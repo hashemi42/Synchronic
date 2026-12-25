@@ -92,6 +92,40 @@ html[lang="fa"] body {
   outline-offset: 2px;
 }
 
+/*
+ * The time dock: white along the bottom of the window, fading to nothing above it, so the lanes
+ * dissolve as they scroll under it. The fade eases out (more stops than two) so it has no visible
+ * edge, and it never takes a click: what shows through it can still be used.
+ */
+.dock-scrim {
+  background: var(--color-surface);
+}
+.dock-scrim::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  height: 4rem;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgb(255 255 255 / 1) 0%,
+    rgb(255 255 255 / 0.96) 14%,
+    rgb(255 255 255 / 0.86) 30%,
+    rgb(255 255 255 / 0.68) 46%,
+    rgb(255 255 255 / 0.45) 62%,
+    rgb(255 255 255 / 0.22) 78%,
+    rgb(255 255 255 / 0.06) 92%,
+    rgb(255 255 255 / 0) 100%
+  );
+}
+/* On a short landscape screen the dock stops floating (time-dock.tsx), and nothing scrolls under it. */
+@media (max-height: 32rem) {
+  .dock-scrim::before {
+    display: none;
+  }
+}
+
 /* IN-7: "No state" periods are hatched, never blank. */
 .hatched {
   background-image: repeating-linear-gradient(

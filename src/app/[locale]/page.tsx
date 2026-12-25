@@ -26,11 +26,14 @@ export default async function Home({ params, searchParams }: PageProps<"/[locale
   const { files, summaries, world, presets } = sharedData();
 
   return (
-    <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-10 pb-8">
-      <h1 className="text-3xl font-semibold tracking-tight text-balance">{t("tagline")}</h1>
-      <p className="mt-3 max-w-2xl text-ink-2">{t("intro")}</p>
+    // Full width, so that the time dock can run edge to edge along the bottom; the text keeps the top bar's column.
+    <main className="flex w-full flex-1 flex-col pt-10">
+      <div className="mx-auto w-full max-w-6xl px-4">
+        <h1 className="text-3xl font-semibold tracking-tight text-balance">{t("tagline")}</h1>
+        <p className="mt-3 max-w-2xl text-ink-2">{t("intro")}</p>
+      </div>
 
-      <section id={`timeline-${locale}`} aria-labelledby={`timeline-heading-${locale}`} className="mt-8 scroll-mt-4">
+      <section id={`timeline-${locale}`} aria-labelledby={`timeline-heading-${locale}`} className="mt-8 flex flex-1 scroll-mt-4 flex-col">
         <h2 id={`timeline-heading-${locale}`} className="sr-only">
           {t("timeline")}
         </h2>
