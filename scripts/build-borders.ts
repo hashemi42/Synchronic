@@ -14,7 +14,7 @@
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { geoArea } from "d3-geo";
-import { feature, merge, neighbors } from "topojson-client";
+import { feature, merge } from "topojson-client";
 import { topology } from "topojson-server";
 import { filter, filterWeight, presimplify, simplify, sphericalTriangleArea } from "topojson-simplify";
 import type { Feature, FeatureCollection, MultiPolygon, Polygon, Position } from "geojson";
@@ -22,9 +22,9 @@ import type { GeometryCollection, MultiPolygon as TopoMultiPolygon, Polygon as T
 import { isBeside } from "../src/lib/data/kinds";
 import { covers } from "../src/lib/data/query";
 import type { CountryFile, Localized } from "../src/lib/data/schema";
-import { LANE_HUES } from "../src/lib/lane-colors";
 import type { BorderProperties } from "../src/lib/map/topology";
 import { RANGE } from "../src/lib/time";
+import { tintStates } from "./border-tints";
 import { toPath } from "./map-projection";
 
 /** The library's own types disagree on what a triangle is. */
@@ -237,26 +237,7 @@ async function main() {
       if (held.has(p.country!)) Object.assign(p, { country: null, state: null, role: undefined });
       else held.add(p.country!);
     }
-    // Before the chart begins, most land belongs to no lane and much of it to no state on record, so
-    // every state is tinted: a hue its neighbours do not have.
-    if (year < RANGE.from) {
-      const beside = neighbors(geometries as never);
-      // No blues for a state of no lane: on the blue sea a pale blue state would read as water.
-      const hues = Object.values(LANE_HUES).filter((h) => h < 190 || h > 270);
-      const taken = geometries.map((g) => (g.properties.country ? LANE_HUES[g.properties.country] : undefined));
-      const apart = (a: number, b: number) => Math.min(Math.abs(a - b), 360 - Math.abs(a - b));
-      geometries.forEach((g, i) => {
-        if (taken[i] !== undefined) return;
-        const near = beside[i].map((j) => taken[j]).filter((h) => h !== undefined);
-        const room = (h: number) => Math.min(120, ...near.map((n) => apart(h, n)));
-        const before = tints.get(ranked[i]);
-        const used = (h: number) => taken.filter((x) => x === h).length;
-        const hue = before !== undefined && room(before) >= 20 ? before : hues.toSorted((a, b) => Math.min(room(b), 40) - Math.min(room(a), 40) || used(a) - used(b))[0];
-        taken[i] = hue;
-        tints.set(ranked[i], hue);
-        g.properties.hue = hue;
-      });
-    }
+    tintStates(geometries, ranked, tints);
     const ids = geometries.map((g) => g.id);
     const twice = ids.filter((id, i) => ids.indexOf(id) !== i);
     if (twice.length) throw new Error(`${year}: feature id used twice: ${twice}`);

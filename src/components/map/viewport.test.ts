@@ -15,6 +15,18 @@ describe("map viewport", () => {
     expect(box[3] * v.k + v.y).toBeLessThanOrEqual(size.height - insets.bottom + 0.01);
   });
 
+  it("fills a narrow window with a wide box, cut at its sides, centred", () => {
+    const phone = { width: 400, height: 860 };
+    const room = { left: 16, right: 16, top: 76, bottom: 164 };
+    const box: Box = [100, 50, 900, 400];
+    const v = fitBox(box, phone, room, MAX_SCALE, true);
+    expect(v.k).toBeCloseTo((phone.height - room.top - room.bottom) / (box[3] - box[1]));
+    expect(box[0] * v.k + v.x).toBeLessThan(room.left);
+    expect(box[2] * v.k + v.x).toBeGreaterThan(phone.width - room.right);
+    expect(((box[0] + box[2]) / 2) * v.k + v.x).toBeCloseTo(room.left + (phone.width - room.left - room.right) / 2);
+    expect(fitBox(box, phone, room).k).toBeLessThan(v.k);
+  });
+
   it("zooms around the pointer, within its limits", () => {
     const v = { k: 4, x: -1500, y: -400 };
     const at = (w: typeof v) => [(600 - w.x) / w.k, (300 - w.y) / w.k];

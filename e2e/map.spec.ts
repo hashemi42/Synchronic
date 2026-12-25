@@ -23,12 +23,36 @@ async function axe(page: Page) {
   return violations.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(", ")}`);
 }
 
-/** Clicks a state at the spot of its name, which always lies on its own land. */
-async function clickState(page: Page, name: string, options: { modifiers?: "Shift"[] } = {}) {
-  const box = (await map(page).locator("text", { hasText: name }).first().boundingBox())!;
-  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+/** A point of a state's own land on the screen, nearest the middle of its largest piece, with nothing drawn over it. */
+async function spotOf(page: Page, id: string) {
+  const spot = await state(page, id).evaluate((el: SVGPathElement) => {
+    // A state's pieces are drawn largest first: the German Empire's is Germany, not its colonies.
+    const piece = el.cloneNode() as SVGPathElement;
+    piece.setAttribute("d", el.getAttribute("d")!.split(/(?=M)/)[0]);
+    el.after(piece);
+    const box = piece.getBBox();
+    piece.remove();
+    const screen = el.getScreenCTM()!;
+    for (let r = 0; r <= Math.max(box.width, box.height) / 2; r += 0.25) {
+      for (let a = 0; a < 32; a++) {
+        const point = new DOMPoint(box.x + box.width / 2 + r * Math.cos((a * Math.PI) / 16), box.y + box.height / 2 + r * Math.sin((a * Math.PI) / 16));
+        if (!el.isPointInFill(point)) continue;
+        const { x, y } = point.matrixTransform(screen);
+        if (document.elementFromPoint(x, y) === el) return { x, y };
+      }
+    }
+    return null;
+  });
+  expect(spot, `no land of ${id} is in sight`).not.toBeNull();
+  return spot!;
+}
+
+/** Clicks a state on its own land: the map's names make way for one another, so a state may have none in sight. */
+async function clickState(page: Page, id: string, options: { modifiers?: "Shift"[] } = {}) {
+  const { x, y } = await spotOf(page, id);
+  await page.mouse.move(x, y);
   if (options.modifiers) await page.keyboard.down("Shift");
-  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await page.mouse.click(x, y);
   if (options.modifiers) await page.keyboard.up("Shift");
 }
 
@@ -40,10 +64,20 @@ test.describe("map @both", () => {
     expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBe(0);
     await expect(panel(page)).toHaveCount(0);
     await expect(map(page).locator("[data-pin]")).toHaveCount(0);
-    await clickState(page, "German Empire");
+    await clickState(page, "german-empire");
     await expect(panel(page)).toContainText("Wilhelm II");
     await page.keyboard.press("Escape");
     await expect(panel(page)).toHaveCount(0);
+  });
+
+  test("is an atlas of its own: every state is tinted, and a lane only draws its country's stronger", async ({ page }) => {
+    await open(page, "/en/map?year=1914&lanes=germany");
+    await expect(state(page, "german-empire")).toHaveAttribute("data-country", "germany");
+    await expect(state(page, "german-empire")).not.toHaveAttribute("data-tint");
+    for (const id of ["french-third-republic", "brazilian-republic", "portuguese-republic"]) {
+      await expect(state(page, id)).toHaveAttribute("data-tint", "true");
+      await expect(state(page, id)).not.toHaveAttribute("data-country");
+    }
   });
 
   test("goes back to 500 BCE by era, by step and by typing, and the chart stays in its own years", async ({ page }) => {
@@ -252,13 +286,18 @@ test.describe("map @both", () => {
 test.describe("map with a mouse and keyboard", () => {
   test("hover names the state and its ruler; click opens it; Shift + click adds its lane", async ({ page }) => {
     await open(page, "/en/map?year=1914&lanes=germany");
-    const name = (await map(page).locator("text", { hasText: "France" }).first().boundingBox())!;
-    await page.mouse.move(name.x + name.width / 2, name.y + name.height / 2);
+    const france = await spotOf(page, "french-third-republic");
+    await page.mouse.move(france.x, france.y);
     await expect(page.locator("[data-map-tooltip]")).toContainText("Raymond Poincaré");
-    await clickState(page, "France");
+    await clickState(page, "french-third-republic");
     await expect(panel(page).getByRole("heading", { level: 2 })).toHaveText("Third Republic");
-    await clickState(page, "France", { modifiers: ["Shift"] });
+    const matrix = () => map(page).locator("svg[data-map-surface] > g").first().getAttribute("transform");
+    const before = await matrix();
+    await clickState(page, "french-third-republic", { modifiers: ["Shift"] });
     await expect(page).toHaveURL(/germany(,|%2C)france/);
+    await expect(state(page, "french-third-republic")).toHaveAttribute("data-country", "france");
+    // The lanes do not move the map.
+    expect(await matrix()).toBe(before);
   });
 
   test("a drag pans and selects nothing; the keyboard pans and zooms", async ({ page }) => {
