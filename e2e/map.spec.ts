@@ -95,6 +95,10 @@ test.describe("map @both", () => {
     await openPanel(page);
     await expect(panel(page)).toContainText("خسرو انوشیروان");
     await expect(panel(page)).toContainText("فرمانروا در ۵۴۰ م");
+    await open(page, "/en/map?year=1700&lanes=china");
+    await openPanel(page);
+    await expect(panel(page)).toContainText("Kangxi Emperor");
+    await expect(panel(page)).toContainText("Emperor of Qing · 1661–1722");
   });
 
   test("a link to an old year opens on it, in Persian too, without a mismatch", async ({ page }) => {

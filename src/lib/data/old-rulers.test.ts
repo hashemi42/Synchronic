@@ -25,5 +25,8 @@ describe("old rulers", () => {
     expect(oldReign(rulers, "iran", "achaemenid-empire", -300)).toBeNull();
     expect(oldReignOf(rulers, "iran", 1600)?.ruler.name.en).toBe("Abbas the Great");
     expect(oldReignOf(rulers, "iran", 1000)).toBeNull();
+    expect(oldReign(rulers, "china", "han-dynasty", -100)?.ruler?.name.en).toBe("Emperor Wu");
+    expect(oldReign(rulers, "china", "tang-dynasty", 700)?.title?.en).toBe("Empress of Zhou");
+    expect(oldReignOf(rulers, "china", 1750)?.ruler.name.fa).toBe("امپراتور چیان‌لونگ");
   });
 });

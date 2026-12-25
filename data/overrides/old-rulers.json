@@ -816,6 +816,873 @@
           }
         ]
       }
+    ],
+    "china": [
+      {
+        "feature": "han-dynasty",
+        "name": {
+          "en": "Han dynasty",
+          "fa": "دودمان هان"
+        },
+        "start": -202,
+        "end": 220,
+        "title": {
+          "en": "Emperor of Han",
+          "fa": "امپراتور هان"
+        },
+        "source": {
+          "title": "Han dynasty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Han_dynasty"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Emperor Gaozu",
+              "fa": "امپراتور گائوزو"
+            },
+            "start": -202,
+            "end": -195
+          },
+          {
+            "name": {
+              "en": "Emperor Hui",
+              "fa": "امپراتور هوی"
+            },
+            "start": -195,
+            "end": -188
+          },
+          {
+            "name": {
+              "en": "Empress Lü",
+              "fa": "ملکه لو"
+            },
+            "start": -188,
+            "end": -180,
+            "title": {
+              "en": "Empress Dowager, regent",
+              "fa": "ملکه‌مادر و نایب‌السلطنه"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Wen",
+              "fa": "امپراتور ون"
+            },
+            "start": -180,
+            "end": -157
+          },
+          {
+            "name": {
+              "en": "Emperor Jing",
+              "fa": "امپراتور جینگ"
+            },
+            "start": -157,
+            "end": -141
+          },
+          {
+            "name": {
+              "en": "Emperor Wu",
+              "fa": "امپراتور وو"
+            },
+            "start": -141,
+            "end": -87
+          },
+          {
+            "name": {
+              "en": "Emperor Zhao",
+              "fa": "امپراتور ژائو"
+            },
+            "start": -87,
+            "end": -74
+          },
+          {
+            "name": {
+              "en": "Emperor Xuan",
+              "fa": "امپراتور شوان"
+            },
+            "start": -74,
+            "end": -48
+          },
+          {
+            "name": {
+              "en": "Emperor Yuan",
+              "fa": "امپراتور یوان"
+            },
+            "start": -48,
+            "end": -33
+          },
+          {
+            "name": {
+              "en": "Emperor Cheng",
+              "fa": "امپراتور چنگ"
+            },
+            "start": -33,
+            "end": -7
+          },
+          {
+            "name": {
+              "en": "Emperor Ai",
+              "fa": "امپراتور آی"
+            },
+            "start": -7,
+            "end": -1
+          },
+          {
+            "name": {
+              "en": "Emperor Ping",
+              "fa": "امپراتور پینگ"
+            },
+            "start": -1,
+            "end": 6
+          },
+          {
+            "name": {
+              "en": "Wang Mang",
+              "fa": "وانگ مانگ"
+            },
+            "start": 9,
+            "end": 23,
+            "title": {
+              "en": "Emperor of Xin",
+              "fa": "امپراتور شین"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Gengshi",
+              "fa": "امپراتور گنگشی"
+            },
+            "start": 23,
+            "end": 25
+          },
+          {
+            "name": {
+              "en": "Emperor Guangwu",
+              "fa": "امپراتور گوانگوو"
+            },
+            "start": 25,
+            "end": 57
+          },
+          {
+            "name": {
+              "en": "Emperor Ming",
+              "fa": "امپراتور مینگ"
+            },
+            "start": 57,
+            "end": 75
+          },
+          {
+            "name": {
+              "en": "Emperor Zhang",
+              "fa": "امپراتور ژانگ"
+            },
+            "start": 75,
+            "end": 88
+          },
+          {
+            "name": {
+              "en": "Emperor He",
+              "fa": "امپراتور هه"
+            },
+            "start": 88,
+            "end": 105
+          },
+          {
+            "name": {
+              "en": "Emperor An",
+              "fa": "امپراتور آن"
+            },
+            "start": 106,
+            "end": 125
+          },
+          {
+            "name": {
+              "en": "Emperor Shun",
+              "fa": "امپراتور شون"
+            },
+            "start": 125,
+            "end": 144
+          },
+          {
+            "name": {
+              "en": "Emperor Huan",
+              "fa": "امپراتور هوان"
+            },
+            "start": 146,
+            "end": 168
+          },
+          {
+            "name": {
+              "en": "Emperor Ling",
+              "fa": "امپراتور لینگ"
+            },
+            "start": 168,
+            "end": 189
+          },
+          {
+            "name": {
+              "en": "Emperor Xian",
+              "fa": "امپراتور شیان"
+            },
+            "start": 189,
+            "end": 220
+          }
+        ]
+      },
+      {
+        "feature": "tang-dynasty",
+        "name": {
+          "en": "Tang dynasty",
+          "fa": "دودمان تانگ"
+        },
+        "start": 618,
+        "end": 907,
+        "title": {
+          "en": "Emperor of Tang",
+          "fa": "امپراتور تانگ"
+        },
+        "source": {
+          "title": "Tang dynasty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tang_dynasty"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Emperor Gaozu",
+              "fa": "امپراتور گائوزو"
+            },
+            "start": 618,
+            "end": 626
+          },
+          {
+            "name": {
+              "en": "Emperor Taizong",
+              "fa": "امپراتور تای‌زونگ"
+            },
+            "start": 626,
+            "end": 649
+          },
+          {
+            "name": {
+              "en": "Emperor Gaozong",
+              "fa": "امپراتور گائوزونگ"
+            },
+            "start": 649,
+            "end": 683
+          },
+          {
+            "name": {
+              "en": "Emperor Ruizong",
+              "fa": "امپراتور روی‌زونگ"
+            },
+            "start": 684,
+            "end": 690
+          },
+          {
+            "name": {
+              "en": "Wu Zetian",
+              "fa": "وو زتیان"
+            },
+            "start": 690,
+            "end": 705,
+            "title": {
+              "en": "Empress of Zhou",
+              "fa": "امپراتریس ژو"
+            }
+          },
+          {
+            "name": {
+              "en": "Emperor Zhongzong",
+              "fa": "امپراتور ژونگ‌زونگ"
+            },
+            "start": 705,
+            "end": 710
+          },
+          {
+            "name": {
+              "en": "Emperor Ruizong",
+              "fa": "امپراتور روی‌زونگ"
+            },
+            "start": 710,
+            "end": 712
+          },
+          {
+            "name": {
+              "en": "Emperor Xuanzong",
+              "fa": "امپراتور شوان‌زونگ"
+            },
+            "start": 712,
+            "end": 756
+          },
+          {
+            "name": {
+              "en": "Emperor Suzong",
+              "fa": "امپراتور سوزونگ"
+            },
+            "start": 756,
+            "end": 762
+          },
+          {
+            "name": {
+              "en": "Emperor Daizong",
+              "fa": "امپراتور دای‌زونگ"
+            },
+            "start": 762,
+            "end": 779
+          },
+          {
+            "name": {
+              "en": "Emperor Dezong",
+              "fa": "امپراتور ده‌زونگ"
+            },
+            "start": 779,
+            "end": 805
+          },
+          {
+            "name": {
+              "en": "Emperor Xianzong",
+              "fa": "امپراتور شیان‌زونگ"
+            },
+            "start": 805,
+            "end": 820
+          },
+          {
+            "name": {
+              "en": "Emperor Muzong",
+              "fa": "امپراتور موزونگ"
+            },
+            "start": 820,
+            "end": 824
+          },
+          {
+            "name": {
+              "en": "Emperor Jingzong",
+              "fa": "امپراتور جینگ‌زونگ"
+            },
+            "start": 824,
+            "end": 827
+          },
+          {
+            "name": {
+              "en": "Emperor Wenzong",
+              "fa": "امپراتور ون‌زونگ"
+            },
+            "start": 827,
+            "end": 840
+          },
+          {
+            "name": {
+              "en": "Emperor Wuzong",
+              "fa": "امپراتور ووزونگ"
+            },
+            "start": 840,
+            "end": 846
+          },
+          {
+            "name": {
+              "en": "Emperor Xuānzong",
+              "fa": "امپراتور شوان‌زونگ"
+            },
+            "start": 846,
+            "end": 859
+          },
+          {
+            "name": {
+              "en": "Emperor Yizong",
+              "fa": "امپراتور یی‌زونگ"
+            },
+            "start": 859,
+            "end": 873
+          },
+          {
+            "name": {
+              "en": "Emperor Xizong",
+              "fa": "امپراتور شی‌زونگ"
+            },
+            "start": 873,
+            "end": 888
+          },
+          {
+            "name": {
+              "en": "Emperor Zhaozong",
+              "fa": "امپراتور ژائوزونگ"
+            },
+            "start": 888,
+            "end": 904
+          },
+          {
+            "name": {
+              "en": "Emperor Ai",
+              "fa": "امپراتور آی"
+            },
+            "start": 904,
+            "end": 907
+          }
+        ]
+      },
+      {
+        "feature": "northern-song",
+        "name": {
+          "en": "Northern Song",
+          "fa": "سونگ شمالی"
+        },
+        "start": 960,
+        "end": 1127,
+        "title": {
+          "en": "Emperor of Song",
+          "fa": "امپراتور سونگ"
+        },
+        "source": {
+          "title": "Northern Song — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Northern_Song"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Emperor Taizu",
+              "fa": "امپراتور تای‌زو"
+            },
+            "start": 960,
+            "end": 976
+          },
+          {
+            "name": {
+              "en": "Emperor Taizong",
+              "fa": "امپراتور تای‌زونگ"
+            },
+            "start": 976,
+            "end": 997
+          },
+          {
+            "name": {
+              "en": "Emperor Zhenzong",
+              "fa": "امپراتور ژن‌زونگ"
+            },
+            "start": 997,
+            "end": 1022
+          },
+          {
+            "name": {
+              "en": "Emperor Renzong",
+              "fa": "امپراتور رن‌زونگ"
+            },
+            "start": 1022,
+            "end": 1063
+          },
+          {
+            "name": {
+              "en": "Emperor Yingzong",
+              "fa": "امپراتور یینگ‌زونگ"
+            },
+            "start": 1063,
+            "end": 1067
+          },
+          {
+            "name": {
+              "en": "Emperor Shenzong",
+              "fa": "امپراتور شن‌زونگ"
+            },
+            "start": 1067,
+            "end": 1085
+          },
+          {
+            "name": {
+              "en": "Emperor Zhezong",
+              "fa": "امپراتور ژه‌زونگ"
+            },
+            "start": 1085,
+            "end": 1100
+          },
+          {
+            "name": {
+              "en": "Emperor Huizong",
+              "fa": "امپراتور هوی‌زونگ"
+            },
+            "start": 1100,
+            "end": 1126
+          },
+          {
+            "name": {
+              "en": "Emperor Qinzong",
+              "fa": "امپراتور چین‌زونگ"
+            },
+            "start": 1126,
+            "end": 1127
+          }
+        ]
+      },
+      {
+        "feature": "southern-song",
+        "name": {
+          "en": "Southern Song",
+          "fa": "سونگ جنوبی"
+        },
+        "start": 1127,
+        "end": 1279,
+        "title": {
+          "en": "Emperor of Song",
+          "fa": "امپراتور سونگ"
+        },
+        "source": {
+          "title": "Southern Song — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Southern_Song"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Emperor Gaozong",
+              "fa": "امپراتور گائوزونگ"
+            },
+            "start": 1127,
+            "end": 1162
+          },
+          {
+            "name": {
+              "en": "Emperor Xiaozong",
+              "fa": "امپراتور شیائوزونگ"
+            },
+            "start": 1162,
+            "end": 1189
+          },
+          {
+            "name": {
+              "en": "Emperor Guangzong",
+              "fa": "امپراتور گوانگ‌زونگ"
+            },
+            "start": 1189,
+            "end": 1194
+          },
+          {
+            "name": {
+              "en": "Emperor Ningzong",
+              "fa": "امپراتور نینگ‌زونگ"
+            },
+            "start": 1194,
+            "end": 1224
+          },
+          {
+            "name": {
+              "en": "Emperor Lizong",
+              "fa": "امپراتور لی‌زونگ"
+            },
+            "start": 1224,
+            "end": 1264
+          },
+          {
+            "name": {
+              "en": "Emperor Duzong",
+              "fa": "امپراتور دوزونگ"
+            },
+            "start": 1264,
+            "end": 1274
+          },
+          {
+            "name": {
+              "en": "Emperor Gong",
+              "fa": "امپراتور گونگ"
+            },
+            "start": 1274,
+            "end": 1276
+          },
+          {
+            "name": {
+              "en": "Emperor Duanzong",
+              "fa": "امپراتور دوان‌زونگ"
+            },
+            "start": 1276,
+            "end": 1278
+          },
+          {
+            "name": {
+              "en": "Zhao Bing",
+              "fa": "ژائو بینگ"
+            },
+            "start": 1278,
+            "end": 1279
+          }
+        ]
+      },
+      {
+        "feature": "yuan-dynasty",
+        "name": {
+          "en": "Yuan dynasty",
+          "fa": "دودمان یوان"
+        },
+        "start": 1271,
+        "end": 1368,
+        "title": {
+          "en": "Emperor of Yuan",
+          "fa": "امپراتور یوان"
+        },
+        "source": {
+          "title": "Yuan dynasty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yuan_dynasty"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Kublai Khan",
+              "fa": "قوبیلای خان"
+            },
+            "start": 1271,
+            "end": 1294
+          },
+          {
+            "name": {
+              "en": "Temür Khan",
+              "fa": "تیمور خان"
+            },
+            "start": 1294,
+            "end": 1307
+          },
+          {
+            "name": {
+              "en": "Külüg Khan",
+              "fa": "کولوگ خان"
+            },
+            "start": 1307,
+            "end": 1311
+          },
+          {
+            "name": {
+              "en": "Ayurbarwada",
+              "fa": "آیوربارودا"
+            },
+            "start": 1311,
+            "end": 1320
+          },
+          {
+            "name": {
+              "en": "Gegeen Khan",
+              "fa": "گگن خان"
+            },
+            "start": 1320,
+            "end": 1323
+          },
+          {
+            "name": {
+              "en": "Yesün Temür",
+              "fa": "یسون تیمور"
+            },
+            "start": 1323,
+            "end": 1328
+          },
+          {
+            "name": {
+              "en": "Tugh Temür",
+              "fa": "توق تیمور"
+            },
+            "start": 1328,
+            "end": 1332
+          },
+          {
+            "name": {
+              "en": "Toghon Temür",
+              "fa": "طغان تیمور"
+            },
+            "start": 1333,
+            "end": 1368
+          }
+        ]
+      },
+      {
+        "feature": "ming-dynasty",
+        "name": {
+          "en": "Ming dynasty",
+          "fa": "دودمان مینگ"
+        },
+        "start": 1368,
+        "end": 1644,
+        "title": {
+          "en": "Emperor of Ming",
+          "fa": "امپراتور مینگ"
+        },
+        "source": {
+          "title": "Ming dynasty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ming_dynasty"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Hongwu Emperor",
+              "fa": "امپراتور هونگوو"
+            },
+            "start": 1368,
+            "end": 1398
+          },
+          {
+            "name": {
+              "en": "Jianwen Emperor",
+              "fa": "امپراتور جیان‌ون"
+            },
+            "start": 1398,
+            "end": 1402
+          },
+          {
+            "name": {
+              "en": "Yongle Emperor",
+              "fa": "امپراتور یونگ‌له"
+            },
+            "start": 1402,
+            "end": 1424
+          },
+          {
+            "name": {
+              "en": "Hongxi Emperor",
+              "fa": "امپراتور هونگ‌شی"
+            },
+            "start": 1424,
+            "end": 1425
+          },
+          {
+            "name": {
+              "en": "Xuande Emperor",
+              "fa": "امپراتور شوان‌ده"
+            },
+            "start": 1425,
+            "end": 1435
+          },
+          {
+            "name": {
+              "en": "Zhengtong Emperor",
+              "fa": "امپراتور ژنگ‌تونگ"
+            },
+            "start": 1435,
+            "end": 1449
+          },
+          {
+            "name": {
+              "en": "Jingtai Emperor",
+              "fa": "امپراتور جینگ‌تای"
+            },
+            "start": 1449,
+            "end": 1457
+          },
+          {
+            "name": {
+              "en": "Tianshun Emperor",
+              "fa": "امپراتور تیان‌شون"
+            },
+            "start": 1457,
+            "end": 1464
+          },
+          {
+            "name": {
+              "en": "Chenghua Emperor",
+              "fa": "امپراتور چنگ‌هوا"
+            },
+            "start": 1464,
+            "end": 1487
+          },
+          {
+            "name": {
+              "en": "Hongzhi Emperor",
+              "fa": "امپراتور هونگ‌ژی"
+            },
+            "start": 1487,
+            "end": 1505
+          },
+          {
+            "name": {
+              "en": "Zhengde Emperor",
+              "fa": "امپراتور ژنگ‌ده"
+            },
+            "start": 1505,
+            "end": 1521
+          },
+          {
+            "name": {
+              "en": "Jiajing Emperor",
+              "fa": "امپراتور جیاجینگ"
+            },
+            "start": 1521,
+            "end": 1567
+          },
+          {
+            "name": {
+              "en": "Longqing Emperor",
+              "fa": "امپراتور لونگ‌چینگ"
+            },
+            "start": 1567,
+            "end": 1572
+          },
+          {
+            "name": {
+              "en": "Wanli Emperor",
+              "fa": "امپراتور وان‌لی"
+            },
+            "start": 1572,
+            "end": 1620
+          },
+          {
+            "name": {
+              "en": "Tianqi Emperor",
+              "fa": "امپراتور تیان‌چی"
+            },
+            "start": 1620,
+            "end": 1627
+          },
+          {
+            "name": {
+              "en": "Chongzhen Emperor",
+              "fa": "امپراتور چونگ‌ژن"
+            },
+            "start": 1627,
+            "end": 1644
+          }
+        ]
+      },
+      {
+        "feature": "qing-dynasty",
+        "name": {
+          "en": "Qing dynasty",
+          "fa": "دودمان چینگ"
+        },
+        "start": 1644,
+        "end": 1912,
+        "title": {
+          "en": "Emperor of Qing",
+          "fa": "امپراتور چینگ"
+        },
+        "source": {
+          "title": "Qing dynasty — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+        },
+        "rulers": [
+          {
+            "name": {
+              "en": "Shunzhi Emperor",
+              "fa": "امپراتور شون‌ژی"
+            },
+            "start": 1644,
+            "end": 1661
+          },
+          {
+            "name": {
+              "en": "Kangxi Emperor",
+              "fa": "امپراتور کانگ‌شی"
+            },
+            "start": 1661,
+            "end": 1722
+          },
+          {
+            "name": {
+              "en": "Yongzheng Emperor",
+              "fa": "امپراتور یونگ‌ژنگ"
+            },
+            "start": 1722,
+            "end": 1735
+          },
+          {
+            "name": {
+              "en": "Qianlong Emperor",
+              "fa": "امپراتور چیان‌لونگ"
+            },
+            "start": 1735,
+            "end": 1796
+          }
+        ]
+      }
     ]
   }
 }
