@@ -104,9 +104,11 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
     const el = dock.current;
     if (!el) return;
     const root = document.documentElement;
+    // The fade above the dock counts as covered: content under it is only half there.
+    const fade = () => parseFloat(getComputedStyle(el, "::before").height) || 0;
     const update = () => {
       const floating = getComputedStyle(el).position === "sticky";
-      root.style.setProperty("--dock-inset", floating ? `${Math.ceil(el.getBoundingClientRect().height)}px` : "0px");
+      root.style.setProperty("--dock-inset", floating ? `${Math.ceil(el.getBoundingClientRect().height + fade())}px` : "0px");
     };
     update();
     const observer = new ResizeObserver(update);
@@ -116,7 +118,7 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
       const target = e.target;
       if (!(target instanceof HTMLElement) || el.contains(target) || getComputedStyle(el).position !== "sticky") return;
       if (target.closest("dialog")) return;
-      const dockTop = el.getBoundingClientRect().top;
+      const dockTop = el.getBoundingClientRect().top - fade();
       const box = target.getBoundingClientRect();
       if (box.bottom > dockTop - 8 && box.top < el.getBoundingClientRect().bottom)
         window.scrollBy({ top: box.bottom - dockTop + 16, behavior: "instant" });
@@ -132,90 +134,93 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
   const yr = (y: number | null) => (y === null ? t("lane.present") : displayYear(y, locale));
 
   return (
+    // A bar along the bottom of the window, edge to edge; the lanes scroll under its fade (globals.css).
     <section
       ref={dock}
       aria-label={t("dock.label")}
-      className="sticky bottom-4 z-20 mt-6 [@media(max-height:32rem)]:static rounded-float-lg border border-hairline bg-surface p-3 shadow-float sm:p-4"
+      className="dock-scrim sticky bottom-0 z-20 mt-auto [@media(max-height:32rem)]:static"
     >
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-        <div className="flex items-center gap-x-4 max-sm:w-full max-sm:justify-between">
-          <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <span className="flex items-baseline gap-2">
-              <YearField
-                range={range}
-                locale={locale}
-                headline={headline}
-                label={t(solar ? "dock.yearFieldSh" : "dock.yearField")}
-                onYear={onYear}
-              />
-              <span className="year text-lg font-semibold">{t(solar ? "calendar.sh" : `calendar.${era}`)}</span>
-            </span>
-            {hijri && (
-              <span className="year flex gap-x-3 text-sm text-ink-3">
-                <span>
-                  {solar ? `${formatYear(year, locale)} ${t("calendar.ce")}` : `${formatYearRange(hijri.sh, locale)} ${t("calendar.sh")}`}
-                </span>
-                <span aria-hidden="true">·</span>
-                <span>
-                  {formatYearRange(hijri.ah, locale)} {t("calendar.ah")}
-                </span>
+      <div className="px-4 pt-1 sm:px-6 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+          <div className="flex items-center gap-x-4 max-sm:w-full max-sm:justify-between">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <span className="flex items-baseline gap-2">
+                <YearField
+                  range={range}
+                  locale={locale}
+                  headline={headline}
+                  label={t(solar ? "dock.yearFieldSh" : "dock.yearField")}
+                  onYear={onYear}
+                />
+                <span className="year text-lg font-semibold">{t(solar ? "calendar.sh" : `calendar.${era}`)}</span>
               </span>
-            )}
+              {hijri && (
+                <span className="year flex gap-x-3 text-sm text-ink-3">
+                  <span>
+                    {solar ? `${formatYear(year, locale)} ${t("calendar.ce")}` : `${formatYearRange(hijri.sh, locale)} ${t("calendar.sh")}`}
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>
+                    {formatYearRange(hijri.ah, locale)} {t("calendar.ah")}
+                  </span>
+                </span>
+              )}
+            </div>
+
+            {/* Time runs left → right in both languages, so back is always on the left. */}
+            <span dir="ltr" className="flex shrink-0 gap-1">
+              <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= range.from} />
+              <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= range.to} />
+            </span>
           </div>
 
-          {/* Time runs left → right in both languages, so back is always on the left. */}
-          <span dir="ltr" className="flex shrink-0 gap-1">
-            <StepButton label={t("dock.previous")} direction={-1} onMove={onMove} disabled={year <= range.from} />
-            <StepButton label={t("dock.next")} direction={1} onMove={onMove} disabled={year >= range.to} />
-          </span>
-        </div>
-
-        {anchor && (
-          <span className="flex h-8 items-center gap-1 rounded-full border border-anchor bg-anchor-soft ps-3 pe-1 text-sm">
-            <span className="size-2 shrink-0 rounded-full bg-anchor" aria-hidden="true" />
-            <span className="font-medium">{t("dock.anchored", { name: anchor.name })}</span>
-            <span className="year text-ink-2">
-              · {yr(anchor.term.start)}–{yr(anchor.term.end)}
+          {anchor && (
+            <span className="flex h-8 items-center gap-1 rounded-full border border-anchor bg-anchor-soft ps-3 pe-1 text-sm">
+              <span className="size-2 shrink-0 rounded-full bg-anchor" aria-hidden="true" />
+              <span className="font-medium">{t("dock.anchored", { name: anchor.name })}</span>
+              <span className="year text-ink-2">
+                · {yr(anchor.term.start)}–{yr(anchor.term.end)}
+              </span>
+              <button
+                type="button"
+                onClick={onClearAnchor}
+                aria-label={t("dock.removeAnchor")}
+                title={t("dock.removeAnchor")}
+                className="flex size-6 items-center justify-center rounded-full text-ink-2 hover:bg-surface hover:text-ink"
+              >
+                <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
+                  <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
+                </svg>
+              </button>
             </span>
-            <button
-              type="button"
-              onClick={onClearAnchor}
-              aria-label={t("dock.removeAnchor")}
-              title={t("dock.removeAnchor")}
-              className="flex size-6 items-center justify-center rounded-full text-ink-2 hover:bg-surface hover:text-ink"
-            >
-              <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
-                <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
-              </svg>
-            </button>
-          </span>
-        )}
+          )}
 
-        <div className="ms-auto flex flex-wrap items-center gap-2">
-          <Segmented
-            legend={t("dock.step")}
-            value={step}
-            onChange={onStep}
-            options={STEPS.map((s) => ({
-              value: s,
-              label: t(`dock.step${s[0].toUpperCase()}${s.slice(1)}` as "dock.stepYear"),
-            }))}
-          />
+          <div className="ms-auto flex flex-wrap items-center gap-2">
+            <Segmented
+              legend={t("dock.step")}
+              value={step}
+              onChange={onStep}
+              options={STEPS.map((s) => ({
+                value: s,
+                label: t(`dock.step${s[0].toUpperCase()}${s.slice(1)}` as "dock.stepYear"),
+              }))}
+            />
+          </div>
         </div>
-      </div>
 
-      <YearSlider
-        year={year}
-        range={range}
-        locale={locale}
-        anchor={anchor?.term ?? null}
-        view={view}
-        context={context}
-        label={t("dock.slider")}
-        valueText={valueText}
-        onYear={onYear}
-        onMove={onMove}
-      />
+        <YearSlider
+          year={year}
+          range={range}
+          locale={locale}
+          anchor={anchor?.term ?? null}
+          view={view}
+          context={context}
+          label={t("dock.slider")}
+          valueText={valueText}
+          onYear={onYear}
+          onMove={onMove}
+        />
+      </div>
     </section>
   );
 }

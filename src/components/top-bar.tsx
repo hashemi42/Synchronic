@@ -12,7 +12,7 @@ export async function TopBar() {
     <TopBarShell>
       <nav
         aria-label={t("primaryNav")}
-        className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2"
+        className="flex min-h-14 flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2 sm:px-6"
       >
         <div className="flex items-center gap-4">
           <Link href="/" prefetch={false} className="top-bar-logo rounded-md text-base font-semibold tracking-tight">
