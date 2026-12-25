@@ -26,9 +26,10 @@ export default async function Home({ params, searchParams }: PageProps<"/[locale
   const { files, summaries, world, presets } = sharedData();
 
   return (
-    // Full width, so that the time dock can run edge to edge along the bottom; the text keeps the top bar's column.
+    // The chart uses the whole window, so wide screens show more of each reign; text, lanes, dock and
+    // top bar share one side margin.
     <main className="flex w-full flex-1 flex-col pt-10">
-      <div className="mx-auto w-full max-w-6xl px-4">
+      <div className="w-full px-4 sm:px-6">
         <h1 className="text-3xl font-semibold tracking-tight text-balance">{t("tagline")}</h1>
         <p className="mt-3 max-w-2xl text-ink-2">{t("intro")}</p>
       </div>

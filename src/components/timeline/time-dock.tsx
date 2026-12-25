@@ -140,7 +140,7 @@ export function TimeDock({ year, range, step, locale, anchor, view, context, onY
       aria-label={t("dock.label")}
       className="dock-scrim sticky bottom-0 z-20 mt-auto [@media(max-height:32rem)]:static"
     >
-      <div className="mx-auto max-w-6xl px-4 pt-1 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+      <div className="px-4 pt-1 sm:px-6 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
           <div className="flex items-center gap-x-4 max-sm:w-full max-sm:justify-between">
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">

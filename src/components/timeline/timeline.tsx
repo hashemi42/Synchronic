@@ -271,11 +271,10 @@ export function Timeline({
   }, [message]);
 
   return (
-    // The dock spans the window; everything above it keeps the page's column. On a short page the dock
-    // still sits at the bottom of the window.
+    // Window-wide, like the dock under it. On a short page the dock still sits at the bottom of the window.
     <div className="flex flex-1 flex-col">
       {/* The bottom padding is the dock's fade, so that at the end of the page it lies over empty space. */}
-      <div className="mx-auto w-full max-w-6xl px-4 pb-16">
+      <div className="w-full px-4 pb-16 sm:px-6">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
           <AddCountry
             countries={countries}
