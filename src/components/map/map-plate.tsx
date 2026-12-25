@@ -6,7 +6,7 @@ import { formatNumber, type CalendarLocale } from "@/lib/calendar";
 import { LANE_CODES, LANE_HUES } from "@/lib/lane-colors";
 import type { BorderFeature, BorderMap } from "@/lib/map/topology";
 import { RANGE } from "@/lib/time";
-import { clampView, fitBox, OLD_WORLD, placeLabels, spreadPins, unionBox, WORLD, zoomAt, type Box, type Insets, type LabelInput, type Size, type Viewport } from "./viewport";
+import { clampView, fitBox, placeLabels, spreadPins, unionBox, WORLD, zoomAt, type Box, type Insets, type LabelInput, type Size, type Viewport } from "./viewport";
 
 export type FeatureInfo = {
   name: string;
@@ -58,7 +58,7 @@ const plainName = (name: string) =>
 
 const PAN = 60;
 
-/** Room kept clear around the lanes' lands for the top bar and the dock, which float over the map. */
+/** Room kept clear around the map's home for the top bar and the dock, which float over the map. */
 const NARROW: Insets = { left: 16, right: 16, top: 76, bottom: 164 };
 const WIDE: Insets = { left: 48, right: 48, top: 84, bottom: 132 };
 const PANEL = 376;
@@ -68,7 +68,7 @@ export function MapPlate(props: Props) {
   const t = useTranslations("map");
   const root = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<Size>({ width: 0, height: 0 });
-  // Null until the reader moves the map: it then follows the lanes, and any change of the window.
+  // Null until the reader moves the map: it then follows any change of the window.
   const [moved, setMoved] = useState<Viewport | null>(null);
   const [hover, setHover] = useState<{ id: string; x: number; y: number } | null>(null);
   const [dragging, setDragging] = useState(false);
@@ -84,17 +84,13 @@ export function MapPlate(props: Props) {
     return () => observer.disconnect();
   }, []);
 
-  // The lanes' lands, as they were when the lanes were chosen: moving the year does not move the map.
-  const lanesKey = lanes.join();
-  const [home, setHome] = useState<{ key: string; box: Box } | null>(null);
-  if (map && home?.key !== lanesKey) {
-    const boxes: Box[] = map.features.filter((f) => f.role === "core" && f.country && lanes.includes(f.country)).map((f) => f.box);
-    if (map.year < RANGE.from && boxes.length < lanes.length) boxes.push(OLD_WORLD);
-    setHome({ key: lanesKey, box: unionBox(boxes) ?? WORLD });
-    if (home) setMoved(null);
-  }
-  const fitLanes = useMemo(() => fitBox(home?.box ?? WORLD, size, insets, 9), [home, size, insets]);
-  const view = moved ? clampView(moved, size) : fitLanes;
+  // The map is an atlas of its own: it opens on every state of its first snapshot, whatever the lanes,
+  // and moving the year or the lanes does not move it.
+  const [home, setHome] = useState<Box | null>(null);
+  if (map && !home) setHome(unionBox(map.features.map((f) => f.box)) ?? WORLD);
+  // On a phone the whole world would be a strip across the middle: it fills the height instead.
+  const fitHome = useMemo(() => fitBox(home ?? WORLD, size, insets, 9, size.width < 640), [home, size, insets]);
+  const view = moved ? clampView(moved, size) : fitHome;
 
   // The latest view, for listeners and for moves in steps.
   const latest = useRef({ view, size });
@@ -227,7 +223,7 @@ export function MapPlate(props: Props) {
     if (pan) setMoved(clampView({ ...view, x: view.x + pan[0], y: view.y + pan[1] }, size));
     else if (e.key === "+" || e.key === "=") zoomBy(1.6);
     else if (e.key === "-" || e.key === "_") zoomBy(1 / 1.6);
-    else if (e.key === "0") glide(fitLanes);
+    else if (e.key === "0") glide(fitHome);
     else return;
     e.preventDefault();
   };
@@ -404,7 +400,8 @@ const States = memo(function States({ map, infos, hatch }: { map: BorderMap; inf
       {map.features.map((f) => {
         const { lane: drawnAs, look } = infos.get(f.id)!;
         const lane = drawnAs ?? undefined;
-        const hue = f.hue ?? (map.year < RANGE.from && f.country ? LANE_HUES[f.country] : undefined);
+        // Every state is tinted: a country of the chart in its own hue, drawn stronger while it is on a lane.
+        const hue = f.hue ?? (f.country ? LANE_HUES[f.country] : undefined);
         const tinted = !lane && hue !== undefined;
         const hatched = look === "dependency" || look === "disputed";
         return (

@@ -55,10 +55,11 @@ describe("border snapshots", () => {
   });
 });
 
-describe("snapshots from before the chart begins", () => {
-  it("reach the map's first year, and tint every state that is not a lane's", () => {
+describe("snapshots", () => {
+  it("reach the map's first year, and tint every state that is not a country of the chart, in every year", () => {
     expect(years[0]).toBe(MAP_RANGE.from);
-    for (const s of snapshots) for (const f of s.features) expect(f.hue !== undefined, `${s.year} ${f.id}`).toBe(s.year < RANGE.from && !f.country);
+    expect(years.some((y) => y >= RANGE.from)).toBe(true);
+    for (const s of snapshots) for (const f of s.features) expect(f.hue !== undefined, `${s.year} ${f.id}`).toBe(!f.country);
   });
 });
 

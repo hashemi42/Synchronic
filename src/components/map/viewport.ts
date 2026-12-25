@@ -8,8 +8,6 @@ export type Insets = { left: number; right: number; top: number; bottom: number 
 export type Box = readonly [number, number, number, number];
 
 export const WORLD: Box = [0, 0, MAP_WIDTH, MAP_HEIGHT];
-/** From Spain to India: what the map opens on in the centuries when a lane has no state on it. */
-export const OLD_WORLD: Box = [445, 40, 735, 215];
 export const MAX_SCALE = 26;
 
 /** As far out as the map goes: the whole world. */
@@ -28,11 +26,16 @@ export function clampView(v: Viewport, size: Size): Viewport {
   return { k, x, y };
 }
 
-/** The view that shows a box in the room the panels leave free. */
-export function fitBox(box: Box, size: Size, insets: Insets, most = MAX_SCALE): Viewport {
+/**
+ * The view that shows a box in the room the panels leave free. `fill`: the box fills that room both ways
+ * and is cut at its longer sides, for a window too narrow for the whole world to be more than a strip.
+ */
+export function fitBox(box: Box, size: Size, insets: Insets, most = MAX_SCALE, fill = false): Viewport {
   const width = Math.max(size.width - insets.left - insets.right, 80);
   const height = Math.max(size.height - insets.top - insets.bottom, 80);
-  const k = Math.min(width / (box[2] - box[0]), height / (box[3] - box[1]), most);
+  const across = width / (box[2] - box[0]);
+  const down = height / (box[3] - box[1]);
+  const k = Math.min(fill ? Math.max(across, down) : Math.min(across, down), most);
   const clamped = Math.max(k, minScale(size));
   return clampView(
     {

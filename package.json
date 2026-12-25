@@ -17,6 +17,7 @@
     "mirror:flags": "tsx scripts/mirror-flags.ts",
     "data:build": "tsx scripts/build-data.ts",
     "data:borders": "tsx scripts/build-borders.ts",
+    "data:tint": "tsx scripts/tint-borders.ts",
     "data:events": "tsx scripts/build-events.ts",
     "test:e2e": "playwright test"
   },
